@@ -1,0 +1,72 @@
+# Posts new Roblox release notes to Discord (the VR notes have their own workflow, discord-release.yml).
+# Trigger: a push to main that changes roblox/releases.json (roblox_import.py + build.py after a Roblox publish). Every
+# version in the new releases.json that wasn't in the previous commit's is posted, oldest first, packed into as few
+# messages as Discord allows (10 embeds / ~6000 characters each). Notes come from roblox/notes.json, dates from releases.json.
+# Or a manual run (Actions tab → "Post Roblox release notes to Discord" → Run workflow → versions, space-separated).
+# Uses the same repo secret as the VR notes: DISCORD_WEBHOOK_URL.
+name: Post Roblox release notes to Discord
+
+on:
+  push:
+    branches: [main]
+    paths: ["roblox/releases.json"]
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: "Roblox versions to post, space-separated (e.g. 0.74.2 0.74.3)"
+        required: true
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Post to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          EVENT: ${{ github.event_name }}
+          VERSIONS: ${{ github.event.inputs.versions }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK_URL secret is not set; skipping."; exit 0; fi
+          git show HEAD^:roblox/releases.json > /tmp/prev.json 2>/dev/null || echo '{"releases": []}' > /tmp/prev.json
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          vkey = lambda v: [int(x) for x in re.findall(r"\d+", v)]
+          now = {r["version"]: r for r in json.load(open("roblox/releases.json", encoding="utf-8"))["releases"]}
+          notes = json.load(open("roblox/notes.json", encoding="utf-8"))["notes"]
+          if os.environ["EVENT"] == "workflow_dispatch":
+              want = os.environ.get("VERSIONS", "").split()
+          else:
+              before = {r["version"] for r in json.load(open("/tmp/prev.json", encoding="utf-8")).get("releases", [])}
+              want = [v for v in now if v not in before]
+          want = sorted(set(want), key=vkey)   # oldest first, so the newest ends up at the bottom of the channel
+          missing = [v for v in want if not (notes.get(v) or {}).get("bullets")]
+          if missing: raise SystemExit("No note in roblox/notes.json for " + ", ".join(missing))
+          if not want: print("No new Roblox versions."); raise SystemExit(0)
+          embeds = []
+          for v in want:
+              n, r = notes[v], now.get(v, {})
+              title = f"Lanternhall on Roblox v{v}" + (f": {n['title']}" if n.get("title") else "")
+              embeds.append({
+                  "title": title[:256],
+                  "url": "https://lanternhallvr.com/updates.html#roblox",
+                  "description": "\n".join("• " + b for b in n["bullets"])[:4000],
+                  "color": 0x3BA55D,
+                  "footer": {"text": " · ".join(x for x in ["Roblox", r.get("date", "")] if x)},
+              })
+          size = lambda e: len(e["title"]) + len(e["description"]) + len(e["footer"]["text"])
+          batches, cur = [], []
+          for e in embeds:
+              if cur and (len(cur) == 10 or sum(map(size, cur)) + size(e) > 5800): batches.append(cur); cur = []
+              cur.append(e)
+          batches.append(cur)
+          for b in batches:
+              data = json.dumps({"username": "Lanternhall", "embeds": b}).encode()
+              req = urllib.request.Request(os.environ["WEBHOOK"], data=data,
+                                           headers={"Content-Type": "application/json", "User-Agent": "lanternhall-release-bot"})
+              urllib.request.urlopen(req).read()
+              print("posted", ", ".join(e["title"] for e in b))
+          PY
