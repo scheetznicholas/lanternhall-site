@@ -1,6 +1,7 @@
 {
  "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
  "notes": {
+  "0.75.0": {"hide": true, "why": "Work behind a dev gate: nothing new for players."},
   "0.74.3": {"bullets": ["A burning roost in the Cinder Belfry now really burns: flames, smoke and embers grow over it, it gives off a warm light, and it collapses in a burst of sparks into a smouldering heap"]},
   "0.74.2": {"bullets": ["The Cinder Belfry is kinder to solo players: on your own you face at most 4 bats at once (was 5). Parties are unchanged", "The gilded bat now stays in the Bell Chamber instead of straying to the floors below"]},
   "0.74.1": {"bullets": ["Notices you haven't read are marked with a ✨, on the notice, the Notices tab and the Wayglass button. Read it there or at the Crier's Board and the mark goes away", "A notice that ends now says when: \"Till Dec 4\"", "On phones, the hearts, the downed line, messages, title cards and the boss bar no longer overlap"]},

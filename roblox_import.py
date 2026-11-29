@@ -6,8 +6,9 @@
 - Joins the newest COUNT versions with the player-facing notes in roblox/notes.json (written for the site by hand) and writes
   roblox/releases.json: {"schema": 1, "releases": [{version, date, title?, bullets}]}, newest first.
 - Stops if one of those versions has no note, so dev text never reaches the site: add the note, then run it again.
-The Roblox data lives in roblox/, never releases/: the Discord Action posts only new releases/*.md files, and notice.json's
-`latest` comes only from releases/*.md.
+- A note of {"hide": true, "why": "..."} keeps a version off the site and Discord (live, but nothing players can see).
+The Roblox data lives in roblox/, never releases/: notice.json's `latest` and the VR Discord post come only from releases/*.md.
+The Roblox Discord post (discord-roblox.yml) fires when roblox/releases.json gains a version, so a hidden one is never posted.
 """
 import json, os, re, sys
 
@@ -31,7 +32,10 @@ def main():
         if not re.fullmatch(r"\d+\.\d+\.\d+", v) or not re.match(r"\d{4}-\d\d-\d\d", at): continue
         first.setdefault(v, at[:10])
     notes = json.load(open(NOTES, encoding="utf-8"))["notes"]
-    newest = sorted(first, key=vkey, reverse=True)[:COUNT]
+    # A version whose note says "hide": true went live with nothing players can see (e.g. work behind a dev gate): it is
+    # left off the site and Discord entirely, and doesn't count toward COUNT.
+    hidden = {v for v, n in notes.items() if isinstance(n, dict) and n.get("hide")}
+    newest = sorted((v for v in first if v not in hidden), key=vkey, reverse=True)[:COUNT]
     missing = [v for v in newest if not (notes.get(v) or {}).get("bullets")]
     if missing: raise SystemExit("roblox_import: write a player-facing note in roblox/notes.json for " + ", ".join(missing))
     out = []
