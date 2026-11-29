@@ -2,81 +2,94 @@
  "schema": 1,
  "releases": [
   {
-   "version": "0.66.3",
-   "date": "2026-11-27",
+   "version": "0.74.3",
+   "date": "2026-11-29",
    "bullets": [
-    "On small screens, the action prompts are slim pills that stay out of the way, and the Lamplighter's speech bubble is smaller"
+    "A burning roost in the Cinder Belfry now really burns: flames, smoke and embers grow over it, it gives off a warm light, and it collapses in a burst of sparks into a smouldering heap"
    ]
   },
   {
-   "version": "0.66.2",
-   "date": "2026-11-27",
+   "version": "0.74.2",
+   "date": "2026-11-29",
    "bullets": [
-    "Messages stay on screen longer, the longest ones longest, and so do the Lamplighter's words",
-    "The Crier's Board page-turn prompt now sits below the board, so it no longer covers the notices"
+    "The Cinder Belfry is kinder to solo players: on your own you face at most 4 bats at once (was 5). Parties are unchanged",
+    "The gilded bat now stays in the Bell Chamber instead of straying to the floors below"
    ]
   },
   {
-   "version": "0.66.1",
-   "date": "2026-11-27",
+   "version": "0.74.1",
+   "date": "2026-11-29",
    "bullets": [
-    "Your sword rests low at your side, and your left hand holds the raised shield"
+    "Notices you haven't read are marked with a ✨, on the notice, the Notices tab and the Wayglass button. Read it there or at the Crier's Board and the mark goes away",
+    "A notice that ends now says when: \"Till Dec 4\"",
+    "On phones, the hearts, the downed line, messages, title cards and the boss bar no longer overlap"
    ]
   },
   {
-   "version": "0.66.0",
-   "date": "2026-11-27",
+   "version": "0.74.0",
+   "date": "2026-11-29",
+   "title": "Captions and Streamer Mode",
    "bullets": [
-    "Sword combos now cut an X",
-    "The Fireball Glove hand rests at your side until you start charging"
+    "When you're downed, your card says what got you: \"Felled by a Thornshot's arrow\"",
+    "At the end of a run, one line shows your nearest reward: the next Lantern Pass level that gives something, or the deed you're closest to",
+    "New in Comfort: Captions show the important sounds as words at the bottom of the screen (the great bell, the ember tide, a king's roar, the bats growing bold, and more)",
+    "New in Comfort: Streamer Mode hides the hall's code and other players' names on your screen. Roblox's own chat still shows names",
+    "The Gatehouse levers now say ready, held down or latched on their prompt, not by lamp colour alone",
+    "The Notices page now keeps the Crier's Board notices too, so you can read them again anywhere",
+    "Weekly Deeds now match the Quest version's each week"
    ]
   },
   {
-   "version": "0.65.1",
-   "date": "2026-11-27",
+   "version": "0.73.0",
+   "date": "2026-11-29",
+   "title": "Burn the Roosts",
    "bullets": [
-    "The Lamplighter now looks just as he does in the VR game"
+    "The Cinder Belfry's roosts keep breeding bats until you burn them. Hold your bow by one of the eight pitch torches and your next arrow catches fire: shoot it at a roost to set it ablaze",
+    "A sixth roost hangs by the great bell. The exit opens once every roost is ash and the Bell Chamber is clear, and the plaque on the exit stone counts them",
+    "A roost's first few bats give rewards as before; later ones crumble to ash and give nothing. Every burnt roost rewards everyone in the tower, with a bonus for all six",
+    "Weekly Deeds: ground 40 Cinderwings (was 25), and fell 35 foes with your own arrows (was 25)"
    ]
   },
   {
-   "version": "0.65.0",
-   "date": "2026-11-27",
-   "title": "The Lamplighter",
+   "version": "0.72.3",
+   "date": "2026-11-29",
    "bullets": [
-    "Meet the Lamplighter at his desk in Lanternhall. He speaks in speech bubbles"
+    "Weekly Deeds: foes felled in the Ember Pit now count toward every slaying deed, not only \"Fell foes in the Pit\"",
+    "\"Good sport!\" comes back in the week of 22 February for anyone who missed it"
    ]
   },
   {
-   "version": "0.64.3",
-   "date": "2026-11-27",
+   "version": "0.72.2",
+   "date": "2026-11-29",
    "bullets": [
-    "The Crier's Board pages through all of the hall's current news, not just the newest notice"
+    "Weekly Deeds: \"Slay foes by your own arrow\" counts only the arrow that fells the foe, in the Ember Pit too, and never a bat the bell knocked down after your shot",
+    "Showing a word to your party now counts in the Practice Yard and the Ember Pit as well",
+    "Deed prizes start on 14 December. Until then the deeds are for practice. Deed messages now wait their turn on screen instead of hiding behind other messages"
    ]
   },
   {
-   "version": "0.64.2",
-   "date": "2026-11-27",
-   "title": "Badges",
+   "version": "0.72.1",
+   "date": "2026-11-29",
    "bullets": [
-    "Five free badges to earn: Triumph!, Ironheart!, None fell!, Kingbreaker! and Hammer down!"
+    "Weekly Deeds: grounding Cinderwings now asks for 25. A bat the bell drops down the shaft counts, and gives its XP, only for the player who rang; the gold bat counts as a Cinderwing and as a gilded foe",
+    "The Bearer's Guide has a new tip: ring the bell when the bats swarm, and stunned bats fall to one blow",
+    "The Crier's Board page tabs now sit on the corkboard by the sheet's lower corners"
    ]
   },
   {
-   "version": "0.64.1",
-   "date": "2026-11-26",
+   "version": "0.72.0",
+   "date": "2026-11-29",
    "bullets": [
-    "Credits are in the Comfort tab"
+    "The Cinder Belfry's bell now works as in the VR game: a warning toll, then the full toll, then the roosts go quiet, one toll at a time. Pull a rope too soon and it tells you",
+    "Bats now shoot one at a time with a slightly varied wind-up, and a bat that can't see you moves to a new spot"
    ]
   },
   {
-   "version": "0.64.0",
-   "date": "2026-11-26",
-   "title": "Fair Play",
+   "version": "0.71.1",
+   "date": "2026-11-28",
    "bullets": [
-    "Party stones no longer wait forever: once most of the party is on, a short countdown brings everyone along",
-    "Step away from the game and you're marked Away, so the rest of the party can carry on",
-    "The fellowship can vote to head home together, or to part ways with a bearer who's spoiling the fun",
-    "Keys, seals and bell-weights can't be hoarded: held too long, they slip back where they belong"
+    "Fixed: winning a quest now fills the Hall of Glories, even if the crown was carried off and never set on its pedestal",
+    "Fixed: the Lamplighter's words are no longer cut off by the sign beside his desk"
    ]
   }
  ]
