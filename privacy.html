@@ -20,7 +20,7 @@
 
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective November 27, 2026</p>
+<p class="meta">Lanternhall &middot; Effective November 30, 2026</p>
 
 <p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
@@ -58,6 +58,22 @@ player you reported. It never holds voice recordings. The full report is kept on
 files it with Unity's Moderation service, which receives only your anonymous player ID, the reported player's anonymous player
 ID and the reason. The full report reaches us only if you send it yourself, by email or as a direct message to a moderator
 (the report page on this website reads it in your browser and does not send it anywhere).</li>
+<li><b>The letterbox on Meta Quest.</b> If you write to us from the Makers' Post in the hall or the letterbox page of your Wayglass,
+we receive: the kind of letter (bug, idea or other) and any quick choices you tapped; your words, up to 300 characters, after the
+game's own word filter has blanked out rude words and replaced anything that looks like an email address, a web link or a long
+number; the game version and build; your headset model (Quest 3, Quest 3S or other); where in the game you were (the room or
+quest, the area, and your rough position and facing); how many players were with you and whether you were online or solo; the
+game's frame rate over the last few seconds; your four comfort settings; and, if the game hit an error that session, the type of
+error and where in our code it happened (never its message). Quest has no Roblox-style text filter, so please don't write names,
+places or numbers of your own.</li>
+<li>To stop spam, the game sends a short-lived sign-in token from Unity with each letter. Our relay checks it with Unity and turns
+your anonymous Unity player ID into a pseudonymous tag (a keyed hash, as on Roblox). The letter keeps only the tag, never the player
+ID, your name, your hall code, your voice or anything about other players. Your IP address is used, in scrambled form, only to
+limit how many letters can be sent, and is not kept with the letter. Your Wayglass's Safety page shows your tag, so you can quote it
+to us if you want your letters deleted.</li>
+<li>Letters travel through our relay on Cloudflare and are kept as items in a private GitHub repository, with a short alert (without
+your words) in a private Discord channel, and are deleted after 12 months. If the game can't reach the relay when you post, that letter waits
+on your headset and is sent the next time you're online, or dropped after 7 days.</li>
 <li><b>Hall news.</b> The game reads a small public notice file (<code>notice.json</code>) from this website when it starts and
 every few minutes while you play. Nothing about you is sent with it beyond what any web request carries (such as your IP
 address, seen by GitHub Pages, which hosts this site). Offline, it is skipped.</li>
