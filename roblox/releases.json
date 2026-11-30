@@ -2,6 +2,13 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.1",
+   "date": "2026-11-30",
+   "bullets": [
+    "Hats, crowns and caps now sit snugly on every head shape, and no longer float high or look too big on heads with ears or fluff"
+   ]
+  },
+  {
    "version": "0.75.0",
    "date": "2026-11-30",
    "title": "Drawn Stickers",
@@ -84,14 +91,6 @@
     "Weekly Deeds: grounding Cinderwings now asks for 25. A bat the bell drops down the shaft counts, and gives its XP, only for the player who rang; the gold bat counts as a Cinderwing and as a gilded foe",
     "The Bearer's Guide has a new tip: ring the bell when the bats swarm, and stunned bats fall to one blow",
     "The Crier's Board page tabs now sit on the corkboard by the sheet's lower corners"
-   ]
-  },
-  {
-   "version": "0.72.0",
-   "date": "2026-11-29",
-   "bullets": [
-    "The Cinder Belfry's bell now works as in the VR game: a warning toll, then the full toll, then the roosts go quiet, one toll at a time. Pull a rope too soon and it tells you",
-    "Bats now shoot one at a time with a slightly varied wind-up, and a bat that can't see you moves to a new spot"
    ]
   }
  ]
