@@ -2,6 +2,13 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.5",
+   "date": "2026-12-01",
+   "bullets": [
+    "The Hearthbrick Frame's bricks read brighter, with cream mortar lines"
+   ]
+  },
+  {
    "version": "0.75.4",
    "date": "2026-12-01",
    "bullets": [
@@ -86,14 +93,6 @@
     "A sixth roost hangs by the great bell. The exit opens once every roost is ash and the Bell Chamber is clear, and the plaque on the exit stone counts them",
     "A roost's first few bats give rewards as before; later ones crumble to ash and give nothing. Every burnt roost rewards everyone in the tower, with a bonus for all six",
     "Weekly Deeds: ground 40 Cinderwings (was 25), and fell 35 foes with your own arrows (was 25)"
-   ]
-  },
-  {
-   "version": "0.72.3",
-   "date": "2026-11-29",
-   "bullets": [
-    "Weekly Deeds: foes felled in the Ember Pit now count toward every slaying deed, not only \"Fell foes in the Pit\"",
-    "\"Good sport!\" comes back in the week of 22 February for anyone who missed it"
    ]
   }
  ]
