@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.3",
+   "date": "2026-12-01",
+   "title": "The Hearthbrick Frame",
+   "bullets": [
+    "The Hearthbrick Frame, a Weekly Deeds prize still to come, is now a proper brick name plate with a little lit hearth in its corner",
+    "When a frame is the week's prize, the Deed Board shows your own name in it, big enough to read on a phone",
+    "The Deed Board's prize name fits on one line, and the Coming next card no longer hides its words behind the board's edge. When next week's prize is a Deed Seal, it says so",
+    "Your name on the Robing Board plate is now in proportion to the plate",
+    "The Bearer's Guide books give a soft thump as they open and close"
+   ]
+  },
+  {
    "version": "0.75.1",
    "date": "2026-11-30",
    "bullets": [
@@ -82,15 +94,6 @@
     "Weekly Deeds: \"Slay foes by your own arrow\" counts only the arrow that fells the foe, in the Ember Pit too, and never a bat the bell knocked down after your shot",
     "Showing a word to your party now counts in the Practice Yard and the Ember Pit as well",
     "Deed prizes start on 14 December. Until then the deeds are for practice. Deed messages now wait their turn on screen instead of hiding behind other messages"
-   ]
-  },
-  {
-   "version": "0.72.1",
-   "date": "2026-11-29",
-   "bullets": [
-    "Weekly Deeds: grounding Cinderwings now asks for 25. A bat the bell drops down the shaft counts, and gives its XP, only for the player who rang; the gold bat counts as a Cinderwing and as a gilded foe",
-    "The Bearer's Guide has a new tip: ring the bell when the bats swarm, and stunned bats fall to one blow",
-    "The Crier's Board page tabs now sit on the corkboard by the sheet's lower corners"
    ]
   }
  ]
