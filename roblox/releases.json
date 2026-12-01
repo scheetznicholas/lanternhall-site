@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.6",
+   "date": "2026-12-01",
+   "bullets": [
+    "Finished deeds show a green ✓",
+    "Deeds say \"once\" when they mean once, and \"Journey with 3 other bearers\"",
+    "In Deed Seal weeks a red wax seal stands on the Deed Board's prize easel",
+    "Long Wayglass notices no longer end a line on a little word like \"the\""
+   ]
+  },
+  {
    "version": "0.75.5",
    "date": "2026-12-01",
    "bullets": [
@@ -82,17 +92,6 @@
     "The Gatehouse levers now say ready, held down or latched on their prompt, not by lamp colour alone",
     "The Notices page now keeps the Crier's Board notices too, so you can read them again anywhere",
     "Weekly Deeds now match the Quest version's each week"
-   ]
-  },
-  {
-   "version": "0.73.0",
-   "date": "2026-11-29",
-   "title": "Burn the Roosts",
-   "bullets": [
-    "The Cinder Belfry's roosts keep breeding bats until you burn them. Hold your bow by one of the eight pitch torches and your next arrow catches fire: shoot it at a roost to set it ablaze",
-    "A sixth roost hangs by the great bell. The exit opens once every roost is ash and the Bell Chamber is clear, and the plaque on the exit stone counts them",
-    "A roost's first few bats give rewards as before; later ones crumble to ash and give nothing. Every burnt roost rewards everyone in the tower, with a bonus for all six",
-    "Weekly Deeds: ground 40 Cinderwings (was 25), and fell 35 foes with your own arrows (was 25)"
    ]
   }
  ]
