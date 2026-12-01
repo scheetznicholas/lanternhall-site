@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.4",
+   "date": "2026-12-01",
+   "bullets": [
+    "Wayglass notices keep their own line breaks and shrink a little before wrapping, so none get cut off",
+    "The Delver's Lamp Helm now shows 🏮 and sticker prizes 💬",
+    "The Hall of Glories, Guide stand and Practice Yard signs stay readable from farther across the hall"
+   ]
+  },
+  {
    "version": "0.75.3",
    "date": "2026-12-01",
    "title": "The Hearthbrick Frame",
@@ -85,15 +94,6 @@
    "bullets": [
     "Weekly Deeds: foes felled in the Ember Pit now count toward every slaying deed, not only \"Fell foes in the Pit\"",
     "\"Good sport!\" comes back in the week of 22 February for anyone who missed it"
-   ]
-  },
-  {
-   "version": "0.72.2",
-   "date": "2026-11-29",
-   "bullets": [
-    "Weekly Deeds: \"Slay foes by your own arrow\" counts only the arrow that fells the foe, in the Ember Pit too, and never a bat the bell knocked down after your shot",
-    "Showing a word to your party now counts in the Practice Yard and the Ember Pit as well",
-    "Deed prizes start on 14 December. Until then the deeds are for practice. Deed messages now wait their turn on screen instead of hiding behind other messages"
    ]
   }
  ]
