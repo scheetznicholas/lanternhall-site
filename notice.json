@@ -3,12 +3,12 @@
  "updated": "2026-11-29T07:09:13Z",
  "latest": {
   "Beta": {
-   "version": "0.24.1",
-   "code": 2410
+   "version": "0.24.2",
+   "code": 2420
   },
   "Alpha": {
-   "version": "0.24.1",
-   "code": 2411
+   "version": "0.24.2",
+   "code": 2421
   }
  },
  "notices": [
