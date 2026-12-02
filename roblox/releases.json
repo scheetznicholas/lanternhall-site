@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.7",
+   "date": "2026-12-02",
+   "bullets": [
+    "Wall panels and stone base courses now stop short of every door, gate and arch, with a finished end",
+    "They no longer run behind the hall's Grand Doors, across the Gatehouse gateways or under the Armory's great gate"
+   ]
+  },
+  {
    "version": "0.75.6",
    "date": "2026-12-01",
    "bullets": [
@@ -78,20 +86,6 @@
     "Notices you haven't read are marked with a ✨, on the notice, the Notices tab and the Wayglass button. Read it there or at the Crier's Board and the mark goes away",
     "A notice that ends now says when: \"Till Dec 4\"",
     "On phones, the hearts, the downed line, messages, title cards and the boss bar no longer overlap"
-   ]
-  },
-  {
-   "version": "0.74.0",
-   "date": "2026-11-29",
-   "title": "Captions and Streamer Mode",
-   "bullets": [
-    "When you're downed, your card says what got you: \"Felled by a Thornshot's arrow\"",
-    "At the end of a run, one line shows your nearest reward: the next Lantern Pass level that gives something, or the deed you're closest to",
-    "New in Comfort: Captions show the important sounds as words at the bottom of the screen (the great bell, the ember tide, a king's roar, the bats growing bold, and more)",
-    "New in Comfort: Streamer Mode hides the hall's code and other players' names on your screen. Roblox's own chat still shows names",
-    "The Gatehouse levers now say ready, held down or latched on their prompt, not by lamp colour alone",
-    "The Notices page now keeps the Crier's Board notices too, so you can read them again anywhere",
-    "Weekly Deeds now match the Quest version's each week"
    ]
   }
  ]
