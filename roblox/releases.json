@@ -2,6 +2,13 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.15",
+   "date": "2026-12-04",
+   "bullets": [
+    "Shards from a smashed pot or crate no longer shove or trip up foes. They pass through every creature and still land on the floor"
+   ]
+  },
+  {
    "version": "0.75.14",
    "date": "2026-12-04",
    "title": "Arrows and Iron",
@@ -81,14 +88,6 @@
    "date": "2026-11-29",
    "bullets": [
     "A burning roost in the Cinder Belfry now really burns: flames, smoke and embers grow over it, it gives off a warm light, and it collapses in a burst of sparks into a smouldering heap"
-   ]
-  },
-  {
-   "version": "0.74.2",
-   "date": "2026-11-29",
-   "bullets": [
-    "The Cinder Belfry is kinder to solo players: on your own you face at most 4 bats at once (was 5). Parties are unchanged",
-    "The gilded bat now stays in the Bell Chamber instead of straying to the floors below"
    ]
   }
  ]
