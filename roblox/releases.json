@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.16",
+   "date": "2026-12-04",
+   "bullets": [
+    "When the First King falls, pot and crate shards settle on his broken stones and his crown instead of dropping through them",
+    "The Ember Pit's heavy foes (Ironback, Hulker and Anvilgrim) no longer stand stuck behind a brazier: they find their way round it, and the heavy walls still keep them off the platforms"
+   ]
+  },
+  {
    "version": "0.75.15",
    "date": "2026-12-04",
    "bullets": [
@@ -81,13 +89,6 @@
     "The stickers you win at Lantern Pass levels 33 to 50 and from the Weekly Deeds now have their own drawn art, the same as on Quest",
     "Some Lantern Pass rewards have new icons, and three trails have truer colours",
     "When a new version arrives, a line as you join points you to what's new on the Wayglass"
-   ]
-  },
-  {
-   "version": "0.74.3",
-   "date": "2026-11-29",
-   "bullets": [
-    "A burning roost in the Cinder Belfry now really burns: flames, smoke and embers grow over it, it gives off a warm light, and it collapses in a burst of sparks into a smouldering heap"
    ]
   }
  ]
