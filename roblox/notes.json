@@ -1,6 +1,7 @@
 {
  "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
  "notes": {
+  "0.75.19": {"bullets": ["Ring the Ember Pit's bell right after a wave and it tolls every time now", "The First King's crown settles properly after his fall, and no longer gets stuck half-buried"]},
   "0.75.18": {"bullets": ["The Ember Pit's heavy foes no longer get stuck in the south arch and the arch corners on their way in, so they reach the fight much sooner", "The great anvil and its tools now stand in the weapon alcove, and two braziers and a crate have shifted a step to clear the way"]},
   "0.75.17": {"bullets": ["The Ember Pit's heavy foes no longer get caught on the Pit bell: they walk round it to reach you, and the bell rings just as before"]},
   "0.75.16": {"bullets": ["When the First King falls, pot and crate shards settle on his broken stones and his crown instead of dropping through them", "The Ember Pit's heavy foes (Ironback, Hulker and Anvilgrim) no longer stand stuck behind a brazier: they find their way round it, and the heavy walls still keep them off the platforms"]},

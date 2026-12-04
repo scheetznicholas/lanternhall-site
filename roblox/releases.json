@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.19",
+   "date": "2026-12-04",
+   "bullets": [
+    "Ring the Ember Pit's bell right after a wave and it tolls every time now",
+    "The First King's crown settles properly after his fall, and no longer gets stuck half-buried"
+   ]
+  },
+  {
    "version": "0.75.18",
    "date": "2026-12-04",
    "bullets": [
@@ -75,18 +83,6 @@
     "Wayglass notices keep their own line breaks and shrink a little before wrapping, so none get cut off",
     "The Delver's Lamp Helm now shows 🏮 and sticker prizes 💬",
     "The Hall of Glories, Guide stand and Practice Yard signs stay readable from farther across the hall"
-   ]
-  },
-  {
-   "version": "0.75.3",
-   "date": "2026-12-01",
-   "title": "The Hearthbrick Frame",
-   "bullets": [
-    "The Hearthbrick Frame, a Weekly Deeds prize still to come, is now a proper brick name plate with a little lit hearth in its corner",
-    "When a frame is the week's prize, the Deed Board shows your own name in it, big enough to read on a phone",
-    "The Deed Board's prize name fits on one line, and the Coming next card no longer hides its words behind the board's edge. When next week's prize is a Deed Seal, it says so",
-    "Your name on the Robing Board plate is now in proportion to the plate",
-    "The Bearer's Guide books give a soft thump as they open and close"
    ]
   }
  ]
