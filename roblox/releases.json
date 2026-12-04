@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.14",
+   "date": "2026-12-04",
+   "title": "Arrows and Iron",
+   "bullets": [
+    "Your own name tag fades away on your screen while you fight, so it no longer gets in the way of your bow. It comes back a few seconds after the fight. Everyone else still sees it",
+    "Arrows stick only in the iron bars of a barred gate. A shot through an open square glances off and drops on your side, and stuck arrows fall when the gate lifts",
+    "A grille lowering in the Gallery of Kings gently eases you out from under it to the nearer side, with no harm done",
+    "Arrows that glance off or shake loose lie on the floor for a few seconds, then shrink away",
+    "A pot or crate that comes back never shoves a player who is standing where it was, and the shards of a smashed one no longer jostle you or stop your arrows. A dropped coin pouch or a crown you set down lands on the floor, never on top of a shard"
+   ]
+  },
+  {
    "version": "0.75.7",
    "date": "2026-12-02",
    "bullets": [
@@ -77,15 +89,6 @@
    "bullets": [
     "The Cinder Belfry is kinder to solo players: on your own you face at most 4 bats at once (was 5). Parties are unchanged",
     "The gilded bat now stays in the Bell Chamber instead of straying to the floors below"
-   ]
-  },
-  {
-   "version": "0.74.1",
-   "date": "2026-11-29",
-   "bullets": [
-    "Notices you haven't read are marked with a ✨, on the notice, the Notices tab and the Wayglass button. Read it there or at the Crier's Board and the mark goes away",
-    "A notice that ends now says when: \"Till Dec 4\"",
-    "On phones, the hearts, the downed line, messages, title cards and the boss bar no longer overlap"
    ]
   }
  ]
