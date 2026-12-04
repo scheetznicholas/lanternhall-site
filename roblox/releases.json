@@ -2,6 +2,13 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.75.17",
+   "date": "2026-12-04",
+   "bullets": [
+    "The Ember Pit's heavy foes no longer get caught on the Pit bell: they walk round it to reach you, and the bell rings just as before"
+   ]
+  },
+  {
    "version": "0.75.16",
    "date": "2026-12-04",
    "bullets": [
@@ -79,16 +86,6 @@
    "date": "2026-11-30",
    "bullets": [
     "Hats, crowns and caps now sit snugly on every head shape, and no longer float high or look too big on heads with ears or fluff"
-   ]
-  },
-  {
-   "version": "0.75.0",
-   "date": "2026-11-30",
-   "title": "Drawn Stickers",
-   "bullets": [
-    "The stickers you win at Lantern Pass levels 33 to 50 and from the Weekly Deeds now have their own drawn art, the same as on Quest",
-    "Some Lantern Pass rewards have new icons, and three trails have truer colours",
-    "When a new version arrives, a line as you join points you to what's new on the Wayglass"
    ]
   }
  ]
