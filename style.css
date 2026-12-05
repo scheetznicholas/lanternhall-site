@@ -189,6 +189,24 @@ footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; 
 .way .cta { margin-top: auto; }
 .way .badge { margin-top: 10px; }
 
+/* press kit (press.html) */
+.press-top { max-width: 780px; }
+.press-top h1 { font-family: "Cinzel Decorative", serif; color: var(--gold); font-size: 34px; margin: 10px 0 4px; }
+.press-hook { color: var(--ember); font-weight: 700; font-size: 20px; margin: 0 0 10px; }
+.press-top p { color: var(--dim); }
+.press-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 18px; margin: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.press-facts dt { font-weight: 700; color: var(--gold); }
+.press-facts dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+.press-art { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.press-art figure { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+.press-art figure > a { margin: auto 0; }
+.press-art img { width: 100%; height: auto; }
+.press-art .press-icon { width: 160px; border-radius: 24px; margin: 0 auto; }
+.press-art figcaption { color: var(--dim); font-size: 14px; }
+.press-wide { grid-column: 1 / -1; }
+@media (max-width: 480px) { .press-facts { grid-template-columns: 1fr; gap: 2px; } .press-facts dd { margin-bottom: 8px; } }
+
 /* updates: the Meta Quest / Roblox tabs (no script: the Roblox pane shows while #roblox is the target) */
 .rel-tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--line); margin: 0 0 6px; }
 .rel-tabs a { padding: 8px 16px; margin-bottom: -1px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0;

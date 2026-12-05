@@ -523,6 +523,89 @@ UPDATES = head("Updates: Lanternhall", "Release notes for Lanternhall, the co-op
 </main>
 """ + FOOT
 
+# ---------------------------------------------------------------- press.html: the press kit (draft; no nav link until Nick says so)
+# Every fact here is on the home page or in the game bible. No store links yet: ROBLOX_URL is None and there is no Meta store URL.
+PRESS_DIR = "assets/press/"
+PRESS_SHOTS = [   # (file in assets/press/, caption, alt)
+    ("lanternhall-01-emberking.jpg", "A party of four faces the Emberking in his throne dome",
+     "Four Lantern Folk adventurers face the armoured Emberking before his throne"),
+    ("lanternhall-02-hall.jpg", "Lanternhall, the hall where every party gathers",
+     "The main hall of Lanternhall with its great lantern, notice boards and the Hall of Glories"),
+    ("lanternhall-03-fellowship-board.jpg", "The Fellowship Board and the gate to the Ember Pit",
+     "The Fellowship Board for Quick Play and private halls, beside the Ember Pit gate"),
+    ("lanternhall-04-first-king.jpg", "The First King wakes in the Gallery of Kings",
+     "The giant stone First King on his dais, the Gilded Hulker beside him"),
+    ("lanternhall-05-throne-dome.jpg", "The Emberking's throne dome",
+     "The Emberking's throne dome, banners hung on its great pillars"),
+    ("lanternhall-06-belfry-lift.jpg", "Riding the Cinder Belfry lift",
+     "The Cinder Belfry lift climbing its shaft"),
+    ("lanternhall-07-boiler-house.jpg", "Turn the valves in the Forge Boiler House",
+     "The great boiler in the Forge Boiler House"),
+    ("lanternhall-08-bell-chamber.jpg", "Ring the great bell in the Bell Chamber",
+     "The great bell hanging in the Bell Chamber"),
+    ("lanternhall-09-robing-room.jpg", "Dress your avatar in the Robing Room",
+     "Trying on a hat at the Robing Board in the Robing Room"),
+]
+PRESS_FACTS = [
+    ("Title", "Lanternhall"),
+    ("Developer", "Lanternhall"),
+    ("Platforms", "Meta Quest 3 and 3S (VR) &middot; Roblox (PC, phone and tablet)"),
+    ("Genre", "Co-op quest adventure: sword, shield and bow combat, castle puzzles, boss fights and a wave arena"),
+    ("Players", "1&ndash;4 player co-op parties; on Quest, halls hold up to 8"),
+    ("Price", "Free to play"),
+    ("Release", "Open beta in December &middot; full release January"),
+    ("Website", '<a href="https://lanternhallvr.com/">lanternhallvr.com</a>'),
+    ("Contact", f'<a href="mailto:{MAIL}">{MAIL}</a>'),
+    ("Follow", f'<a href="{YT}">YouTube</a> &middot; <a href="{TWITCH}">Twitch</a> &middot; <a href="{X_URL}">X</a> &middot; '
+               f'<a href="{INSTAGRAM}">Instagram</a> &middot; <a href="{DISCORD}">Discord</a>'),
+]
+
+
+def press_shot(f, cap, alt):
+    return (f'<figure><a href="{PRESS_DIR}{f}"><img src="{PRESS_DIR}{f}" alt="{html.escape(alt)}" loading="lazy"></a>'
+            f'<figcaption>{html.escape(cap)} &middot; <a href="{PRESS_DIR}{f}">Full size</a></figcaption></figure>')
+
+
+PRESS = head("Press kit: Lanternhall", "Facts, art and screenshots for Lanternhall, the co-op lantern quest game for Meta Quest and Roblox.",
+             "press.html", og_image=PRESS_DIR + "lanternhall-01-emberking.jpg") + f"""
+<main class="press">
+<div class="press-top">
+<h1>Press kit</h1>
+<p class="press-hook">Co-op lantern quests: play in VR on Quest, or on Roblox.</p>
+<p>Lanternhall is a co-op quest game for up to four friends. Gather your party in Lanternhall, a cozy hall of lanterns, then
+step through the gate into Cinderkeep, a lantern-lit castle of puzzles, ash creatures and two great bosses: the First King and
+the Emberking. Once the keep is beaten, the Ember Pit's waves keep you coming back for one more run.</p>
+</div>
+<section>
+<h2>Fact sheet</h2>
+<dl class="press-facts">{"".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in PRESS_FACTS)}</dl>
+</section>
+<section>
+<h2>Logo and art</h2>
+<div class="press-art">
+<figure class="card"><a href="{PRESS_DIR}lanternhall-logo.png"><img src="{PRESS_DIR}lanternhall-logo.png" alt="The Lanternhall wordmark" loading="lazy"></a>
+<figcaption>Wordmark, transparent PNG &middot; <a href="{PRESS_DIR}lanternhall-logo.png">Download</a></figcaption></figure>
+<figure class="card"><a href="assets/icon-512.png"><img class="press-icon" src="assets/icon-512.png" alt="The Lanternhall app icon" loading="lazy"></a>
+<figcaption>App icon, 512 &times; 512 PNG &middot; <a href="assets/icon-512.png">Download</a></figcaption></figure>
+<figure class="card press-wide"><a href="{PRESS_DIR}lanternhall-key-art.jpg"><img src="{PRESS_DIR}lanternhall-key-art.jpg" alt="Key art: four Lantern Folk adventurers face the Emberking under the Lanternhall wordmark" loading="lazy"></a>
+<figcaption>Key art banner &middot; <a href="{PRESS_DIR}lanternhall-key-art.jpg">Download</a></figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Screenshots</h2>
+<div class="shots">{"".join(press_shot(*s) for s in PRESS_SHOTS)}</div>
+</section>
+<section>
+<h2>GIFs and clips</h2>
+<p class="note">Coming soon. Until then, see <a href="{YT}">our YouTube channel</a>.</p>
+</section>
+<section>
+<h2>Contact</h2>
+<p>For press questions or more art, email <a href="mailto:{MAIL}">{MAIL}</a>.</p>
+</section>
+</main>
+""" + FOOT
+
 NOTFOUND = head("Lost in the keep: Lanternhall", "Page not found.", "") + """
 <main class="doc" style="text-align:center"><h1>Lost in the keep</h1>
 <p class="meta">That page isn't here. Maybe it fell down the Belfry shaft.</p>
@@ -839,7 +922,8 @@ pre{white-space:pre-wrap;margin:0;color:var(--dim);font-size:.85rem}
 
 build_notice()
 for name, body in [("index.html", INDEX), ("guide.html", build_guide()), ("updates.html", UPDATES), ("support.html", SUPPORT),
-                   ("privacy.html", PRIVACY), ("terms.html", TERMS), ("404.html", NOTFOUND), ("report.html", REPORT)]:
+                   ("privacy.html", PRIVACY), ("terms.html", TERMS), ("404.html", NOTFOUND), ("report.html", REPORT),
+                   ("press.html", PRESS)]:
     open(name, "w", encoding="utf-8", newline="\n").write(body)
 open("CNAME", "w", newline="\n").write("lanternhallvr.com\n")
 open(".nojekyll", "w").write("")
