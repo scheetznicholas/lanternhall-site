@@ -205,6 +205,8 @@ footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; 
 .press-art .press-icon { width: 160px; border-radius: 24px; margin: 0 auto; }
 .press-art figcaption { color: var(--dim); font-size: 14px; }
 .press-wide { grid-column: 1 / -1; }
+.press h3 { margin: 22px 0 10px; color: var(--gold); }
+.shots img.phone { object-fit: contain; background: #000; }
 @media (max-width: 480px) { .press-facts { grid-template-columns: 1fr; gap: 2px; } .press-facts dd { margin-bottom: 8px; } }
 
 /* updates: the Meta Quest / Roblox tabs (no script: the Roblox pane shows while #roblox is the target) */

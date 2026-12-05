@@ -524,7 +524,8 @@ UPDATES = head("Updates: Lanternhall", "Release notes for Lanternhall, the co-op
 """ + FOOT
 
 # ---------------------------------------------------------------- press.html: the press kit (draft; no nav link until Nick says so)
-# Every fact here is on the home page or in the game bible. No store links yet: ROBLOX_URL is None and there is no Meta store URL.
+# Every fact here is on the home page or in the game bible. Roblox is out now (Nick 12-05): the fact sheet links ROBLOX_URL.
+# There is no Meta store URL yet.
 PRESS_DIR = "assets/press/"
 PRESS_SHOTS = [   # (file in assets/press/, caption, alt)
     ("lanternhall-01-emberking.jpg", "A party of four faces the Emberking in his throne dome",
@@ -546,6 +547,20 @@ PRESS_SHOTS = [   # (file in assets/press/, caption, alt)
     ("lanternhall-09-robing-room.jpg", "Dress your avatar in the Robing Room",
      "Trying on a hat at the Robing Board in the Robing Room"),
 ]
+# Roblox shots (Studio Play captures, 2026-12-05; raw takes in the Roblox repo's docs/qa/captures/press-0512/).
+# (file, caption, alt, img class): "phone" shows the whole phone screen instead of a 16:9 crop.
+PRESS_ROBLOX_SHOTS = [
+    ("lanternhall-roblox-01-hub.jpg", "Lanternhall, the hall where every party gathers, on Roblox",
+     "The Lanternhall atrium on Roblox: the First Lantern on its stone plinth, the hearth and the notice boards", ""),
+    ("lanternhall-roblox-02-ashen-hall.jpg", "Torch in hand as a Hulker wakes in the Ashen Hall, on Roblox",
+     "A Roblox avatar holds a torch in the Ashen Hall while a Hulker hurls fire and Cindershanks close in", ""),
+    ("lanternhall-roblox-03-ember-king.jpg", "Facing the Emberking in his throne dome, on Roblox",
+     "The Emberking raises his sword over a Roblox avatar with sword and shield before the throne", ""),
+    ("lanternhall-roblox-04-ember-pit.jpg", "Holding the Ember Pit against a wave, on Roblox",
+     "A Roblox avatar fights Cindershanks and an Ironback beside the wave brazier in the Ember Pit", ""),
+    ("lanternhall-roblox-05-phone.jpg", "The Ember Pit on a phone, with touch controls, on Roblox",
+     "Lanternhall on a phone screen: hearts, a joystick and Attack, Shield and Run buttons mid-fight in the Ember Pit", "phone"),
+]
 PRESS_FACTS = [
     ("Title", "Lanternhall"),
     ("Developer", "Lanternhall"),
@@ -553,7 +568,8 @@ PRESS_FACTS = [
     ("Genre", "Co-op quest adventure: sword, shield and bow combat, castle puzzles, boss fights and a wave arena"),
     ("Players", "1&ndash;4 player co-op parties; on Quest, halls hold up to 8"),
     ("Price", "Free to play"),
-    ("Release", "Open beta in December &middot; full release January"),
+    ("Release", "Roblox: out now &middot; Meta Quest: open beta in December, full release January"),
+    *([("Play", f'<a href="{ROBLOX_URL}">Play on Roblox</a>')] if ROBLOX_URL else []),
     ("Website", '<a href="https://lanternhallvr.com/">lanternhallvr.com</a>'),
     ("Contact", f'<a href="mailto:{MAIL}">{MAIL}</a>'),
     ("Follow", f'<a href="{YT}">YouTube</a> &middot; <a href="{TWITCH}">Twitch</a> &middot; <a href="{X_URL}">X</a> &middot; '
@@ -561,8 +577,9 @@ PRESS_FACTS = [
 ]
 
 
-def press_shot(f, cap, alt):
-    return (f'<figure><a href="{PRESS_DIR}{f}"><img src="{PRESS_DIR}{f}" alt="{html.escape(alt)}" loading="lazy"></a>'
+def press_shot(f, cap, alt, cls=""):
+    c = f' class="{cls}"' if cls else ""
+    return (f'<figure><a href="{PRESS_DIR}{f}"><img{c} src="{PRESS_DIR}{f}" alt="{html.escape(alt)}" loading="lazy"></a>'
             f'<figcaption>{html.escape(cap)} &middot; <a href="{PRESS_DIR}{f}">Full size</a></figcaption></figure>')
 
 
@@ -594,6 +611,8 @@ the Emberking. Once the keep is beaten, the Ember Pit's waves keep you coming ba
 <section>
 <h2>Screenshots</h2>
 <div class="shots">{"".join(press_shot(*s) for s in PRESS_SHOTS)}</div>
+<h3>On Roblox</h3>
+<div class="shots">{"".join(press_shot(*s) for s in PRESS_ROBLOX_SHOTS)}</div>
 </section>
 <section>
 <h2>GIFs and clips</h2>
