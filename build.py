@@ -514,7 +514,7 @@ UPDATES = head("Updates: Lanternhall", "Release notes for Lanternhall, the co-op
 <h1>Updates</h1>
 <p class="meta">Release notes for every build of Lanternhall, newest first.</p>
 <section class="rel-pane" id="roblox">{rel_tabs("roblox")}
-<p class="meta">The Roblox version opens its public beta in December, with the full release in January. These are its latest updates.</p>
+<p class="meta">The Roblox version is out now. These are its latest updates.</p>
 {"".join(roblox_release_html(r) for r in ROBLOX_RELEASES)}
 </section>
 <section class="rel-pane" id="quest">{rel_tabs("quest")}
