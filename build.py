@@ -8,6 +8,7 @@ YT = "https://www.youtube.com/@LanternhallGames"
 TWITCH = "https://www.twitch.tv/lanternhall"
 X_URL = "https://x.com/lanternhallvr"
 INSTAGRAM = "https://www.instagram.com/lanternhallvr/"
+FACEBOOK = "https://www.facebook.com/profile.php?id=61597316697511"
 DISCORD = "https://discord.gg/UpqXYN8GYB"   # permanent invite (Nick 2026-11-28)
 MAIL = "support@lanternhallvr.com"
 # The legal pages' source note (an HTML comment, never shown). Drop it once an attorney has reviewed them.
@@ -91,7 +92,7 @@ VERSION = (f'<a class="ver" href="updates.html">v{LATEST["version"]} {LATEST.get
 
 FOOT = f"""<footer><div class="foot-in">
 <span>&copy; 2026 Nicholas Scheetz, d/b/a Lanternhall Games. Lanternhall&trade;</span>{VERSION}
-<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="press.html">Press</a><a href="{YT}" aria-label="Lanternhall on YouTube">YouTube</a><a href="{TWITCH}" aria-label="Lanternhall on Twitch">Twitch</a><a href="{X_URL}" aria-label="Lanternhall on X">X</a><a href="{INSTAGRAM}" aria-label="Lanternhall on Instagram">Instagram</a><a href="{DISCORD}" aria-label="Join the Lanternhall Discord">Discord</a><a href="mailto:{MAIL}">{MAIL}</a></nav>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="press.html">Press</a><a href="{YT}" aria-label="Lanternhall on YouTube">YouTube</a><a href="{TWITCH}" aria-label="Lanternhall on Twitch">Twitch</a><a href="{X_URL}" aria-label="Lanternhall on X">X</a><a href="{INSTAGRAM}" aria-label="Lanternhall on Instagram">Instagram</a><a href="{FACEBOOK}" aria-label="Lanternhall on Facebook">Facebook</a><a href="{DISCORD}" aria-label="Join the Lanternhall Discord">Discord</a><a href="mailto:{MAIL}">{MAIL}</a></nav>
 </div></footer>
 </body></html>
 """
@@ -573,7 +574,7 @@ PRESS_FACTS = [
     ("Website", '<a href="https://lanternhallvr.com/">lanternhallvr.com</a>'),
     ("Contact", f'<a href="mailto:{MAIL}">{MAIL}</a>'),
     ("Follow", f'<a href="{YT}">YouTube</a> &middot; <a href="{TWITCH}">Twitch</a> &middot; <a href="{X_URL}">X</a> &middot; '
-               f'<a href="{INSTAGRAM}">Instagram</a> &middot; <a href="{DISCORD}">Discord</a>'),
+               f'<a href="{INSTAGRAM}">Instagram</a> &middot; <a href="{FACEBOOK}">Facebook</a> &middot; <a href="{DISCORD}">Discord</a>'),
 ]
 
 
