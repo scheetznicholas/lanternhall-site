@@ -14,7 +14,7 @@ MAIL = "support@lanternhallvr.com"
 DRAFT_NOTE = "Draft reviewed by Claude, pending attorney review."
 # The Roblox place's public link. None until the place is public: the home page's Roblox card then shows only its badge.
 # Set it to the place URL and the card gains a "Play on Roblox" button.
-ROBLOX_URL = None
+ROBLOX_URL = "https://www.roblox.com/games/106954155577501/Lanternhall"
 ROBLOX_CTA = (f'<div class="cta"><a class="btn" href="{ROBLOX_URL}">Play on Roblox</a></div>' if ROBLOX_URL else "")
 
 import glob, html, json, os, re
@@ -112,7 +112,7 @@ and fight your way through Cinderkeep to the throne of the Emberking.</p>
 <div class="card way"><h3>🎮 Roblox</h3><p class="way-for">PC, phone and tablet</p>
 <p>The same hall and the same quests, built for Roblox. Gather your party in Lanternhall and fight through Cinderkeep
 with mouse or touch.</p>
-{ROBLOX_CTA}<span class="badge">Coming to Roblox: beta in December &middot; full release January</span></div>
+{ROBLOX_CTA}<span class="badge">Out now on Roblox</span></div>
 </div>
 <div class="cta"><a class="btn ghost" href="guide.html">📖 Read the Bearer's Guide</a></div>
 </div>
@@ -514,7 +514,7 @@ UPDATES = head("Updates: Lanternhall", "Release notes for Lanternhall, the co-op
 <h1>Updates</h1>
 <p class="meta">Release notes for every build of Lanternhall, newest first.</p>
 <section class="rel-pane" id="roblox">{rel_tabs("roblox")}
-<p class="meta">The Roblox version opens its public beta in December, with the full release in January. These are its latest updates.</p>
+<p class="meta">The Roblox version is out now. These are its latest updates.</p>
 {"".join(roblox_release_html(r) for r in ROBLOX_RELEASES)}
 </section>
 <section class="rel-pane" id="quest">{rel_tabs("quest")}
