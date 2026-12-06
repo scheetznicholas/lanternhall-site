@@ -219,3 +219,11 @@ footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; 
 #roblox:not(:target) { display: none; }
 #roblox:target ~ #quest { display: none; }
 @media (max-width: 600px) { .rel-pane { scroll-margin-top: 112px; } }
+
+/* Wares of the Hall: home-page shop strip (links to the Fourthwall store) */
+.shop-lede { color: var(--dim); margin: -6px 0 16px; }
+.shop { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.shop a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; color: var(--ink); text-decoration: none; }
+.shop a:hover { border-color: var(--gold); }
+.shop img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.shop span { display: block; padding: 10px 12px; font-weight: 600; }

@@ -10,6 +10,7 @@ X_URL = "https://x.com/lanternhallvr"
 INSTAGRAM = "https://www.instagram.com/lanternhallvr/"
 FACEBOOK = "https://www.facebook.com/profile.php?id=61597316697511"
 DISCORD = "https://discord.gg/UpqXYN8GYB"   # permanent invite (Nick 2026-11-28)
+SHOP = "https://lanternhall-shop.fourthwall.com"   # Fourthwall merch store, live 2026-12-05 (Nick: "go live on site")
 MAIL = "support@lanternhallvr.com"
 # The legal pages' source note (an HTML comment, never shown). Drop it once an attorney has reviewed them.
 DRAFT_NOTE = "Draft reviewed by Claude, pending attorney review."
@@ -65,7 +66,7 @@ ROBLOX_RELEASES = load_roblox()
 def head(title, desc, page, og_image="assets/hero.jpg", bar="", note=""):
     """`bar`: extra markup inside the sticky header, under the links (the guide's book bar).
     `note`: an HTML comment put just under the doctype (never shown)."""
-    nav = [("index.html", "Home"), ("guide.html", "Guide"), ("updates.html", "Updates"), ("support.html", "Support"), ("privacy.html", "Privacy")]
+    nav = [("index.html", "Home"), ("guide.html", "Guide"), ("updates.html", "Updates"), ("support.html", "Support"), ("privacy.html", "Privacy"), (SHOP, "Shop")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == page else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
 {f"<!-- {note} -->" + chr(10) if note else ""}<html lang="en"><head><meta charset="utf-8">
@@ -92,7 +93,7 @@ VERSION = (f'<a class="ver" href="updates.html">v{LATEST["version"]} {LATEST.get
 
 FOOT = f"""<footer><div class="foot-in">
 <span>&copy; 2026 Nicholas Scheetz, d/b/a Lanternhall Games. Lanternhall&trade;</span>{VERSION}
-<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="press.html">Press</a><a href="{YT}" aria-label="Lanternhall on YouTube">YouTube</a><a href="{TWITCH}" aria-label="Lanternhall on Twitch">Twitch</a><a href="{X_URL}" aria-label="Lanternhall on X">X</a><a href="{INSTAGRAM}" aria-label="Lanternhall on Instagram">Instagram</a><a href="{FACEBOOK}" aria-label="Lanternhall on Facebook">Facebook</a><a href="{DISCORD}" aria-label="Join the Lanternhall Discord">Discord</a><a href="mailto:{MAIL}">{MAIL}</a></nav>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="press.html">Press</a><a href="{SHOP}">Shop</a><a href="{YT}" aria-label="Lanternhall on YouTube">YouTube</a><a href="{TWITCH}" aria-label="Lanternhall on Twitch">Twitch</a><a href="{X_URL}" aria-label="Lanternhall on X">X</a><a href="{INSTAGRAM}" aria-label="Lanternhall on Instagram">Instagram</a><a href="{FACEBOOK}" aria-label="Lanternhall on Facebook">Facebook</a><a href="{DISCORD}" aria-label="Join the Lanternhall Discord">Discord</a><a href="mailto:{MAIL}">{MAIL}</a></nav>
 </div></footer>
 </body></html>
 """
@@ -148,8 +149,18 @@ Play on Normal, or swear the Oath for one-hit Hard mode and Ironheart rewards.</
 </div>
 </section>
 <section>
-<h2>At a glance</h2>
-<ul class="specs">
+<h2>Wares of the Hall</h2>
+<p class="shop-lede">Shirts and stickers from Cinderkeep, printed to order and shipped by our print partner.</p>
+<div class="shop">
+<a href="{SHOP}"><img src="assets/shop-emberking.jpg" alt="Cream shirt with the Emberking in his armour" loading="lazy"><span>The Emberking</span></a>
+<a href="{SHOP}"><img src="assets/shop-lamplighter.jpg" alt="Cream shirt with the hooded Lamplighter and his lantern staff" loading="lazy"><span>The Lamplighter</span></a>
+<a href="{SHOP}"><img src="assets/shop-lantern-logo.jpg" alt="Black shirt with the gold Lanternhall lantern logo" loading="lazy"><span>The Lantern Logo</span></a>
+<a href="{SHOP}"><img src="assets/shop-sticker-sheet.jpg" alt="Sticker sheet: the Great Bell, Cindershank, Emberking Slayer, Party of Four and more" loading="lazy"><span>Cinderkeep Sticker Sheet</span></a>
+</div>
+<div class="cta"><a class="btn" href="{SHOP}">Visit the shop</a></div>
+</section>
+<section>
+<h2>At a glance</h2><ul class="specs">
 <li>Meta Quest 3 &amp; 3S</li><li>1&ndash;4 player co-op</li><li>Hubs of up to 8</li><li>Voice chat</li>
 <li>Standing or seated</li><li>Snap or smooth turning</li><li>Left- or right-handed</li><li>Normal &amp; Hard</li><li>Wave mode</li>
 </ul>
@@ -193,7 +204,7 @@ PRIVACY = head("Privacy Policy: Lanternhall", "How Lanternhall handles your info
                "privacy.html", note=DRAFT_NOTE) + f"""
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective November 30, 2026</p>
+<p class="meta">Lanternhall &middot; Effective December 5, 2026</p>
 
 <p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
@@ -337,6 +348,7 @@ in safety, fixing bugs and improving the game, and your consent for the micropho
 <li><b>Discord</b>: letterbox alerts in our private channel, and any message you send us there (<a href="https://discord.com/privacy">privacy policy</a>).</li>
 <li><b>Resend</b>: sends our email replies and backup copies of letters (<a href="https://resend.com/legal/privacy-policy">privacy policy</a>).</li>
 <li><b>Google</b>: Google Fonts on this website and our support inbox (<a href="https://policies.google.com/privacy">privacy policy</a>).</li>
+<li><b>Fourthwall</b>: runs our merch shop (<a href="{SHOP}">lanternhall-shop.fourthwall.com</a>). When you buy there, Fourthwall and its print partners handle your order, payment and shipping details; we see the order so we can help with it (<a href="https://fourthwall.com/privacy">privacy policy</a>).</li>
 </ul>
 <p>These companies may process information in the United States and other countries. We share information only with them,
 only for the purposes above, or when the law requires it.</p>
