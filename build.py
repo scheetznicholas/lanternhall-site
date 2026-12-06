@@ -9,7 +9,7 @@ TWITCH = "https://www.twitch.tv/lanternhall"
 X_URL = "https://x.com/lanternhallvr"
 INSTAGRAM = "https://www.instagram.com/lanternhallvr/"
 TIKTOK = "https://www.tiktok.com/@lanternhallvr"   # Nick 2026-12-05
-FACEBOOK = "https://www.facebook.com/profile.php?id=61597316697511"
+FACEBOOK = "https://www.facebook.com/profile.php?id=61597077910480"
 DISCORD = "https://discord.gg/UpqXYN8GYB"   # permanent invite (Nick 2026-11-28)
 SHOP = "https://lanternhall-shop.fourthwall.com"   # Fourthwall merch store, live 2026-12-05 (Nick: "go live on site")
 MAIL = "support@lanternhallvr.com"
