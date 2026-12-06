@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.76.0",
+   "date": "2026-12-06",
+   "title": "The Week Board and the Foe Book",
+   "bullets": [
+    "The week's swiftest fellowships now hang on a board in the hall. Beat Cinderkeep quickly and your party's time may join them",
+    "The Foe Book: a new Foes tab in your Wayglass writes a page for each foe of Cinderkeep the first time you meet it, and counts every one you fell",
+    "Downed in the Ember Pit? Press Watch (V) to follow your allies, and Cheer (C) to spur them on",
+    "A Weekly Challenge waits at the Ember Pit's fourth stone: Bows Only, Swords Only, Double Bats or Quicker Waves, changing each week, with its own board of best waves",
+    "The First King now topples cleanly when he falls"
+   ]
+  },
+  {
    "version": "0.75.19",
    "date": "2026-12-04",
    "bullets": [
@@ -74,15 +86,6 @@
    "date": "2026-12-01",
    "bullets": [
     "The Hearthbrick Frame's bricks read brighter, with cream mortar lines"
-   ]
-  },
-  {
-   "version": "0.75.4",
-   "date": "2026-12-01",
-   "bullets": [
-    "Wayglass notices keep their own line breaks and shrink a little before wrapping, so none get cut off",
-    "The Delver's Lamp Helm now shows 🏮 and sticker prizes 💬",
-    "The Hall of Glories, Guide stand and Practice Yard signs stay readable from farther across the hall"
    ]
   }
  ]
