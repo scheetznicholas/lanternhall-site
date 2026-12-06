@@ -117,7 +117,7 @@ and fight your way through Cinderkeep to the throne of the Emberking.</p>
 with mouse or touch.</p>
 {ROBLOX_CTA}<span class="badge">Out now on Roblox</span></div>
 </div>
-<div class="cta"><a class="btn ghost" href="guide.html">📖 Read the Bearer's Guide</a></div>
+<div class="cta"><a class="btn" href="{DISCORD}">💬 Join the Discord</a><a class="btn ghost" href="guide.html">📖 Read the Bearer's Guide</a></div>
 </div>
 <main>
 <section>
@@ -174,6 +174,8 @@ SUPPORT = head("Support: Lanternhall", "Help, FAQ and contact for Lanternhall.",
 <h1>Support</h1>
 <p class="meta">Stuck, found a bug, or need to report a player? Email <a href="mailto:{MAIL}">{MAIL}</a>.
 Include your in-game name, your headset (Quest 3 or 3S) and what happened. Screenshots or a short clip help a lot.</p>
+<p>Questions, bugs or ideas? Come and talk to us and other players in our Discord. Please send reports about a player by email or from the game, not in Discord.</p>
+<div class="cta"><a class="btn" href="{DISCORD}">💬 Join the Discord</a><a class="btn ghost" href="mailto:{MAIL}">Email support</a></div>
 
 <h2>Frequently asked</h2>
 <details><summary>How do I play with friends?</summary>
