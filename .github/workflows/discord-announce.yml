@@ -1,0 +1,46 @@
+# Posts one announcement to Discord, through the same webhook as the release notes (repo secret DISCORD_WEBHOOK_URL).
+# Trigger: only a manual run. The Lanternhall Desk (Socials › "Post to Discord…", after Nick's confirm) starts it with
+#   gh workflow run discord-announce.yml -f message_b64=<the text, base64>
+# and it can also be run by hand from the Actions tab with plain text in "message".
+# Mentions are switched off: @everyone / @here / roles / users in the text never ping anyone.
+name: Post an announcement to Discord
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: "The announcement (Discord markdown, up to 2000 characters)"
+        required: false
+        default: ""
+      message_b64:
+        description: "The same, base64-encoded (used by the Desk so line breaks survive)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          MESSAGE: ${{ github.event.inputs.message }}
+          MESSAGE_B64: ${{ github.event.inputs.message_b64 }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK_URL secret is not set."; exit 1; fi
+          python3 - <<'PY'
+          import base64, json, os, urllib.request
+          b64 = os.environ.get("MESSAGE_B64", "").strip()
+          text = base64.b64decode(b64).decode("utf-8") if b64 else os.environ.get("MESSAGE", "")
+          text = text.replace("\r\n", "\n").strip()
+          if not text: raise SystemExit("No message given.")
+          if len(text) > 2000: raise SystemExit(f"The message is {len(text)} characters; Discord takes 2000.")
+          data = json.dumps({"username": "Lanternhall", "content": text, "allowed_mentions": {"parse": []}}).encode()
+          req = urllib.request.Request(os.environ["WEBHOOK"], data=data,
+                                       headers={"Content-Type": "application/json", "User-Agent": "lanternhall-announce-bot"})
+          urllib.request.urlopen(req).read()
+          print("posted", len(text), "characters")
+          PY
