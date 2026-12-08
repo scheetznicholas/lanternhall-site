@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.81.0",
+   "date": "2026-12-08",
+   "title": "A Wider Way to the Pit",
+   "bullets": [
+    "The Ember Pit's door is now a row of three arched bays between stone pillars, so the bigger great hall opens wide onto the Pit",
+    "The Ember Pit room is bigger, with more space between its stones",
+    "Fixed: the Lantern Shop's buy and look buttons no longer sit on top of each other, and every shop card's button text fits"
+   ]
+  },
+  {
    "version": "0.80.0",
    "date": "2026-12-08",
    "title": "Flame Sets, Part 2",
@@ -84,14 +94,6 @@
    "bullets": [
     "Ring the Ember Pit's bell right after a wave and it tolls every time now",
     "The First King's crown settles properly after his fall, and no longer gets stuck half-buried"
-   ]
-  },
-  {
-   "version": "0.75.18",
-   "date": "2026-12-04",
-   "bullets": [
-    "The Ember Pit's heavy foes no longer get stuck in the south arch and the arch corners on their way in, so they reach the fight much sooner",
-    "The great anvil and its tools now stand in the weapon alcove, and two braziers and a crate have shifted a step to clear the way"
    ]
   }
  ]
