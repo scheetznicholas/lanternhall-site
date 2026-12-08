@@ -2,6 +2,64 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.80.0",
+   "date": "2026-12-08",
+   "title": "Flame Sets, Part 2",
+   "bullets": [
+    "Slay a foe with a flaming sword and it bursts in your set's fire: embers, frost, or black smoke rimmed in violet",
+    "Wear all three pieces of one set (sword, bow and cape) and you leave a faint trail of embers, frost or smoke as you walk",
+    "A fourth set that is never sold: the Sunforged set, a sword, a bow and a cape trimmed in gold. Clear wave 15 of the Ember Pit alone to earn it",
+    "In the Pit, the Relic Shop lends any flame look you don't own for 300 of the run's coins, yours until the run ends",
+    "Each week one flame look is a quarter off in Gold. The Lantern Shop's board says which",
+    "A new emote, Raise the Flame: lift your sword or bow on high, and a flaming one flares"
+   ]
+  },
+  {
+   "version": "0.79.0",
+   "date": "2026-12-08",
+   "title": "The Flame Sets",
+   "bullets": [
+    "Three flame sets come to the Lantern Shop: Ember, Frost and Shadow. Each has a burning sword, a smouldering bow and a cape, for Gold or for Robux",
+    "Buy a whole set for Robux at once; if you already own a piece, you get the rest",
+    "See them hung on the wall beside the Lantern Shop, and try them on at the stand before you buy. The Ember Pit's Relic Shop sells them too",
+    "They are for looks alone: a flaming blade strikes no harder than a plain one"
+   ]
+  },
+  {
+   "version": "0.78.0",
+   "date": "2026-12-08",
+   "title": "The Makers' Post",
+   "bullets": [
+    "The Makers' Post stands in the hall beneath the west gallery: a writing desk and a letterbox. Found a bug or have an idea? Write it there and send it to the makers",
+    "In the Cinder Belfry, the Warden now stops and points its sword at the roost it means, so you know where to look"
+   ]
+  },
+  {
+   "version": "0.77.1",
+   "date": "2026-12-08",
+   "bullets": [
+    "In the Cinder Belfry, the plaque by the way to the walls now reads \"Roosts standing\" as it counts the roosts still unburnt"
+   ]
+  },
+  {
+   "version": "0.77.0",
+   "date": "2026-12-07",
+   "title": "The Great Hall",
+   "bullets": [
+    "The hall is rebuilt as a great hall: far wider and taller, with twin stairs up to a gallery that runs all the way around",
+    "The Swiftest and Hall of Glories boards now hang along the gallery, where everyone can read them",
+    "New lanterns light the bays beneath the gallery"
+   ]
+  },
+  {
+   "version": "0.76.1",
+   "date": "2026-12-07",
+   "bullets": [
+    "The Swiftest Fellowships board in the hall is larger, with bigger writing, so you can read it from across the hall",
+    "Heavy foes in the Ember Pit no longer get stuck against walls and arches while chasing you"
+   ]
+  },
+  {
    "version": "0.76.0",
    "date": "2026-12-06",
    "title": "The Week Board and the Foe Book",
@@ -34,58 +92,6 @@
    "date": "2026-12-04",
    "bullets": [
     "The Ember Pit's heavy foes no longer get caught on the Pit bell: they walk round it to reach you, and the bell rings just as before"
-   ]
-  },
-  {
-   "version": "0.75.16",
-   "date": "2026-12-04",
-   "bullets": [
-    "When the First King falls, pot and crate shards settle on his broken stones and his crown instead of dropping through them",
-    "The Ember Pit's heavy foes (Ironback, Hulker and Anvilgrim) no longer stand stuck behind a brazier: they find their way round it, and the heavy walls still keep them off the platforms"
-   ]
-  },
-  {
-   "version": "0.75.15",
-   "date": "2026-12-04",
-   "bullets": [
-    "Shards from a smashed pot or crate no longer shove or trip up foes. They pass through every creature and still land on the floor"
-   ]
-  },
-  {
-   "version": "0.75.14",
-   "date": "2026-12-04",
-   "title": "Arrows and Iron",
-   "bullets": [
-    "Your own name tag fades away on your screen while you fight, so it no longer gets in the way of your bow. It comes back a few seconds after the fight. Everyone else still sees it",
-    "Arrows stick only in the iron bars of a barred gate. A shot through an open square glances off and drops on your side, and stuck arrows fall when the gate lifts",
-    "A grille lowering in the Gallery of Kings gently eases you out from under it to the nearer side, with no harm done",
-    "Arrows that glance off or shake loose lie on the floor for a few seconds, then shrink away",
-    "A pot or crate that comes back never shoves a player who is standing where it was, and the shards of a smashed one no longer jostle you or stop your arrows. A dropped coin pouch or a crown you set down lands on the floor, never on top of a shard"
-   ]
-  },
-  {
-   "version": "0.75.7",
-   "date": "2026-12-02",
-   "bullets": [
-    "Wall panels and stone base courses now stop short of every door, gate and arch, with a finished end",
-    "They no longer run behind the hall's Grand Doors, across the Gatehouse gateways or under the Armory's great gate"
-   ]
-  },
-  {
-   "version": "0.75.6",
-   "date": "2026-12-01",
-   "bullets": [
-    "Finished deeds show a green ✓",
-    "Deeds say \"once\" when they mean once, and \"Journey with 3 other bearers\"",
-    "In Deed Seal weeks a red wax seal stands on the Deed Board's prize easel",
-    "Long Wayglass notices no longer end a line on a little word like \"the\""
-   ]
-  },
-  {
-   "version": "0.75.5",
-   "date": "2026-12-01",
-   "bullets": [
-    "The Hearthbrick Frame's bricks read brighter, with cream mortar lines"
    ]
   }
  ]
