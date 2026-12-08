@@ -52,6 +52,13 @@
    ]
   },
   {
+   "version": "0.76.2",
+   "date": "2026-12-07",
+   "bullets": [
+    "The hall's second door is sealed fast, and so is its book. Its hour is not yet come"
+   ]
+  },
+  {
    "version": "0.76.1",
    "date": "2026-12-07",
    "bullets": [
@@ -85,13 +92,6 @@
    "bullets": [
     "The Ember Pit's heavy foes no longer get stuck in the south arch and the arch corners on their way in, so they reach the fight much sooner",
     "The great anvil and its tools now stand in the weapon alcove, and two braziers and a crate have shifted a step to clear the way"
-   ]
-  },
-  {
-   "version": "0.75.17",
-   "date": "2026-12-04",
-   "bullets": [
-    "The Ember Pit's heavy foes no longer get caught on the Pit bell: they walk round it to reach you, and the bell rings just as before"
    ]
   }
  ]
