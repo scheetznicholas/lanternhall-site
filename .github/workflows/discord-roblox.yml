@@ -52,7 +52,9 @@ jobs:
               title = f"Lanternhall on Roblox v{v}" + (f": {n['title']}" if n.get("title") else "")
               embeds.append({
                   "title": title[:256],
-                  "url": "https://lanternhallvr.com/updates.html#roblox",
+                  # a URL per version: Discord merges embeds that share a url into one gallery and shows only the first
+                  # one's text (2026-12-07: a 6-version post showed only 0.76.1)
+                  "url": f"https://lanternhallvr.com/updates.html?v={v}#roblox",
                   "description": "\n".join("• " + b for b in n["bullets"])[:4000],
                   "color": 0x3BA55D,
                   "footer": {"text": " · ".join(x for x in ["Roblox", r.get("date", "")] if x)},
