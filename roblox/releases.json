@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.81.5",
+   "date": "2026-12-09",
+   "title": "Wear It Before You Buy",
+   "bullets": [
+    "The Looks card steps aside too: pick a look and it goes on you there and then, the blade raised in your hand or the cape seen from behind",
+    "Drag to turn, the wheel or a pinch to draw nearer, and press Look to see yourself whole. Shut the card and your own look comes back",
+    "The fitting view no longer hides you behind a post or a board: it finds the clear side of the room",
+    "Fixed: a held shield in the fitting view showed only its rim"
+   ]
+  },
+  {
    "version": "0.81.4",
    "date": "2026-12-09",
    "title": "The Fitting Room",
@@ -87,16 +98,6 @@
    "date": "2026-12-08",
    "bullets": [
     "In the Cinder Belfry, the plaque by the way to the walls now reads \"Roosts standing\" as it counts the roosts still unburnt"
-   ]
-  },
-  {
-   "version": "0.77.0",
-   "date": "2026-12-07",
-   "title": "The Great Hall",
-   "bullets": [
-    "The hall is rebuilt as a great hall: far wider and taller, with twin stairs up to a gallery that runs all the way around",
-    "The Swiftest and Hall of Glories boards now hang along the gallery, where everyone can read them",
-    "New lanterns light the bays beneath the gallery"
    ]
   }
  ]
