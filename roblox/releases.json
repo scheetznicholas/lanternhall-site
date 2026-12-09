@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.81.3",
+   "date": "2026-12-09",
+   "title": "Colours of the Pit",
+   "bullets": [
+    "The Ember Pit's stones wear their colours: the Weekly Trial's burns with molten fire, the Weekly Challenge's glitters in the week's hue, and each stone's boards are framed to match",
+    "The flame sets burn brighter: the Frostbough grows ice crystals and breathes cold mist, the Emberbough's limbs lick with fire, the Shadowbough trails smoke and the Sunbough glints gold",
+    "Bows finally show their strings, and the Robing Room's arms wall now wears your chosen set, flames and all",
+    "Books and the Looks card close with X, and the brass ✖ is bigger and easier to tap",
+    "The hall's unopened doors and their books are sealed fast until their hour comes"
+   ]
+  },
+  {
    "version": "0.81.2",
    "date": "2026-12-09",
    "bullets": [
@@ -81,14 +93,6 @@
    "date": "2026-12-07",
    "bullets": [
     "The hall's second door is sealed fast, and so is its book. Its hour is not yet come"
-   ]
-  },
-  {
-   "version": "0.76.1",
-   "date": "2026-12-07",
-   "bullets": [
-    "The Swiftest Fellowships board in the hall is larger, with bigger writing, so you can read it from across the hall",
-    "Heavy foes in the Ember Pit no longer get stuck against walls and arches while chasing you"
    ]
   }
  ]
