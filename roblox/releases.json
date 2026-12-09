@@ -2,6 +2,13 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.81.2",
+   "date": "2026-12-09",
+   "bullets": [
+    "Banked Gold now tops out at 999,999,999. No bearer's purse is anywhere near that heavy yet"
+   ]
+  },
+  {
    "version": "0.81.1",
    "date": "2026-12-09",
    "bullets": [
@@ -82,18 +89,6 @@
    "bullets": [
     "The Swiftest Fellowships board in the hall is larger, with bigger writing, so you can read it from across the hall",
     "Heavy foes in the Ember Pit no longer get stuck against walls and arches while chasing you"
-   ]
-  },
-  {
-   "version": "0.76.0",
-   "date": "2026-12-06",
-   "title": "The Week Board and the Foe Book",
-   "bullets": [
-    "The week's swiftest fellowships now hang on a board in the hall. Beat Cinderkeep quickly and your party's time may join them",
-    "The Foe Book: a new Foes tab in your Wayglass writes a page for each foe of Cinderkeep the first time you meet it, and counts every one you fell",
-    "Downed in the Ember Pit? Press Watch (V) to follow your allies, and Cheer (C) to spur them on",
-    "A Weekly Challenge waits at the Ember Pit's fourth stone: Bows Only, Swords Only, Double Bats or Quicker Waves, changing each week, with its own board of best waves",
-    "The First King now topples cleanly when he falls"
    ]
   }
  ]
