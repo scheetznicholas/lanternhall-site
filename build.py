@@ -18,6 +18,7 @@ DRAFT_NOTE = "Draft reviewed by Claude, pending attorney review."
 # The Roblox place's public link. None until the place is public: the home page's Roblox card then shows only its badge.
 # Set it to the place URL and the card gains a "Play on Roblox" button.
 ROBLOX_URL = "https://www.roblox.com/games/106954155577501/Lanternhall"
+QUEST_BETA_URL = "https://www.meta.com/s/kMQs0cgFV"
 ROBLOX_CTA = (f'<div class="cta"><a class="btn" href="{ROBLOX_URL}">Play on Roblox</a></div>' if ROBLOX_URL else "")
 
 import glob, html, json, os, re
@@ -110,8 +111,8 @@ INDEX = head("Lanternhall: co-op VR quests for Meta Quest",
 <div class="card way"><h3>🥽 Meta Quest (VR)</h3><p class="way-for">Quest 3 and 3S</p>
 <p>A four-player co-op VR quest game for Meta Quest. Gather your party in Lanternhall, step onto the gate stone,
 and fight your way through Cinderkeep to the throne of the Emberking.</p>
-<div class="cta"><a class="btn" href="{YT}">Watch on YouTube</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
-<span class="badge">Open beta in December &middot; full release January</span></div>
+<div class="cta"><a class="btn" href="{QUEST_BETA_URL}">Join the beta</a><a class="btn ghost" href="{YT}">Watch on YouTube</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
+<span class="badge">Open beta now &middot; full release January</span></div>
 <div class="card way"><h3>🎮 Roblox</h3><p class="way-for">PC, phone and tablet</p>
 <p>The same hall and the same quests, built for Roblox. Gather your party in Lanternhall and fight through Cinderkeep
 with mouse or touch.</p>
@@ -584,8 +585,8 @@ PRESS_FACTS = [
     ("Genre", "Co-op quest adventure: sword, shield and bow combat, castle puzzles, boss fights and a wave arena"),
     ("Players", "1&ndash;4 player co-op parties; on Quest, halls hold up to 8"),
     ("Price", "Free to play"),
-    ("Release", "Roblox: out now &middot; Meta Quest: open beta in December, full release January"),
-    *([("Play", f'<a href="{ROBLOX_URL}">Play on Roblox</a>')] if ROBLOX_URL else []),
+    ("Release", "Roblox: out now &middot; Meta Quest: open beta now, full release January"),
+    *([("Play", f'<a href="{ROBLOX_URL}">Play on Roblox</a> &middot; <a href="{QUEST_BETA_URL}">Join the Quest beta</a>')] if ROBLOX_URL else []),
     ("Website", '<a href="https://lanternhallvr.com/">lanternhallvr.com</a>'),
     ("Contact", f'<a href="mailto:{MAIL}">{MAIL}</a>'),
     ("Follow", f'<a href="{YT}">YouTube</a> &middot; <a href="{TWITCH}">Twitch</a> &middot; <a href="{X_URL}">X</a> &middot; '
