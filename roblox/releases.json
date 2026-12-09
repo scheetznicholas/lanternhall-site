@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.82.0",
+   "date": "2026-12-09",
+   "title": "The Lamplighter's Guide",
+   "bullets": [
+    "New to the hall? The Lamplighter now lights up and walks you there himself: to the Practice Yard, the weapon rack, a straw man to strike, and on down the road to the Cinderkeep stones",
+    "He waits if you fall behind, beckons if you wander, and steps round anyone blocking a doorway",
+    "Rather find your own way? Press Not now, or turn him off in the Wayglass settings, and the lantern trail lights the path instead. Ask him again any time with Show me the way at his desk",
+    "Every few minutes he walks a round of the great hall, lantern raised, the same for everyone in the server",
+    "The great hall is brighter, and still warm by its lanterns and hearth"
+   ]
+  },
+  {
    "version": "0.81.5",
    "date": "2026-12-09",
    "title": "Wear It Before You Buy",
@@ -91,13 +103,6 @@
    "bullets": [
     "The Makers' Post stands in the hall beneath the west gallery: a writing desk and a letterbox. Found a bug or have an idea? Write it there and send it to the makers",
     "In the Cinder Belfry, the Warden now stops and points its sword at the roost it means, so you know where to look"
-   ]
-  },
-  {
-   "version": "0.77.1",
-   "date": "2026-12-08",
-   "bullets": [
-    "In the Cinder Belfry, the plaque by the way to the walls now reads \"Roosts standing\" as it counts the roosts still unburnt"
    ]
   }
  ]
