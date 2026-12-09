@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.81.4",
+   "date": "2026-12-09",
+   "title": "The Fitting Room",
+   "bullets": [
+    "The Robing Board steps aside: it hangs at one side of the screen now, and you stand in the Robing Room's own light on the other, seen as others see you",
+    "Drag to turn yourself about, and the wheel or a pinch draws nearer. A hat brings the view to your head, a cape shows your back, and arms are held in your hand, flames and frost and all",
+    "Press Look to put the board away and see yourself whole; a tap calls it back",
+    "The Bearer's Handbook now closes on X, as the other books do"
+   ]
+  },
+  {
    "version": "0.81.3",
    "date": "2026-12-09",
    "title": "Colours of the Pit",
@@ -86,13 +97,6 @@
     "The hall is rebuilt as a great hall: far wider and taller, with twin stairs up to a gallery that runs all the way around",
     "The Swiftest and Hall of Glories boards now hang along the gallery, where everyone can read them",
     "New lanterns light the bays beneath the gallery"
-   ]
-  },
-  {
-   "version": "0.76.2",
-   "date": "2026-12-07",
-   "bullets": [
-    "The hall's second door is sealed fast, and so is its book. Its hour is not yet come"
    ]
   }
  ]
