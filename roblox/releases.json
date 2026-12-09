@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.81.1",
+   "date": "2026-12-09",
+   "bullets": [
+    "The way to the Ember Pit is twice as wide: five stone arches now run along the great hall's east wall, with the gallery resting on top of them",
+    "The Pit's gate room has moved to meet them, its red runner and iron gate straight through the middle arch"
+   ]
+  },
+  {
    "version": "0.81.0",
    "date": "2026-12-08",
    "title": "A Wider Way to the Pit",
@@ -86,14 +94,6 @@
     "Downed in the Ember Pit? Press Watch (V) to follow your allies, and Cheer (C) to spur them on",
     "A Weekly Challenge waits at the Ember Pit's fourth stone: Bows Only, Swords Only, Double Bats or Quicker Waves, changing each week, with its own board of best waves",
     "The First King now topples cleanly when he falls"
-   ]
-  },
-  {
-   "version": "0.75.19",
-   "date": "2026-12-04",
-   "bullets": [
-    "Ring the Ember Pit's bell right after a wave and it tolls every time now",
-    "The First King's crown settles properly after his fall, and no longer gets stuck half-buried"
    ]
   }
  ]
