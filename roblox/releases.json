@@ -2,6 +2,19 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.84.0",
+   "date": "2026-12-10",
+   "title": "The Sealed Doors Stir",
+   "bullets": [
+    "The sealed doors stir now and then: a groan in the timber, the chains shaken, dust sifting from the lintel, and a warm light breathing through the cracks",
+    "When a fellowship comes home victorious, all of them stir at once",
+    "Words are being cut into the sealed doors, new ones each Monday and Thursday. Go and read them",
+    "Three honours hang over the hall: the Sunforged, the week's Swiftest fellowship and the Pit's three Champions, each with its own banner on the north wall",
+    "Hold one and your name plate says so, with a faint gold glimmer about your shoulders in the hall. Earned only, never sold, and nothing in a fight. Hold more than one? Pick which shows with Title on the Looks card",
+    "Fixed: a bearer who went home after a party fell is no longer pulled back into the quest a few seconds later"
+   ]
+  },
+  {
    "version": "0.83.0",
    "date": "2026-12-10",
    "title": "The Hall Wakes",
@@ -95,17 +108,6 @@
     "In the Pit, the Relic Shop lends any flame look you don't own for 300 of the run's coins, yours until the run ends",
     "Each week one flame look is a quarter off in Gold. The Lantern Shop's board says which",
     "A new emote, Raise the Flame: lift your sword or bow on high, and a flaming one flares"
-   ]
-  },
-  {
-   "version": "0.79.0",
-   "date": "2026-12-08",
-   "title": "The Flame Sets",
-   "bullets": [
-    "Three flame sets come to the Lantern Shop: Ember, Frost and Shadow. Each has a burning sword, a smouldering bow and a cape, for Gold or for Robux",
-    "Buy a whole set for Robux at once; if you already own a piece, you get the rest",
-    "See them hung on the wall beside the Lantern Shop, and try them on at the stand before you buy. The Ember Pit's Relic Shop sells them too",
-    "They are for looks alone: a flaming blade strikes no harder than a plain one"
    ]
   }
  ]

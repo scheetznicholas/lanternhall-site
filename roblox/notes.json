@@ -1,6 +1,17 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.84.0": {
+      "title": "The Sealed Doors Stir",
+      "bullets": [
+        "The sealed doors stir now and then: a groan in the timber, the chains shaken, dust sifting from the lintel, and a warm light breathing through the cracks",
+        "When a fellowship comes home victorious, all of them stir at once",
+        "Words are being cut into the sealed doors, new ones each Monday and Thursday. Go and read them",
+        "Three honours hang over the hall: the Sunforged, the week's Swiftest fellowship and the Pit's three Champions, each with its own banner on the north wall",
+        "Hold one and your name plate says so, with a faint gold glimmer about your shoulders in the hall. Earned only, never sold, and nothing in a fight. Hold more than one? Pick which shows with Title on the Looks card",
+        "Fixed: a bearer who went home after a party fell is no longer pulled back into the quest a few seconds later"
+      ]
+    },
     "0.83.0": {
       "title": "The Hall Wakes",
       "bullets": [
