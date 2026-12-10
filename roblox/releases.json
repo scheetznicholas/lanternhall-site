@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.83.0",
+   "date": "2026-12-10",
+   "title": "The Hall Wakes",
+   "bullets": [
+    "Arrive in the great hall and it wakes for you: the Lamplighter lifts his lantern, and the lamps catch bay by bay, up to the gallery and along the beams, until the hearth roars",
+    "Come back the same day and the hall only rekindles. Move or tap and every lamp is lit at once",
+    "The Emberking keeps his hall dark now: the lamps die from the portcullis, his eyes open on the throne, the braziers flare back and he rises",
+    "Seen it before? Press Skip, and once your whole party has, the fight starts a moment later. Nobody is hit while he takes his throne, and the run clock only counts the few seconds it always did",
+    "The Weekly Challenge board now says what wins: the farthest wave, then the fastest"
+   ]
+  },
+  {
    "version": "0.82.0",
    "date": "2026-12-09",
    "title": "The Lamplighter's Guide",
@@ -94,15 +106,6 @@
     "Buy a whole set for Robux at once; if you already own a piece, you get the rest",
     "See them hung on the wall beside the Lantern Shop, and try them on at the stand before you buy. The Ember Pit's Relic Shop sells them too",
     "They are for looks alone: a flaming blade strikes no harder than a plain one"
-   ]
-  },
-  {
-   "version": "0.78.0",
-   "date": "2026-12-08",
-   "title": "The Makers' Post",
-   "bullets": [
-    "The Makers' Post stands in the hall beneath the west gallery: a writing desk and a letterbox. Found a bug or have an idea? Write it there and send it to the makers",
-    "In the Cinder Belfry, the Warden now stops and points its sword at the roost it means, so you know where to look"
    ]
   }
  ]

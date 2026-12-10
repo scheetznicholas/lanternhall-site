@@ -1,61 +1,399 @@
 {
- "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
- "notes": {
-  "0.82.0": {"title": "The Lamplighter's Guide", "bullets": ["New to the hall? The Lamplighter now lights up and walks you there himself: to the Practice Yard, the weapon rack, a straw man to strike, and on down the road to the Cinderkeep stones", "He waits if you fall behind, beckons if you wander, and steps round anyone blocking a doorway", "Rather find your own way? Press Not now, or turn him off in the Wayglass settings, and the lantern trail lights the path instead. Ask him again any time with Show me the way at his desk", "Every few minutes he walks a round of the great hall, lantern raised, the same for everyone in the server", "The great hall is brighter, and still warm by its lanterns and hearth"]},
-  "0.81.5": {"title": "Wear It Before You Buy", "bullets": ["The Looks card steps aside too: pick a look and it goes on you there and then, the blade raised in your hand or the cape seen from behind", "Drag to turn, the wheel or a pinch to draw nearer, and press Look to see yourself whole. Shut the card and your own look comes back", "The fitting view no longer hides you behind a post or a board: it finds the clear side of the room", "Fixed: a held shield in the fitting view showed only its rim"]},
-  "0.81.4": {"title": "The Fitting Room", "bullets": ["The Robing Board steps aside: it hangs at one side of the screen now, and you stand in the Robing Room's own light on the other, seen as others see you", "Drag to turn yourself about, and the wheel or a pinch draws nearer. A hat brings the view to your head, a cape shows your back, and arms are held in your hand, flames and frost and all", "Press Look to put the board away and see yourself whole; a tap calls it back", "The Bearer's Handbook now closes on X, as the other books do"]},
-  "0.81.3": {"title": "Colours of the Pit", "bullets": ["The Ember Pit's stones wear their colours: the Weekly Trial's burns with molten fire, the Weekly Challenge's glitters in the week's hue, and each stone's boards are framed to match", "The flame sets burn brighter: the Frostbough grows ice crystals and breathes cold mist, the Emberbough's limbs lick with fire, the Shadowbough trails smoke and the Sunbough glints gold", "Bows finally show their strings, and the Robing Room's arms wall now wears your chosen set, flames and all", "Books and the Looks card close with X, and the brass ✖ is bigger and easier to tap", "The hall's unopened doors and their books are sealed fast until their hour comes"]},
-  "0.81.2": {"bullets": ["Banked Gold now tops out at 999,999,999. No bearer's purse is anywhere near that heavy yet"]},
-  "0.81.1": {"bullets": ["The way to the Ember Pit is twice as wide: five stone arches now run along the great hall's east wall, with the gallery resting on top of them", "The Pit's gate room has moved to meet them, its red runner and iron gate straight through the middle arch"]},
-  "0.81.0": {"title": "A Wider Way to the Pit", "bullets": ["The Ember Pit's door is now a row of three arched bays between stone pillars, so the bigger great hall opens wide onto the Pit", "The Ember Pit room is bigger, with more space between its stones", "Fixed: the Lantern Shop's buy and look buttons no longer sit on top of each other, and every shop card's button text fits"]},
-  "0.80.0": {"title": "Flame Sets, Part 2", "bullets": ["Slay a foe with a flaming sword and it bursts in your set's fire: embers, frost, or black smoke rimmed in violet", "Wear all three pieces of one set (sword, bow and cape) and you leave a faint trail of embers, frost or smoke as you walk", "A fourth set that is never sold: the Sunforged set, a sword, a bow and a cape trimmed in gold. Clear wave 15 of the Ember Pit alone to earn it", "In the Pit, the Relic Shop lends any flame look you don't own for 300 of the run's coins, yours until the run ends", "Each week one flame look is a quarter off in Gold. The Lantern Shop's board says which", "A new emote, Raise the Flame: lift your sword or bow on high, and a flaming one flares"]},
-  "0.79.0": {"title": "The Flame Sets", "bullets": ["Three flame sets come to the Lantern Shop: Ember, Frost and Shadow. Each has a burning sword, a smouldering bow and a cape, for Gold or for Robux", "Buy a whole set for Robux at once; if you already own a piece, you get the rest", "See them hung on the wall beside the Lantern Shop, and try them on at the stand before you buy. The Ember Pit's Relic Shop sells them too", "They are for looks alone: a flaming blade strikes no harder than a plain one"]},
-  "0.78.0": {"title": "The Makers' Post", "bullets": ["The Makers' Post stands in the hall beneath the west gallery: a writing desk and a letterbox. Found a bug or have an idea? Write it there and send it to the makers", "In the Cinder Belfry, the Warden now stops and points its sword at the roost it means, so you know where to look"]},
-  "0.77.1": {"bullets": ["In the Cinder Belfry, the plaque by the way to the walls now reads \"Roosts standing\" as it counts the roosts still unburnt"]},
-  "0.77.0": {"title": "The Great Hall", "bullets": ["The hall is rebuilt as a great hall: far wider and taller, with twin stairs up to a gallery that runs all the way around", "The Swiftest and Hall of Glories boards now hang along the gallery, where everyone can read them", "New lanterns light the bays beneath the gallery"]},
-  "0.76.2": {"bullets": ["The hall's second door is sealed fast, and so is its book. Its hour is not yet come"]},
-  "0.76.1": {"bullets": ["The Swiftest Fellowships board in the hall is larger, with bigger writing, so you can read it from across the hall", "Heavy foes in the Ember Pit no longer get stuck against walls and arches while chasing you"]},
-  "0.76.0": {"title": "The Week Board and the Foe Book", "bullets": ["The week's swiftest fellowships now hang on a board in the hall. Beat Cinderkeep quickly and your party's time may join them", "The Foe Book: a new Foes tab in your Wayglass writes a page for each foe of Cinderkeep the first time you meet it, and counts every one you fell", "Downed in the Ember Pit? Press Watch (V) to follow your allies, and Cheer (C) to spur them on", "A Weekly Challenge waits at the Ember Pit's fourth stone: Bows Only, Swords Only, Double Bats or Quicker Waves, changing each week, with its own board of best waves", "The First King now topples cleanly when he falls"]},
-  "0.75.19": {"bullets": ["Ring the Ember Pit's bell right after a wave and it tolls every time now", "The First King's crown settles properly after his fall, and no longer gets stuck half-buried"]},
-  "0.75.18": {"bullets": ["The Ember Pit's heavy foes no longer get stuck in the south arch and the arch corners on their way in, so they reach the fight much sooner", "The great anvil and its tools now stand in the weapon alcove, and two braziers and a crate have shifted a step to clear the way"]},
-  "0.75.17": {"bullets": ["The Ember Pit's heavy foes no longer get caught on the Pit bell: they walk round it to reach you, and the bell rings just as before"]},
-  "0.75.16": {"bullets": ["When the First King falls, pot and crate shards settle on his broken stones and his crown instead of dropping through them", "The Ember Pit's heavy foes (Ironback, Hulker and Anvilgrim) no longer stand stuck behind a brazier: they find their way round it, and the heavy walls still keep them off the platforms"]},
-  "0.75.15": {"bullets": ["Shards from a smashed pot or crate no longer shove or trip up foes. They pass through every creature and still land on the floor"]},
-  "0.75.14": {"title": "Arrows and Iron", "bullets": ["Your own name tag fades away on your screen while you fight, so it no longer gets in the way of your bow. It comes back a few seconds after the fight. Everyone else still sees it", "Arrows stick only in the iron bars of a barred gate. A shot through an open square glances off and drops on your side, and stuck arrows fall when the gate lifts", "A grille lowering in the Gallery of Kings gently eases you out from under it to the nearer side, with no harm done", "Arrows that glance off or shake loose lie on the floor for a few seconds, then shrink away", "A pot or crate that comes back never shoves a player who is standing where it was, and the shards of a smashed one no longer jostle you or stop your arrows. A dropped coin pouch or a crown you set down lands on the floor, never on top of a shard"]},
-  "0.75.7": {"bullets": ["Wall panels and stone base courses now stop short of every door, gate and arch, with a finished end", "They no longer run behind the hall's Grand Doors, across the Gatehouse gateways or under the Armory's great gate"]},
-  "0.75.6": {"bullets": ["Finished deeds show a green ✓", "Deeds say \"once\" when they mean once, and \"Journey with 3 other bearers\"", "In Deed Seal weeks a red wax seal stands on the Deed Board's prize easel", "Long Wayglass notices no longer end a line on a little word like \"the\""]},
-  "0.75.5": {"bullets": ["The Hearthbrick Frame's bricks read brighter, with cream mortar lines"]},
-  "0.75.4": {"bullets": ["Wayglass notices keep their own line breaks and shrink a little before wrapping, so none get cut off", "The Delver's Lamp Helm now shows 🏮 and sticker prizes 💬", "The Hall of Glories, Guide stand and Practice Yard signs stay readable from farther across the hall"]},
-  "0.75.3": {"title": "The Hearthbrick Frame", "bullets": ["The Hearthbrick Frame, a Weekly Deeds prize still to come, is now a proper brick name plate with a little lit hearth in its corner", "When a frame is the week's prize, the Deed Board shows your own name in it, big enough to read on a phone", "The Deed Board's prize name fits on one line, and the Coming next card no longer hides its words behind the board's edge. When next week's prize is a Deed Seal, it says so", "Your name on the Robing Board plate is now in proportion to the plate", "The Bearer's Guide books give a soft thump as they open and close"]},
-  "0.75.1": {"bullets": ["Hats, crowns and caps now sit snugly on every head shape, and no longer float high or look too big on heads with ears or fluff"]},
-  "0.75.0": {"title": "Drawn Stickers", "bullets": ["The stickers you win at Lantern Pass levels 33 to 50 and from the Weekly Deeds now have their own drawn art, the same as on Quest", "Some Lantern Pass rewards have new icons, and three trails have truer colours", "When a new version arrives, a line as you join points you to what's new on the Wayglass"]},
-  "0.74.3": {"bullets": ["A burning roost in the Cinder Belfry now really burns: flames, smoke and embers grow over it, it gives off a warm light, and it collapses in a burst of sparks into a smouldering heap"]},
-  "0.74.2": {"bullets": ["The Cinder Belfry is kinder to solo players: on your own you face at most 4 bats at once (was 5). Parties are unchanged", "The gilded bat now stays in the Bell Chamber instead of straying to the floors below"]},
-  "0.74.1": {"bullets": ["Notices you haven't read are marked with a ✨, on the notice, the Notices tab and the Wayglass button. Read it there or at the Crier's Board and the mark goes away", "A notice that ends now says when: \"Till Dec 4\"", "On phones, the hearts, the downed line, messages, title cards and the boss bar no longer overlap"]},
-  "0.74.0": {"title": "Captions and Streamer Mode", "bullets": ["When you're downed, your card says what got you: \"Felled by a Thornshot's arrow\"", "At the end of a run, one line shows your nearest reward: the next Lantern Pass level that gives something, or the deed you're closest to", "New in Comfort: Captions show the important sounds as words at the bottom of the screen (the great bell, the ember tide, a king's roar, the bats growing bold, and more)", "New in Comfort: Streamer Mode hides the hall's code and other players' names on your screen. Roblox's own chat still shows names", "The Gatehouse levers now say ready, held down or latched on their prompt, not by lamp colour alone", "The Notices page now keeps the Crier's Board notices too, so you can read them again anywhere", "Weekly Deeds now match the Quest version's each week"]},
-  "0.73.0": {"title": "Burn the Roosts", "bullets": ["The Cinder Belfry's roosts keep breeding bats until you burn them. Hold your bow by one of the eight pitch torches and your next arrow catches fire: shoot it at a roost to set it ablaze", "A sixth roost hangs by the great bell. The exit opens once every roost is ash and the Bell Chamber is clear, and the plaque on the exit stone counts them", "A roost's first few bats give rewards as before; later ones crumble to ash and give nothing. Every burnt roost rewards everyone in the tower, with a bonus for all six", "Weekly Deeds: ground 40 Cinderwings (was 25), and fell 35 foes with your own arrows (was 25)"]},
-  "0.72.3": {"bullets": ["Weekly Deeds: foes felled in the Ember Pit now count toward every slaying deed, not only \"Fell foes in the Pit\"", "\"Good sport!\" comes back in the week of 22 February for anyone who missed it"]},
-  "0.72.2": {"bullets": ["Weekly Deeds: \"Slay foes by your own arrow\" counts only the arrow that fells the foe, in the Ember Pit too, and never a bat the bell knocked down after your shot", "Showing a word to your party now counts in the Practice Yard and the Ember Pit as well", "Deed prizes start on 14 December. Until then the deeds are for practice. Deed messages now wait their turn on screen instead of hiding behind other messages"]},
-  "0.72.1": {"bullets": ["Weekly Deeds: grounding Cinderwings now asks for 25. A bat the bell drops down the shaft counts, and gives its XP, only for the player who rang; the gold bat counts as a Cinderwing and as a gilded foe", "The Bearer's Guide has a new tip: ring the bell when the bats swarm, and stunned bats fall to one blow", "The Crier's Board page tabs now sit on the corkboard by the sheet's lower corners"]},
-  "0.72.0": {"bullets": ["The Cinder Belfry's bell now works as in the VR game: a warning toll, then the full toll, then the roosts go quiet, one toll at a time. Pull a rope too soon and it tells you", "Bats now shoot one at a time with a slightly varied wind-up, and a bat that can't see you moves to a new spot"]},
-  "0.71.1": {"bullets": ["Fixed: winning a quest now fills the Hall of Glories, even if the crown was carried off and never set on its pedestal", "Fixed: the Lamplighter's words are no longer cut off by the sign beside his desk"]},
-  "0.71.0": {"title": "The Belfry's Bats", "bullets": ["The Cinder Belfry has a bat problem! Ember roosts feed bats into every floor. Ring the bell and they fall stunned while the roosts go quiet. A fall down the shaft finishes them", "Stunned bats lie belly up and glow, and a gilded bat waits in the Bell Chamber. Leave the bats alone too long and they grow bold"]},
-  "0.70.1": {"bullets": ["The kings' crowns can now be carried! Pick up a fallen crown, wear it, take it off or set it down. Carry the Emberking's crown to the Trophy Hall and set it on the pedestal yourself"]},
-  "0.70.0": {"title": "The Gildershank", "bullets": ["A rare visitor has been seen in Cinderkeep: the Gildershank, a gilded Cindershank in a tiny crown with a fat coin pouch. It may pop up from a grate after a fight, and it won't fight you, it runs! Catch it before it dives home for XP, coins and the \"Caught ye!\" sticker, for everyone there", "The Book of Foes now keeps a tally of every foe your party fells, and at ten the page gets a red wax stamp. Stamp all eight Cinderkeep pages for the \"Foe-feller!\" sticker"]},
-  "0.69.0": {"title": "Lantern Night", "bullets": ["Lantern Night: a live hour every Saturday evening (6 PM Pacific) with the makers in the hall. The first one is on 12 December, and the board above the Crier's Board shows the next one in your own time zone", "Be in Lanternhall during a Lantern Night to earn the \"Lantern Night!\" sticker. Missed one? The next Night gives it too"]},
-  "0.68.0": {"title": "The Bearer's Guide", "bullets": ["The Bearer's Guide: three great books by the Hall of Glories. Book I covers every foe in Cinderkeep, Book II the three great foes, and Book III is a handbook of the hall", "Book II keeps each great foe's tactics under a wax seal until you've met them, or you can break the seal yourself", "The Lamplighter now points new players to the Guide, and the credits name the creature voices and the game's sounds"]},
-  "0.67.0": {"bullets": ["When the Gauntlet Drill's bell tolls, the Practice Yard clears: the dummies, the Shieldbearer, the quintain and the lantern fold flat and the archery butts sink into the floor. Everything rises again when the drill is done", "Two new badges: Up ye get! for reviving a downed ally, and Trial-Bearer for clearing all 15 waves of a Weekly Trial"]},
-  "0.66.5": {"bullets": ["Fixed: a Thornshot could vanish from its gallery and stay alive out of reach, so the fight never ended"]},
-  "0.66.4": {"bullets": ["The Cinder Belfry's way out to the walls opens once the Bell Chamber is won, even if a foe was left behind on the floors below"]},
-  "0.66.3": {"bullets": ["On small screens, the action prompts are slim pills that stay out of the way, and the Lamplighter's speech bubble is smaller"]},
-  "0.66.2": {"bullets": ["Messages stay on screen longer, the longest ones longest, and so do the Lamplighter's words", "The Crier's Board page-turn prompt now sits below the board, so it no longer covers the notices"]},
-  "0.66.1": {"bullets": ["Your sword rests low at your side, and your left hand holds the raised shield"]},
-  "0.66.0": {"bullets": ["Sword combos now cut an X", "The Fireball Glove hand rests at your side until you start charging"]},
-  "0.65.1": {"bullets": ["The Lamplighter now looks just as he does in the VR game"]},
-  "0.65.0": {"title": "The Lamplighter", "bullets": ["Meet the Lamplighter at his desk in Lanternhall. He speaks in speech bubbles"]},
-  "0.64.3": {"bullets": ["The Crier's Board pages through all of the hall's current news, not just the newest notice"]},
-  "0.64.2": {"title": "Badges", "bullets": ["Five free badges to earn: Triumph!, Ironheart!, None fell!, Kingbreaker! and Hammer down!"]},
-  "0.64.1": {"bullets": ["Credits are in the Comfort tab"]},
-  "0.64.0": {"title": "Fair Play", "bullets": ["Party stones no longer wait forever: once most of the party is on, a short countdown brings everyone along", "Step away from the game and you're marked Away, so the rest of the party can carry on", "The fellowship can vote to head home together, or to part ways with a bearer who's spoiling the fun", "Keys, seals and bell-weights can't be hoarded: held too long, they slip back where they belong"]}
- }
+  "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
+  "notes": {
+    "0.83.0": {
+      "title": "The Hall Wakes",
+      "bullets": [
+        "Arrive in the great hall and it wakes for you: the Lamplighter lifts his lantern, and the lamps catch bay by bay, up to the gallery and along the beams, until the hearth roars",
+        "Come back the same day and the hall only rekindles. Move or tap and every lamp is lit at once",
+        "The Emberking keeps his hall dark now: the lamps die from the portcullis, his eyes open on the throne, the braziers flare back and he rises",
+        "Seen it before? Press Skip, and once your whole party has, the fight starts a moment later. Nobody is hit while he takes his throne, and the run clock only counts the few seconds it always did",
+        "The Weekly Challenge board now says what wins: the farthest wave, then the fastest"
+      ]
+    },
+    "0.82.0": {
+      "title": "The Lamplighter's Guide",
+      "bullets": [
+        "New to the hall? The Lamplighter now lights up and walks you there himself: to the Practice Yard, the weapon rack, a straw man to strike, and on down the road to the Cinderkeep stones",
+        "He waits if you fall behind, beckons if you wander, and steps round anyone blocking a doorway",
+        "Rather find your own way? Press Not now, or turn him off in the Wayglass settings, and the lantern trail lights the path instead. Ask him again any time with Show me the way at his desk",
+        "Every few minutes he walks a round of the great hall, lantern raised, the same for everyone in the server",
+        "The great hall is brighter, and still warm by its lanterns and hearth"
+      ]
+    },
+    "0.81.5": {
+      "title": "Wear It Before You Buy",
+      "bullets": [
+        "The Looks card steps aside too: pick a look and it goes on you there and then, the blade raised in your hand or the cape seen from behind",
+        "Drag to turn, the wheel or a pinch to draw nearer, and press Look to see yourself whole. Shut the card and your own look comes back",
+        "The fitting view no longer hides you behind a post or a board: it finds the clear side of the room",
+        "Fixed: a held shield in the fitting view showed only its rim"
+      ]
+    },
+    "0.81.4": {
+      "title": "The Fitting Room",
+      "bullets": [
+        "The Robing Board steps aside: it hangs at one side of the screen now, and you stand in the Robing Room's own light on the other, seen as others see you",
+        "Drag to turn yourself about, and the wheel or a pinch draws nearer. A hat brings the view to your head, a cape shows your back, and arms are held in your hand, flames and frost and all",
+        "Press Look to put the board away and see yourself whole; a tap calls it back",
+        "The Bearer's Handbook now closes on X, as the other books do"
+      ]
+    },
+    "0.81.3": {
+      "title": "Colours of the Pit",
+      "bullets": [
+        "The Ember Pit's stones wear their colours: the Weekly Trial's burns with molten fire, the Weekly Challenge's glitters in the week's hue, and each stone's boards are framed to match",
+        "The flame sets burn brighter: the Frostbough grows ice crystals and breathes cold mist, the Emberbough's limbs lick with fire, the Shadowbough trails smoke and the Sunbough glints gold",
+        "Bows finally show their strings, and the Robing Room's arms wall now wears your chosen set, flames and all",
+        "Books and the Looks card close with X, and the brass ✖ is bigger and easier to tap",
+        "The hall's unopened doors and their books are sealed fast until their hour comes"
+      ]
+    },
+    "0.81.2": {
+      "bullets": [
+        "Banked Gold now tops out at 999,999,999. No bearer's purse is anywhere near that heavy yet"
+      ]
+    },
+    "0.81.1": {
+      "bullets": [
+        "The way to the Ember Pit is twice as wide: five stone arches now run along the great hall's east wall, with the gallery resting on top of them",
+        "The Pit's gate room has moved to meet them, its red runner and iron gate straight through the middle arch"
+      ]
+    },
+    "0.81.0": {
+      "title": "A Wider Way to the Pit",
+      "bullets": [
+        "The Ember Pit's door is now a row of three arched bays between stone pillars, so the bigger great hall opens wide onto the Pit",
+        "The Ember Pit room is bigger, with more space between its stones",
+        "Fixed: the Lantern Shop's buy and look buttons no longer sit on top of each other, and every shop card's button text fits"
+      ]
+    },
+    "0.80.0": {
+      "title": "Flame Sets, Part 2",
+      "bullets": [
+        "Slay a foe with a flaming sword and it bursts in your set's fire: embers, frost, or black smoke rimmed in violet",
+        "Wear all three pieces of one set (sword, bow and cape) and you leave a faint trail of embers, frost or smoke as you walk",
+        "A fourth set that is never sold: the Sunforged set, a sword, a bow and a cape trimmed in gold. Clear wave 15 of the Ember Pit alone to earn it",
+        "In the Pit, the Relic Shop lends any flame look you don't own for 300 of the run's coins, yours until the run ends",
+        "Each week one flame look is a quarter off in Gold. The Lantern Shop's board says which",
+        "A new emote, Raise the Flame: lift your sword or bow on high, and a flaming one flares"
+      ]
+    },
+    "0.79.0": {
+      "title": "The Flame Sets",
+      "bullets": [
+        "Three flame sets come to the Lantern Shop: Ember, Frost and Shadow. Each has a burning sword, a smouldering bow and a cape, for Gold or for Robux",
+        "Buy a whole set for Robux at once; if you already own a piece, you get the rest",
+        "See them hung on the wall beside the Lantern Shop, and try them on at the stand before you buy. The Ember Pit's Relic Shop sells them too",
+        "They are for looks alone: a flaming blade strikes no harder than a plain one"
+      ]
+    },
+    "0.78.0": {
+      "title": "The Makers' Post",
+      "bullets": [
+        "The Makers' Post stands in the hall beneath the west gallery: a writing desk and a letterbox. Found a bug or have an idea? Write it there and send it to the makers",
+        "In the Cinder Belfry, the Warden now stops and points its sword at the roost it means, so you know where to look"
+      ]
+    },
+    "0.77.1": {
+      "bullets": [
+        "In the Cinder Belfry, the plaque by the way to the walls now reads \"Roosts standing\" as it counts the roosts still unburnt"
+      ]
+    },
+    "0.77.0": {
+      "title": "The Great Hall",
+      "bullets": [
+        "The hall is rebuilt as a great hall: far wider and taller, with twin stairs up to a gallery that runs all the way around",
+        "The Swiftest and Hall of Glories boards now hang along the gallery, where everyone can read them",
+        "New lanterns light the bays beneath the gallery"
+      ]
+    },
+    "0.76.2": {
+      "bullets": [
+        "The hall's second door is sealed fast, and so is its book. Its hour is not yet come"
+      ]
+    },
+    "0.76.1": {
+      "bullets": [
+        "The Swiftest Fellowships board in the hall is larger, with bigger writing, so you can read it from across the hall",
+        "Heavy foes in the Ember Pit no longer get stuck against walls and arches while chasing you"
+      ]
+    },
+    "0.76.0": {
+      "title": "The Week Board and the Foe Book",
+      "bullets": [
+        "The week's swiftest fellowships now hang on a board in the hall. Beat Cinderkeep quickly and your party's time may join them",
+        "The Foe Book: a new Foes tab in your Wayglass writes a page for each foe of Cinderkeep the first time you meet it, and counts every one you fell",
+        "Downed in the Ember Pit? Press Watch (V) to follow your allies, and Cheer (C) to spur them on",
+        "A Weekly Challenge waits at the Ember Pit's fourth stone: Bows Only, Swords Only, Double Bats or Quicker Waves, changing each week, with its own board of best waves",
+        "The First King now topples cleanly when he falls"
+      ]
+    },
+    "0.75.19": {
+      "bullets": [
+        "Ring the Ember Pit's bell right after a wave and it tolls every time now",
+        "The First King's crown settles properly after his fall, and no longer gets stuck half-buried"
+      ]
+    },
+    "0.75.18": {
+      "bullets": [
+        "The Ember Pit's heavy foes no longer get stuck in the south arch and the arch corners on their way in, so they reach the fight much sooner",
+        "The great anvil and its tools now stand in the weapon alcove, and two braziers and a crate have shifted a step to clear the way"
+      ]
+    },
+    "0.75.17": {
+      "bullets": [
+        "The Ember Pit's heavy foes no longer get caught on the Pit bell: they walk round it to reach you, and the bell rings just as before"
+      ]
+    },
+    "0.75.16": {
+      "bullets": [
+        "When the First King falls, pot and crate shards settle on his broken stones and his crown instead of dropping through them",
+        "The Ember Pit's heavy foes (Ironback, Hulker and Anvilgrim) no longer stand stuck behind a brazier: they find their way round it, and the heavy walls still keep them off the platforms"
+      ]
+    },
+    "0.75.15": {
+      "bullets": [
+        "Shards from a smashed pot or crate no longer shove or trip up foes. They pass through every creature and still land on the floor"
+      ]
+    },
+    "0.75.14": {
+      "title": "Arrows and Iron",
+      "bullets": [
+        "Your own name tag fades away on your screen while you fight, so it no longer gets in the way of your bow. It comes back a few seconds after the fight. Everyone else still sees it",
+        "Arrows stick only in the iron bars of a barred gate. A shot through an open square glances off and drops on your side, and stuck arrows fall when the gate lifts",
+        "A grille lowering in the Gallery of Kings gently eases you out from under it to the nearer side, with no harm done",
+        "Arrows that glance off or shake loose lie on the floor for a few seconds, then shrink away",
+        "A pot or crate that comes back never shoves a player who is standing where it was, and the shards of a smashed one no longer jostle you or stop your arrows. A dropped coin pouch or a crown you set down lands on the floor, never on top of a shard"
+      ]
+    },
+    "0.75.7": {
+      "bullets": [
+        "Wall panels and stone base courses now stop short of every door, gate and arch, with a finished end",
+        "They no longer run behind the hall's Grand Doors, across the Gatehouse gateways or under the Armory's great gate"
+      ]
+    },
+    "0.75.6": {
+      "bullets": [
+        "Finished deeds show a green ✓",
+        "Deeds say \"once\" when they mean once, and \"Journey with 3 other bearers\"",
+        "In Deed Seal weeks a red wax seal stands on the Deed Board's prize easel",
+        "Long Wayglass notices no longer end a line on a little word like \"the\""
+      ]
+    },
+    "0.75.5": {
+      "bullets": [
+        "The Hearthbrick Frame's bricks read brighter, with cream mortar lines"
+      ]
+    },
+    "0.75.4": {
+      "bullets": [
+        "Wayglass notices keep their own line breaks and shrink a little before wrapping, so none get cut off",
+        "The Delver's Lamp Helm now shows 🏮 and sticker prizes 💬",
+        "The Hall of Glories, Guide stand and Practice Yard signs stay readable from farther across the hall"
+      ]
+    },
+    "0.75.3": {
+      "title": "The Hearthbrick Frame",
+      "bullets": [
+        "The Hearthbrick Frame, a Weekly Deeds prize still to come, is now a proper brick name plate with a little lit hearth in its corner",
+        "When a frame is the week's prize, the Deed Board shows your own name in it, big enough to read on a phone",
+        "The Deed Board's prize name fits on one line, and the Coming next card no longer hides its words behind the board's edge. When next week's prize is a Deed Seal, it says so",
+        "Your name on the Robing Board plate is now in proportion to the plate",
+        "The Bearer's Guide books give a soft thump as they open and close"
+      ]
+    },
+    "0.75.1": {
+      "bullets": [
+        "Hats, crowns and caps now sit snugly on every head shape, and no longer float high or look too big on heads with ears or fluff"
+      ]
+    },
+    "0.75.0": {
+      "title": "Drawn Stickers",
+      "bullets": [
+        "The stickers you win at Lantern Pass levels 33 to 50 and from the Weekly Deeds now have their own drawn art, the same as on Quest",
+        "Some Lantern Pass rewards have new icons, and three trails have truer colours",
+        "When a new version arrives, a line as you join points you to what's new on the Wayglass"
+      ]
+    },
+    "0.74.3": {
+      "bullets": [
+        "A burning roost in the Cinder Belfry now really burns: flames, smoke and embers grow over it, it gives off a warm light, and it collapses in a burst of sparks into a smouldering heap"
+      ]
+    },
+    "0.74.2": {
+      "bullets": [
+        "The Cinder Belfry is kinder to solo players: on your own you face at most 4 bats at once (was 5). Parties are unchanged",
+        "The gilded bat now stays in the Bell Chamber instead of straying to the floors below"
+      ]
+    },
+    "0.74.1": {
+      "bullets": [
+        "Notices you haven't read are marked with a ✨, on the notice, the Notices tab and the Wayglass button. Read it there or at the Crier's Board and the mark goes away",
+        "A notice that ends now says when: \"Till Dec 4\"",
+        "On phones, the hearts, the downed line, messages, title cards and the boss bar no longer overlap"
+      ]
+    },
+    "0.74.0": {
+      "title": "Captions and Streamer Mode",
+      "bullets": [
+        "When you're downed, your card says what got you: \"Felled by a Thornshot's arrow\"",
+        "At the end of a run, one line shows your nearest reward: the next Lantern Pass level that gives something, or the deed you're closest to",
+        "New in Comfort: Captions show the important sounds as words at the bottom of the screen (the great bell, the ember tide, a king's roar, the bats growing bold, and more)",
+        "New in Comfort: Streamer Mode hides the hall's code and other players' names on your screen. Roblox's own chat still shows names",
+        "The Gatehouse levers now say ready, held down or latched on their prompt, not by lamp colour alone",
+        "The Notices page now keeps the Crier's Board notices too, so you can read them again anywhere",
+        "Weekly Deeds now match the Quest version's each week"
+      ]
+    },
+    "0.73.0": {
+      "title": "Burn the Roosts",
+      "bullets": [
+        "The Cinder Belfry's roosts keep breeding bats until you burn them. Hold your bow by one of the eight pitch torches and your next arrow catches fire: shoot it at a roost to set it ablaze",
+        "A sixth roost hangs by the great bell. The exit opens once every roost is ash and the Bell Chamber is clear, and the plaque on the exit stone counts them",
+        "A roost's first few bats give rewards as before; later ones crumble to ash and give nothing. Every burnt roost rewards everyone in the tower, with a bonus for all six",
+        "Weekly Deeds: ground 40 Cinderwings (was 25), and fell 35 foes with your own arrows (was 25)"
+      ]
+    },
+    "0.72.3": {
+      "bullets": [
+        "Weekly Deeds: foes felled in the Ember Pit now count toward every slaying deed, not only \"Fell foes in the Pit\"",
+        "\"Good sport!\" comes back in the week of 22 February for anyone who missed it"
+      ]
+    },
+    "0.72.2": {
+      "bullets": [
+        "Weekly Deeds: \"Slay foes by your own arrow\" counts only the arrow that fells the foe, in the Ember Pit too, and never a bat the bell knocked down after your shot",
+        "Showing a word to your party now counts in the Practice Yard and the Ember Pit as well",
+        "Deed prizes start on 14 December. Until then the deeds are for practice. Deed messages now wait their turn on screen instead of hiding behind other messages"
+      ]
+    },
+    "0.72.1": {
+      "bullets": [
+        "Weekly Deeds: grounding Cinderwings now asks for 25. A bat the bell drops down the shaft counts, and gives its XP, only for the player who rang; the gold bat counts as a Cinderwing and as a gilded foe",
+        "The Bearer's Guide has a new tip: ring the bell when the bats swarm, and stunned bats fall to one blow",
+        "The Crier's Board page tabs now sit on the corkboard by the sheet's lower corners"
+      ]
+    },
+    "0.72.0": {
+      "bullets": [
+        "The Cinder Belfry's bell now works as in the VR game: a warning toll, then the full toll, then the roosts go quiet, one toll at a time. Pull a rope too soon and it tells you",
+        "Bats now shoot one at a time with a slightly varied wind-up, and a bat that can't see you moves to a new spot"
+      ]
+    },
+    "0.71.1": {
+      "bullets": [
+        "Fixed: winning a quest now fills the Hall of Glories, even if the crown was carried off and never set on its pedestal",
+        "Fixed: the Lamplighter's words are no longer cut off by the sign beside his desk"
+      ]
+    },
+    "0.71.0": {
+      "title": "The Belfry's Bats",
+      "bullets": [
+        "The Cinder Belfry has a bat problem! Ember roosts feed bats into every floor. Ring the bell and they fall stunned while the roosts go quiet. A fall down the shaft finishes them",
+        "Stunned bats lie belly up and glow, and a gilded bat waits in the Bell Chamber. Leave the bats alone too long and they grow bold"
+      ]
+    },
+    "0.70.1": {
+      "bullets": [
+        "The kings' crowns can now be carried! Pick up a fallen crown, wear it, take it off or set it down. Carry the Emberking's crown to the Trophy Hall and set it on the pedestal yourself"
+      ]
+    },
+    "0.70.0": {
+      "title": "The Gildershank",
+      "bullets": [
+        "A rare visitor has been seen in Cinderkeep: the Gildershank, a gilded Cindershank in a tiny crown with a fat coin pouch. It may pop up from a grate after a fight, and it won't fight you, it runs! Catch it before it dives home for XP, coins and the \"Caught ye!\" sticker, for everyone there",
+        "The Book of Foes now keeps a tally of every foe your party fells, and at ten the page gets a red wax stamp. Stamp all eight Cinderkeep pages for the \"Foe-feller!\" sticker"
+      ]
+    },
+    "0.69.0": {
+      "title": "Lantern Night",
+      "bullets": [
+        "Lantern Night: a live hour every Saturday evening (6 PM Pacific) with the makers in the hall. The first one is on 12 December, and the board above the Crier's Board shows the next one in your own time zone",
+        "Be in Lanternhall during a Lantern Night to earn the \"Lantern Night!\" sticker. Missed one? The next Night gives it too"
+      ]
+    },
+    "0.68.0": {
+      "title": "The Bearer's Guide",
+      "bullets": [
+        "The Bearer's Guide: three great books by the Hall of Glories. Book I covers every foe in Cinderkeep, Book II the three great foes, and Book III is a handbook of the hall",
+        "Book II keeps each great foe's tactics under a wax seal until you've met them, or you can break the seal yourself",
+        "The Lamplighter now points new players to the Guide, and the credits name the creature voices and the game's sounds"
+      ]
+    },
+    "0.67.0": {
+      "bullets": [
+        "When the Gauntlet Drill's bell tolls, the Practice Yard clears: the dummies, the Shieldbearer, the quintain and the lantern fold flat and the archery butts sink into the floor. Everything rises again when the drill is done",
+        "Two new badges: Up ye get! for reviving a downed ally, and Trial-Bearer for clearing all 15 waves of a Weekly Trial"
+      ]
+    },
+    "0.66.5": {
+      "bullets": [
+        "Fixed: a Thornshot could vanish from its gallery and stay alive out of reach, so the fight never ended"
+      ]
+    },
+    "0.66.4": {
+      "bullets": [
+        "The Cinder Belfry's way out to the walls opens once the Bell Chamber is won, even if a foe was left behind on the floors below"
+      ]
+    },
+    "0.66.3": {
+      "bullets": [
+        "On small screens, the action prompts are slim pills that stay out of the way, and the Lamplighter's speech bubble is smaller"
+      ]
+    },
+    "0.66.2": {
+      "bullets": [
+        "Messages stay on screen longer, the longest ones longest, and so do the Lamplighter's words",
+        "The Crier's Board page-turn prompt now sits below the board, so it no longer covers the notices"
+      ]
+    },
+    "0.66.1": {
+      "bullets": [
+        "Your sword rests low at your side, and your left hand holds the raised shield"
+      ]
+    },
+    "0.66.0": {
+      "bullets": [
+        "Sword combos now cut an X",
+        "The Fireball Glove hand rests at your side until you start charging"
+      ]
+    },
+    "0.65.1": {
+      "bullets": [
+        "The Lamplighter now looks just as he does in the VR game"
+      ]
+    },
+    "0.65.0": {
+      "title": "The Lamplighter",
+      "bullets": [
+        "Meet the Lamplighter at his desk in Lanternhall. He speaks in speech bubbles"
+      ]
+    },
+    "0.64.3": {
+      "bullets": [
+        "The Crier's Board pages through all of the hall's current news, not just the newest notice"
+      ]
+    },
+    "0.64.2": {
+      "title": "Badges",
+      "bullets": [
+        "Five free badges to earn: Triumph!, Ironheart!, None fell!, Kingbreaker! and Hammer down!"
+      ]
+    },
+    "0.64.1": {
+      "bullets": [
+        "Credits are in the Comfort tab"
+      ]
+    },
+    "0.64.0": {
+      "title": "Fair Play",
+      "bullets": [
+        "Party stones no longer wait forever: once most of the party is on, a short countdown brings everyone along",
+        "Step away from the game and you're marked Away, so the rest of the party can carry on",
+        "The fellowship can vote to head home together, or to part ways with a bearer who's spoiling the fun",
+        "Keys, seals and bell-weights can't be hoarded: held too long, they slip back where they belong"
+      ]
+    }
+  }
 }
