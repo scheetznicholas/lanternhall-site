@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.85.0": {
+      "title": "The Lantern Release",
+      "bullets": [
+        "Every quarter hour the shutters in the great hall's roof swing open, and everyone in the hall is handed a paper sky lantern with their name on it",
+        "Watch the wick catch, then press Let it go (or wait, and it leaves your hands by itself). Up it goes, round the First Lantern and out through the roof with all the others",
+        "Your first one earns the Sky Lantern! sticker, and the Wayglass counts every lantern you send up",
+        "The Looks card now shows your own name plate while you pick a Title, a plate frame or a badge, so you can see how it looks"
+      ]
+    },
     "0.84.0": {
       "title": "The Sealed Doors Stir",
       "bullets": [

@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.85.0",
+   "date": "2026-12-10",
+   "title": "The Lantern Release",
+   "bullets": [
+    "Every quarter hour the shutters in the great hall's roof swing open, and everyone in the hall is handed a paper sky lantern with their name on it",
+    "Watch the wick catch, then press Let it go (or wait, and it leaves your hands by itself). Up it goes, round the First Lantern and out through the roof with all the others",
+    "Your first one earns the Sky Lantern! sticker, and the Wayglass counts every lantern you send up",
+    "The Looks card now shows your own name plate while you pick a Title, a plate frame or a badge, so you can see how it looks"
+   ]
+  },
+  {
    "version": "0.84.0",
    "date": "2026-12-10",
    "title": "The Sealed Doors Stir",
@@ -95,19 +106,6 @@
     "The Ember Pit's door is now a row of three arched bays between stone pillars, so the bigger great hall opens wide onto the Pit",
     "The Ember Pit room is bigger, with more space between its stones",
     "Fixed: the Lantern Shop's buy and look buttons no longer sit on top of each other, and every shop card's button text fits"
-   ]
-  },
-  {
-   "version": "0.80.0",
-   "date": "2026-12-08",
-   "title": "Flame Sets, Part 2",
-   "bullets": [
-    "Slay a foe with a flaming sword and it bursts in your set's fire: embers, frost, or black smoke rimmed in violet",
-    "Wear all three pieces of one set (sword, bow and cape) and you leave a faint trail of embers, frost or smoke as you walk",
-    "A fourth set that is never sold: the Sunforged set, a sword, a bow and a cape trimmed in gold. Clear wave 15 of the Ember Pit alone to earn it",
-    "In the Pit, the Relic Shop lends any flame look you don't own for 300 of the run's coins, yours until the run ends",
-    "Each week one flame look is a quarter off in Gold. The Lantern Shop's board says which",
-    "A new emote, Raise the Flame: lift your sword or bow on high, and a flaming one flares"
    ]
   }
  ]
