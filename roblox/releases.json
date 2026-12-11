@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.90.0",
+   "date": "2026-12-11",
+   "title": "Kneel, and Rise a Knight",
+   "bullets": [
+    "Thine emotes now move thy whole body: wave, cheer, clap, laugh and thumbs up, and the Bow is a knight's bow, fist to heart",
+    "Raise the Flame lifts thy blade high to the rafters",
+    "New, and free to all: Knighting. Use it alone and thou kneelest to ask; use it before one who kneels and thou steppest in and dubbest them, the flat of thy blade on each shoulder. Set it on thy Herald's Dial at the Robing Board",
+    "Fixed: looks picked just before setting out on a quest, like thy Warden's sword, no longer slip back to the old ones. Thy looks are now saved before every journey"
+   ]
+  },
+  {
    "version": "0.89.0",
    "date": "2026-12-11",
    "title": "The Warden's Sword",
@@ -90,19 +101,6 @@
     "Watch the wick catch, then press Let it go (or wait, and it leaves your hands by itself). Up it goes, round the First Lantern and out through the roof with all the others",
     "Your first one earns the Sky Lantern! sticker, and the Wayglass counts every lantern you send up",
     "The Looks card now shows your own name plate while you pick a Title, a plate frame or a badge, so you can see how it looks"
-   ]
-  },
-  {
-   "version": "0.84.0",
-   "date": "2026-12-10",
-   "title": "The Sealed Doors Stir",
-   "bullets": [
-    "The sealed doors stir now and then: a groan in the timber, the chains shaken, dust sifting from the lintel, and a warm light breathing through the cracks",
-    "When a fellowship comes home victorious, all of them stir at once",
-    "Words are being cut into the sealed doors, new ones each Monday and Thursday. Go and read them",
-    "Three honours hang over the hall: the Sunforged, the week's Swiftest fellowship and the Pit's three Champions, each with its own banner on the north wall",
-    "Hold one and your name plate says so, with a faint gold glimmer about your shoulders in the hall. Earned only, never sold, and nothing in a fight. Hold more than one? Pick which shows with Title on the Looks card",
-    "Fixed: a bearer who went home after a party fell is no longer pulled back into the quest a few seconds later"
    ]
   }
  ]

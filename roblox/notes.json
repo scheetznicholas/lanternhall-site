@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.90.0": {
+      "title": "Kneel, and Rise a Knight",
+      "bullets": [
+        "Thine emotes now move thy whole body: wave, cheer, clap, laugh and thumbs up, and the Bow is a knight's bow, fist to heart",
+        "Raise the Flame lifts thy blade high to the rafters",
+        "New, and free to all: Knighting. Use it alone and thou kneelest to ask; use it before one who kneels and thou steppest in and dubbest them, the flat of thy blade on each shoulder. Set it on thy Herald's Dial at the Robing Board",
+        "Fixed: looks picked just before setting out on a quest, like thy Warden's sword, no longer slip back to the old ones. Thy looks are now saved before every journey"
+      ]
+    },
     "0.89.0": {
       "title": "The Warden's Sword",
       "bullets": [
