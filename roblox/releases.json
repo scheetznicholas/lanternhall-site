@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.89.0",
+   "date": "2026-12-11",
+   "title": "The Warden's Sword",
+   "bullets": [
+    "Thy Warden can now carry thy sword skins: a new Sword row on the Robing Board's Warden page, and each skin opens there when thou earnest it for thyself",
+    "The flame sets burn on his blade too",
+    "He holds his sword like a knight now, edge first, and swings, guards and blocks with new hand-made moves",
+    "Fixed: his shield arm no longer swings behind him when he raises his guard"
+   ]
+  },
+  {
    "version": "0.88.3",
    "date": "2026-12-11",
    "title": "Tunics, Remade",
@@ -92,18 +103,6 @@
     "Three honours hang over the hall: the Sunforged, the week's Swiftest fellowship and the Pit's three Champions, each with its own banner on the north wall",
     "Hold one and your name plate says so, with a faint gold glimmer about your shoulders in the hall. Earned only, never sold, and nothing in a fight. Hold more than one? Pick which shows with Title on the Looks card",
     "Fixed: a bearer who went home after a party fell is no longer pulled back into the quest a few seconds later"
-   ]
-  },
-  {
-   "version": "0.83.0",
-   "date": "2026-12-10",
-   "title": "The Hall Wakes",
-   "bullets": [
-    "Arrive in the great hall and it wakes for you: the Lamplighter lifts his lantern, and the lamps catch bay by bay, up to the gallery and along the beams, until the hearth roars",
-    "Come back the same day and the hall only rekindles. Move or tap and every lamp is lit at once",
-    "The Emberking keeps his hall dark now: the lamps die from the portcullis, his eyes open on the throne, the braziers flare back and he rises",
-    "Seen it before? Press Skip, and once your whole party has, the fight starts a moment later. Nobody is hit while he takes his throne, and the run clock only counts the few seconds it always did",
-    "The Weekly Challenge board now says what wins: the farthest wave, then the fastest"
    ]
   }
  ]

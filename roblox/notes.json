@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.89.0": {
+      "title": "The Warden's Sword",
+      "bullets": [
+        "Thy Warden can now carry thy sword skins: a new Sword row on the Robing Board's Warden page, and each skin opens there when thou earnest it for thyself",
+        "The flame sets burn on his blade too",
+        "He holds his sword like a knight now, edge first, and swings, guards and blocks with new hand-made moves",
+        "Fixed: his shield arm no longer swings behind him when he raises his guard"
+      ]
+    },
     "0.88.3": {
       "title": "Tunics, Remade",
       "bullets": [
