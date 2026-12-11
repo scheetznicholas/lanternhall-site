@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.88.2",
+   "date": "2026-12-11",
+   "title": "Voices Over the Music",
+   "bullets": [
+    "The music now dips whenever the Lamplighter or the Emberking speaks, so you can hear every word",
+    "The Lamplighter is heard in full anywhere near him",
+    "The music is a little softer all through the hall"
+   ]
+  },
+  {
    "version": "0.88.1",
    "date": "2026-12-11",
    "title": "The Pit Master Cape, Remade",
@@ -94,17 +104,6 @@
     "Rather find your own way? Press Not now, or turn him off in the Wayglass settings, and the lantern trail lights the path instead. Ask him again any time with Show me the way at his desk",
     "Every few minutes he walks a round of the great hall, lantern raised, the same for everyone in the server",
     "The great hall is brighter, and still warm by its lanterns and hearth"
-   ]
-  },
-  {
-   "version": "0.81.5",
-   "date": "2026-12-09",
-   "title": "Wear It Before You Buy",
-   "bullets": [
-    "The Looks card steps aside too: pick a look and it goes on you there and then, the blade raised in your hand or the cape seen from behind",
-    "Drag to turn, the wheel or a pinch to draw nearer, and press Look to see yourself whole. Shut the card and your own look comes back",
-    "The fitting view no longer hides you behind a post or a board: it finds the clear side of the room",
-    "Fixed: a held shield in the fitting view showed only its rim"
    ]
   }
  ]

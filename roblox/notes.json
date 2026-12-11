@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.88.2": {
+      "title": "Voices Over the Music",
+      "bullets": [
+        "The music now dips whenever the Lamplighter or the Emberking speaks, so you can hear every word",
+        "The Lamplighter is heard in full anywhere near him",
+        "The music is a little softer all through the hall"
+      ]
+    },
     "0.88.1": {
       "title": "The Pit Master Cape, Remade",
       "bullets": [
