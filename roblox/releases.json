@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.91.1",
+   "date": "2026-12-11",
+   "title": "The Lamplighter Stirs",
+   "bullets": [
+    "The Lamplighter swings his free arm as he goes about the hall",
+    "While he speaks he now talks with his hands, and now and then scratches the back of his hood, as one who has kept the lamps a long while"
+   ]
+  },
+  {
    "version": "0.91.0",
    "date": "2026-12-11",
    "title": "The Warden's Crossbow",
@@ -92,15 +101,6 @@
     "On phones the Wayglass now opens as a slimmer page in the middle of the screen, so your stick and buttons stay clear and nothing runs off the edge",
     "The hearts board shrinks to fit small screens, with a little compass button to open the Wayglass",
     "Your own name plate no longer hangs over your head on your screen. Want it back? Wayglass > Comfort > Thine Own Name Plate brings back a smaller one. Everyone else still sees your name as before"
-   ]
-  },
-  {
-   "version": "0.87.1",
-   "date": "2026-12-11",
-   "title": "Names on the Weekly Boards",
-   "bullets": [
-    "This week's Swiftest board, the Pit Challenge board and the honour banners now show display names, like every other board in the hall",
-    "Weekly boards are cleared away 8 weeks after their week ends"
    ]
   }
  ]
