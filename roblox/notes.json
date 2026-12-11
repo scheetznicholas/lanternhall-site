@@ -1,6 +1,13 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.87.1": {
+      "title": "Names on the Weekly Boards",
+      "bullets": [
+        "This week's Swiftest board, the Pit Challenge board and the honour banners now show display names, like every other board in the hall",
+        "Weekly boards are cleared away 8 weeks after their week ends"
+      ]
+    },
     "0.87.0": {
       "title": "Letters and Quiet Names",
       "bullets": [

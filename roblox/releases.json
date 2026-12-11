@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.87.1",
+   "date": "2026-12-11",
+   "title": "Names on the Weekly Boards",
+   "bullets": [
+    "This week's Swiftest board, the Pit Challenge board and the honour banners now show display names, like every other board in the hall",
+    "Weekly boards are cleared away 8 weeks after their week ends"
+   ]
+  },
+  {
    "version": "0.87.0",
    "date": "2026-12-11",
    "title": "Letters and Quiet Names",
@@ -98,14 +107,6 @@
    "date": "2026-12-09",
    "bullets": [
     "Banked Gold now tops out at 999,999,999. No bearer's purse is anywhere near that heavy yet"
-   ]
-  },
-  {
-   "version": "0.81.1",
-   "date": "2026-12-09",
-   "bullets": [
-    "The way to the Ember Pit is twice as wide: five stone arches now run along the great hall's east wall, with the gallery resting on top of them",
-    "The Pit's gate room has moved to meet them, its red runner and iron gate straight through the middle arch"
    ]
   }
  ]
