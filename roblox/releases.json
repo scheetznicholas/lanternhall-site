@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.91.0",
+   "date": "2026-12-11",
+   "title": "The Warden's Crossbow",
+   "bullets": [
+    "Thy Warden now carries a crossbow on his back, for foes beyond his blade: an archer on a gallery, a bat aloft",
+    "He sets his foot in the stirrup, winds the string with four turns of the key, and looses",
+    "His bolts weaken what thou canst not reach, but the killing blow is ever thine",
+    "When foes close in, he takes up sword and shield again; bosses always get the sword"
+   ]
+  },
+  {
    "version": "0.90.1",
    "date": "2026-12-11",
    "title": "Point and Click",
@@ -90,16 +101,6 @@
    "bullets": [
     "This week's Swiftest board, the Pit Challenge board and the honour banners now show display names, like every other board in the hall",
     "Weekly boards are cleared away 8 weeks after their week ends"
-   ]
-  },
-  {
-   "version": "0.87.0",
-   "date": "2026-12-11",
-   "title": "Letters and Quiet Names",
-   "bullets": [
-    "Word to the Makers and the Makers' Post desk are quicker now: pick what kind of letter it is (a bug, an idea or something else), where it happened, and what went wrong or what you'd love to see. Three taps and it's posted, with no typing at all",
-    "New in Wayglass > Comfort: Hide My Name on Boards. Turn it on and other players see \"a hidden bearer\" instead of your name on the Hall of Glories, Swiftest Fellowships, the Ember Pit ladder and the weekly boards. You still see your own name",
-    "Streamer Mode works just as before, hiding names on your own screen"
    ]
   }
  ]
