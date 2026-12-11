@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.90.1": {
+      "title": "Point and Click",
+      "bullets": [
+        "The Herald's Dial now works with a mouse: point at an emote and click it. The camera holds still while the dial is open",
+        "Let go of G without picking and the dial stays open until thou choosest",
+        "An ember pip on the Dial and on the Robing Board marks the emotes that move thy body"
+      ]
+    },
     "0.90.0": {
       "title": "Kneel, and Rise a Knight",
       "bullets": [

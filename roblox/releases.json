@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.90.1",
+   "date": "2026-12-11",
+   "title": "Point and Click",
+   "bullets": [
+    "The Herald's Dial now works with a mouse: point at an emote and click it. The camera holds still while the dial is open",
+    "Let go of G without picking and the dial stays open until thou choosest",
+    "An ember pip on the Dial and on the Robing Board marks the emotes that move thy body"
+   ]
+  },
+  {
    "version": "0.90.0",
    "date": "2026-12-11",
    "title": "Kneel, and Rise a Knight",
@@ -90,17 +100,6 @@
     "Word to the Makers and the Makers' Post desk are quicker now: pick what kind of letter it is (a bug, an idea or something else), where it happened, and what went wrong or what you'd love to see. Three taps and it's posted, with no typing at all",
     "New in Wayglass > Comfort: Hide My Name on Boards. Turn it on and other players see \"a hidden bearer\" instead of your name on the Hall of Glories, Swiftest Fellowships, the Ember Pit ladder and the weekly boards. You still see your own name",
     "Streamer Mode works just as before, hiding names on your own screen"
-   ]
-  },
-  {
-   "version": "0.85.0",
-   "date": "2026-12-10",
-   "title": "The Lantern Release",
-   "bullets": [
-    "Every quarter hour the shutters in the great hall's roof swing open, and everyone in the hall is handed a paper sky lantern with their name on it",
-    "Watch the wick catch, then press Let it go (or wait, and it leaves your hands by itself). Up it goes, round the First Lantern and out through the roof with all the others",
-    "Your first one earns the Sky Lantern! sticker, and the Wayglass counts every lantern you send up",
-    "The Looks card now shows your own name plate while you pick a Title, a plate frame or a badge, so you can see how it looks"
    ]
   }
  ]
