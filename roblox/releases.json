@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.88.1",
+   "date": "2026-12-11",
+   "title": "The Pit Master Cape, Remade",
+   "bullets": [
+    "The Supporter Pack's Pit Master Cape is remade in the same style as the Capes of Embers, Frost and Shadow: soot-dark cloth with an ember lining, gold edges and stitching, ember flames along the hem, and the gold lantern medallion on the back with a soft warm glow"
+   ]
+  },
+  {
    "version": "0.88.0",
    "date": "2026-12-11",
    "title": "Voices in the Hall",
@@ -97,17 +105,6 @@
     "Drag to turn, the wheel or a pinch to draw nearer, and press Look to see yourself whole. Shut the card and your own look comes back",
     "The fitting view no longer hides you behind a post or a board: it finds the clear side of the room",
     "Fixed: a held shield in the fitting view showed only its rim"
-   ]
-  },
-  {
-   "version": "0.81.4",
-   "date": "2026-12-09",
-   "title": "The Fitting Room",
-   "bullets": [
-    "The Robing Board steps aside: it hangs at one side of the screen now, and you stand in the Robing Room's own light on the other, seen as others see you",
-    "Drag to turn yourself about, and the wheel or a pinch draws nearer. A hat brings the view to your head, a cape shows your back, and arms are held in your hand, flames and frost and all",
-    "Press Look to put the board away and see yourself whole; a tap calls it back",
-    "The Bearer's Handbook now closes on X, as the other books do"
    ]
   }
  ]
