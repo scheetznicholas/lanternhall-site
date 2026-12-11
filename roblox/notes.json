@@ -1,6 +1,16 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.88.3": {
+      "title": "Tunics, Remade",
+      "bullets": [
+        "All five tunics are remade in the same style as the new capes: the Pit Tabard, Ashen Mantle, Tidewatch Coat, Keeper's Robe and Fur-Trimmed Surcoat, each with its own hand-painted cloth",
+        "Skirts and coat tails now swing with your legs as you walk and run, instead of cutting through them",
+        "Wear a cape over a tunic and the two now sit together cleanly",
+        "Each tunic has its own icon on the Robing Board",
+        "Lose to the Emberking and the Lamplighter no longer greets you as if you had won"
+      ]
+    },
     "0.88.2": {
       "title": "Voices Over the Music",
       "bullets": [
