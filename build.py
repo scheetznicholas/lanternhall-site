@@ -208,7 +208,7 @@ PRIVACY = head("Privacy Policy: Lanternhall", "How Lanternhall handles your info
                "privacy.html", note=DRAFT_NOTE) + f"""
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective December 5, 2026</p>
+<p class="meta">Lanternhall &middot; Effective December 11, 2026</p>
 
 <p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
@@ -225,6 +225,8 @@ for the information described here. Contact: <a href="mailto:{MAIL}">{MAIL}</a>.
 Purchases are handled by the platform (Roblox or Meta).</li>
 <li>We don't record voice chat.</li>
 <li>What we keep is mostly game progress, tied to your platform's player ID or a random one.</li>
+<li>On Roblox, letters to us are picked from fixed lists: nothing you type is sent. Letters are sorted with the help of an AI
+service (Anthropic's Claude).</li>
 </ul>
 
 <h2>Lanternhall on Meta Quest (VR)</h2>
@@ -260,8 +262,10 @@ ID, your name, your hall code, your voice or anything about other players. Your 
 limit how many letters can be sent, and is not kept with the letter. Your Wayglass's Safety page shows your tag, so you can quote it
 to us if you want your letters deleted.</li>
 <li>Letters travel through our relay on Cloudflare and are kept as items in a private GitHub repository, with a short alert (without
-your words) in a private Discord channel, and are deleted after 12 months. If the game can't reach the relay when you post, that letter waits
-on your headset and is sent the next time you're online, or dropped after 7 days.</li>
+your words) in a private Discord channel. If GitHub is unavailable, the whole letter goes to that Discord channel and to our email
+(sent with Resend) instead. To sort letters, our triage tool sends each one, as kept on GitHub, to Anthropic's Claude AI (see
+"Who processes it"). The GitHub items are deleted after 12 months, and the other copies within 12 months. If the game can't reach
+the relay when you post, that letter waits on your headset and is sent the next time you're online, or dropped after 7 days.</li>
 <li><b>Hall news.</b> The game reads a small public notice file (<code>notice.json</code>) from this website when it starts and
 every few minutes while you play. Nothing about you is sent with it beyond what any web request carries (such as your IP
 address, seen by GitHub Pages, which hosts this site). Offline, it is skipped.</li>
@@ -278,32 +282,53 @@ game so those features work, and we will update this policy.</li>
 <li><b>Your Roblox account.</b> You play with your Roblox account. Like every Roblox experience, the game receives your Roblox
 user ID, username and display name from Roblox. We never see your email, phone number, birthday, password or payment details.</li>
 <li><b>Your save.</b> Kept in Roblox's own storage (DataStores) under your Roblox user ID: coins, XP and level, unlocks and
-cosmetics, settings, your emote wheel, your best times and last five victories (with the display names of that party), weekly
-deeds, which badges and one-time notices you've had, and the purchase IDs of shop items already given to you (so a purchase
-is never granted twice).</li>
-<li><b>Leaderboards.</b> The Ember Pit ladder and the Weekly Pit Trial keep the display names and Roblox user IDs of the players
-on each row, with the wave reached and the date. The Swiftest Fellowships board keeps only the display names, the time and the date. Other players can see
-the names. A row stays until faster runs push it off the board; each week's Trial board is kept so its top players can be given
-their reward.</li>
-<li><b>Halls.</b> While a hall is open, its name (such as "Ana's Hall"), code, player count and game version are listed in
-Roblox's temporary storage (MemoryStore) so others can find it. The listing expires soon after the hall closes.</li>
+cosmetics, settings (including whether your name is hidden on the boards), your emote wheel, your best times and best Ember Pit
+wave, your last five victories (with the display names and Roblox user IDs of that party, and which of them chose to hide their
+name), weekly deeds, which badges, honours and one-time notices you've had, the title you picked, guide and codex progress (such
+as how many of each foe you've met), how many sky lanterns you've released, which hall news you've read, when you last saw the
+hall wake, any bag of coins you dropped and haven't picked up yet (with where it lies in the game), and the purchase IDs of shop
+items already given to you (so a purchase is never granted twice).</li>
+<li><b>Leaderboards.</b> The game keeps these boards in Roblox's storage: the all-time Ember Pit ladders and the all-time
+Swiftest Fellowships board (each row holds the party's display names, the wave or time, the party size and the date); the
+Weekly Pit Trial and the weekly Pit Challenge board (each player's or party's best wave and time that week); this week's
+Swiftest board, with a record of each week's fellowship (the party's display names); and the Sunforged roll (how many players
+have earned the Sunforged honour, and the display names of the latest three). Every board also keeps the Roblox user ID of
+each player on it, including every member of a party, so that we can find and erase their data; the IDs are never shown.
+Other players can see the display names on the boards, on the honour banners and on the hall's wall of past victories.</li>
+<li><b>Hiding your name.</b> Turn on <b>Hide My Name on Boards</b> (Wayglass &gt; Comfort) and the boards, banners and
+open-halls list that other players see show "a hidden bearer" in place of your name, on every server, including older rows
+that keep your user ID. You still see your own name. It doesn't hide your name plate or your name from players in the same
+server as you. So that every server can honour it, the game reads this one setting from your save. <b>Streamer Mode</b> is
+different: it hides names on your own screen only and doesn't change what others see.</li>
+<li><b>Halls.</b> While a hall is open, its name (such as "Ana's Hall", after the player who opened it, unless its keeper
+renamed it through Roblox's text filter), code, player count and game version are listed in Roblox's temporary storage
+(MemoryStore) so others can find it. If that player hides their name on the boards, the hall is listed as "A hall of
+Lanternhall" instead. The listing expires soon after the hall closes.</li>
 <li><b>Chat, voice, blocking and reporting.</b> Text chat, voice chat (where Roblox allows it), blocking and reporting are
 Roblox's own features, run by Roblox under its rules. The game reads your Roblox block list only to hide blocked players'
 names from you.</li>
 <li><b>Kicks and bans.</b> Bans use Roblox's own ban system: Roblox stores the ban and its reason. A kick just removes a player
 from the server.</li>
-<li><b>The letterbox.</b> If you write to us with the in-game letterbox ("Word to the Makers"), your words first pass through
-Roblox's text filter. We receive the filtered words, the kind of letter (bug, idea or other), the game and place version, the
-server ID, where in the game you were, the kind of hall, how many players were there, and your device type (touch, gamepad or
-keyboard) and screen size. A letter carries only a pseudonymous tag for you: a keyed hash of your Roblox user ID that lets us
-group one player's letters. Without our secret key the tag can't be turned back into your user ID, but we can work out the tag
-from a user ID we already have (that is how we find a player's letters to delete them), so it is pseudonymous, not anonymous. Letters travel through our relay on
-Cloudflare and are kept as items in a private GitHub repository, with a short alert in a private Discord channel. If GitHub is
-unavailable, the letter goes to that Discord channel and to our email (sent with Resend) instead. Letters are deleted after
-12 months.</li>
-<li><b>Analytics.</b> We use Roblox's built-in analytics to see how the game is going: how far Ember Pit runs get and how they
-end (the mode and party size), and which steps of the first-time tutorial new players reach. Roblox processes this and shows us
-the results in its Creator Dashboard. Test runs are not counted.</li>
+<li><b>The letterbox.</b> You can write to us with the in-game letterbox ("Word to the Makers", in the Wayglass or at the
+Makers' Post in the hall). You don't type anything: you pick from fixed lists (the kind of letter: bug, idea or other; where in
+the game; and a short choice), and there is nowhere to type, so nothing you write is ever sent. With your picks we receive the
+game and place version, the server ID, the area you were in, the kind of hall, how many players were in the server, your device
+type (touch, gamepad or keyboard) and screen size, and your Roblox user ID. Our relay on Cloudflare receives the user ID and at
+once replaces it with a pseudonymous tag: a keyed hash of your user ID that lets us group one player's letters. The relay doesn't
+keep the user ID itself. Without our secret key the tag can't be turned back into your user ID, but we can work out the tag from
+a user ID we already have (that is how we find a player's letters to delete them), so it is pseudonymous, not anonymous. Letters
+are kept as items in a private GitHub repository, with a short alert (your picks and a link) in a private Discord channel. If
+GitHub is unavailable, the whole letter goes to that Discord channel and to our email (sent with Resend) instead. To sort
+letters, our triage tool sends each one, as kept on GitHub, to Anthropic's Claude AI (see "Who processes it"). The GitHub items
+are deleted after 12 months, and the other copies within 12 months.</li>
+<li><b>Analytics.</b> We use Roblox's built-in analytics to see how the game is going. Roblox ties these events to your account
+in its own systems and shows us totals and trends in its Creator Dashboard. They hold no names and nothing typed. We record:
+<b>funnels</b> (which steps of the first-time tutorial new players reach, how far Ember Pit runs get wave by wave, and whether
+players open, try on or buy in the Looks shop); <b>economy events</b> (gold earned and spent, and where, and Looks bought,
+given or rented); and <b>custom events</b> (how Ember Pit runs end, with the mode and party size; the Lamplighter's guide
+steps; how long the hall's wake-up and boss introductions ran and whether they were watched or skipped; sky lanterns released;
+honours earned; titles picked; Looks rented; featured Looks bought; and whether a player is new or returning). Test runs are
+not counted.</li>
 <li><b>Badges and purchases.</b> Badges are awarded through Roblox. Game passes and items in the Lantern Shop are bought with
 Robux through Roblox, which handles the payment and tells the game what you bought.</li>
 <li><b>Hall news.</b> The game's servers read the same public notice file from this website. Nothing about you is sent.</li>
@@ -349,7 +374,12 @@ in safety, fixing bugs and improving the game, and your consent for the micropho
 <li><b>Cloudflare</b>: the letterbox relay, our domain's DNS and incoming email (<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>).</li>
 <li><b>GitHub</b>: hosts this website and keeps letterbox letters in a private repository
 (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>).</li>
-<li><b>Discord</b>: letterbox alerts in our private channel, and any message you send us there (<a href="https://discord.com/privacy">privacy policy</a>).</li>
+<li><b>Discord</b>: letterbox alerts in our private channel (and a whole letter if GitHub is unavailable), and any message you send us there (<a href="https://discord.com/privacy">privacy policy</a>).</li>
+<li><b>Anthropic</b>: our triage tool sends each letterbox letter, and each bug report from our Discord that we copy into our
+private GitHub repository, to Anthropic's Claude AI, which suggests what kind of problem it is, how serious it is and where in
+our code to look. For a letter, Anthropic receives what the letter holds as kept on GitHub (described above): the picks or
+your filtered words, the pseudonymous tag (never your user ID or name), and the game details sent with it. It also receives
+the titles of our other open reports and parts of our own code (<a href="https://www.anthropic.com/legal/privacy">privacy policy</a>).</li>
 <li><b>Resend</b>: sends our email replies and backup copies of letters (<a href="https://resend.com/legal/privacy-policy">privacy policy</a>).</li>
 <li><b>Google</b>: Google Fonts on this website and our support inbox (<a href="https://policies.google.com/privacy">privacy policy</a>).</li>
 <li><b>Fourthwall</b>: runs our merch shop (<a href="{SHOP}">lanternhall-shop.fourthwall.com</a>). When you buy there, Fourthwall and its print partners handle your order, payment and shipping details; we see the order so we can help with it (<a href="https://fourthwall.com/privacy">privacy policy</a>).</li>
@@ -359,10 +389,17 @@ only for the purposes above, or when the law requires it.</p>
 
 <h2>How long we keep it</h2>
 <ul>
-<li><b>Letterbox letters:</b> 12 months, then deleted.</li>
+<li><b>Letterbox letters:</b> the items in our private GitHub repository (with the triage tool's note on each) are deleted
+after 12 months. The Discord alerts, any copies sent to Discord or our email when GitHub was unavailable, and the triage
+tool's own one-line summaries are deleted within 12 months.</li>
 <li><b>Support email:</b> as long as we need it to handle your request, then up to 12 months.</li>
-<li><b>Roblox saves and leaderboard rows:</b> until you ask us to delete them, or Roblox tells us your account's data must be
-erased (for example, after you delete your Roblox account).</li>
+<li><b>Roblox saves:</b> until you ask us to delete them, or Roblox tells us your account's data must be erased (for example,
+after you delete your Roblox account).</li>
+<li><b>Roblox leaderboards:</b> the weekly boards (the Weekly Pit Trial, the Pit Challenge board, this week's Swiftest board
+and its fellowship record) are deleted after 8 weeks. On the all-time boards a row stays until faster runs push it off, and
+the Sunforged roll keeps only the latest three names. Other board data is kept while the game runs, unless it is erased.</li>
+<li><b>Roblox's version history:</b> Roblox keeps earlier versions of stored data for 30 days, so something we delete or
+change can remain in Roblox's version history for up to 30 days before Roblox removes it.</li>
 <li><b>Hall listings on Roblox:</b> gone within an hour of the hall closing.</li>
 <li><b>Quest data on your headset:</b> until you uninstall the game or clear its data. Your anonymous player ID and any report
 filed with Unity are kept by Unity under its own policy; ask us and we will request their deletion.</li>
@@ -371,9 +408,12 @@ filed with Unity are kept by Unity under its own policy; ask us and we will requ
 <h2>Children</h2>
 <ul>
 <li><b>Roblox:</b> the Roblox version is open to players of all ages, including under 13, through Roblox's own accounts, age
-checks and parental controls. We collect no personal information directly from children beyond what Roblox provides to every
-experience: the Roblox user ID (and display name) is used in the game for saves and boards, and letterbox letters carry only a
-pseudonymous tag and Roblox-filtered words. The game never asks players for their real name, contact details or photos.</li>
+checks and parental controls. Roblox doesn't tell the game a player's age, so everything below applies to every player. We
+collect no personal information directly from children beyond what Roblox provides to every experience: the Roblox user ID
+and display name are used in the game for saves and boards, and any player can hide their name from the boards others see.
+The letterbox takes only picks from fixed lists, never typed words, and a letter keeps only a pseudonymous tag in place of the
+user ID. Analytics hold no names and nothing typed. The game never asks players for their real name, contact details or
+photos.</li>
 <li><b>Meta Quest:</b> the Quest version is for teens and adults and follows Meta's age requirements for Meta accounts. It is
 not directed to children under 13.</li>
 <li><b>Parents:</b> email <a href="mailto:{MAIL}">{MAIL}</a> to ask what we hold about your child or to have it deleted. For
@@ -384,9 +424,11 @@ Roblox, tell us your child's Roblox username so we can find their save.</li>
 <p>Wherever you live, you can ask us for a copy of the information we hold about you, and ask us to correct or delete it. Email
 <a href="mailto:{MAIL}">{MAIL}</a>. We may ask for something that shows the account is yours, and we will answer within a month.</p>
 <ul>
-<li><b>Deleting your data on Roblox:</b> deleting your Roblox account makes Roblox send us an erasure request, and we then delete
-your save and your leaderboard rows. You can also email us your Roblox username. Your letters don't carry your user ID, but if
-you give us your username we can find them by their tag and delete them too.</li>
+<li><b>Deleting your data on Roblox:</b> deleting your Roblox account makes Roblox send us an erasure notice, or you can email
+us your Roblox username. Either way, we delete your save and your letters (found by their tag), and remove your user ID and
+name from every board, from other players' rows and from other players' saves (where your name is listed in their past
+victories). Older rows saved without user IDs are matched by name and checked by hand. Roblox's version history may hold
+earlier copies for up to 30 days (see "How long we keep it").</li>
 <li><b>Deleting your data on Quest:</b> uninstall the game or clear its data to remove everything on your headset, and email us
 to have data tied to your anonymous player ID deleted.</li>
 <li><b>EU and UK:</b> under the GDPR you also have the right to restrict or object to our use of your information, to data
@@ -401,8 +443,9 @@ player name at any time.</li>
 </ul>
 
 <h2>Keeping it safe</h2>
-<p>Service keys are kept as secrets, never in the games. Letters are kept in a private repository, and players' words are
-filtered before they leave Roblox. No system is perfectly secure, but we keep what we hold small.</p>
+<p>Service keys are kept as secrets, never in the games. Letters are kept in a private repository, Roblox letters hold only
+picks from fixed lists, and Quest letters are filtered before they leave the headset. No system is perfectly secure, but we
+keep what we hold small.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and its effective date.</p>
