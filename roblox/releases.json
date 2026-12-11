@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.88.0",
+   "date": "2026-12-11",
+   "title": "Voices in the Hall",
+   "bullets": [
+    "The Lamplighter speaks! His welcome, his word on the Practice Yard and his greeting when you come home (victorious, bested or just back) are now spoken aloud in his own voice as well as shown in his bubble",
+    "The Emberking has found his voice: he greets you as you enter, taunts the fallen, laughs between blows, groans when his crown is struck, and speaks his phases and his fall in full",
+    "The First King of the Gallery groans as he wakes and roars in his own stone voice. The dwarves and the Thornshot elves have new cries when struck, and the dwarves have new laughs"
+   ]
+  },
+  {
    "version": "0.87.2",
    "date": "2026-12-11",
    "title": "Room to See",
@@ -98,18 +108,6 @@
     "Drag to turn yourself about, and the wheel or a pinch draws nearer. A hat brings the view to your head, a cape shows your back, and arms are held in your hand, flames and frost and all",
     "Press Look to put the board away and see yourself whole; a tap calls it back",
     "The Bearer's Handbook now closes on X, as the other books do"
-   ]
-  },
-  {
-   "version": "0.81.3",
-   "date": "2026-12-09",
-   "title": "Colours of the Pit",
-   "bullets": [
-    "The Ember Pit's stones wear their colours: the Weekly Trial's burns with molten fire, the Weekly Challenge's glitters in the week's hue, and each stone's boards are framed to match",
-    "The flame sets burn brighter: the Frostbough grows ice crystals and breathes cold mist, the Emberbough's limbs lick with fire, the Shadowbough trails smoke and the Sunbough glints gold",
-    "Bows finally show their strings, and the Robing Room's arms wall now wears your chosen set, flames and all",
-    "Books and the Looks card close with X, and the brass ✖ is bigger and easier to tap",
-    "The hall's unopened doors and their books are sealed fast until their hour comes"
    ]
   }
  ]

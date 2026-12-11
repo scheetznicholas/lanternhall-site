@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.88.0": {
+      "title": "Voices in the Hall",
+      "bullets": [
+        "The Lamplighter speaks! His welcome, his word on the Practice Yard and his greeting when you come home (victorious, bested or just back) are now spoken aloud in his own voice as well as shown in his bubble",
+        "The Emberking has found his voice: he greets you as you enter, taunts the fallen, laughs between blows, groans when his crown is struck, and speaks his phases and his fall in full",
+        "The First King of the Gallery groans as he wakes and roars in his own stone voice. The dwarves and the Thornshot elves have new cries when struck, and the dwarves have new laughs"
+      ]
+    },
     "0.87.2": {
       "title": "Room to See",
       "bullets": [
