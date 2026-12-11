@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.87.0": {
+      "title": "Letters and Quiet Names",
+      "bullets": [
+        "Word to the Makers and the Makers' Post desk are quicker now: pick what kind of letter it is (a bug, an idea or something else), where it happened, and what went wrong or what you'd love to see. Three taps and it's posted, with no typing at all",
+        "New in Wayglass > Comfort: Hide My Name on Boards. Turn it on and other players see \"a hidden bearer\" instead of your name on the Hall of Glories, Swiftest Fellowships, the Ember Pit ladder and the weekly boards. You still see your own name",
+        "Streamer Mode works just as before, hiding names on your own screen"
+      ]
+    },
     "0.85.0": {
       "title": "The Lantern Release",
       "bullets": [
