@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.87.2",
+   "date": "2026-12-11",
+   "title": "Room to See",
+   "bullets": [
+    "On phones the Wayglass now opens as a slimmer page in the middle of the screen, so your stick and buttons stay clear and nothing runs off the edge",
+    "The hearts board shrinks to fit small screens, with a little compass button to open the Wayglass",
+    "Your own name plate no longer hangs over your head on your screen. Want it back? Wayglass > Comfort > Thine Own Name Plate brings back a smaller one. Everyone else still sees your name as before"
+   ]
+  },
+  {
    "version": "0.87.1",
    "date": "2026-12-11",
    "title": "Names on the Weekly Boards",
@@ -100,13 +110,6 @@
     "Bows finally show their strings, and the Robing Room's arms wall now wears your chosen set, flames and all",
     "Books and the Looks card close with X, and the brass ✖ is bigger and easier to tap",
     "The hall's unopened doors and their books are sealed fast until their hour comes"
-   ]
-  },
-  {
-   "version": "0.81.2",
-   "date": "2026-12-09",
-   "bullets": [
-    "Banked Gold now tops out at 999,999,999. No bearer's purse is anywhere near that heavy yet"
    ]
   }
  ]

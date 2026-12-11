@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.87.2": {
+      "title": "Room to See",
+      "bullets": [
+        "On phones the Wayglass now opens as a slimmer page in the middle of the screen, so your stick and buttons stay clear and nothing runs off the edge",
+        "The hearts board shrinks to fit small screens, with a little compass button to open the Wayglass",
+        "Your own name plate no longer hangs over your head on your screen. Want it back? Wayglass > Comfort > Thine Own Name Plate brings back a smaller one. Everyone else still sees your name as before"
+      ]
+    },
     "0.87.1": {
       "title": "Names on the Weekly Boards",
       "bullets": [
