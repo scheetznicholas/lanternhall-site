@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.94.0",
+   "date": "2026-12-12",
+   "title": "Tankards and the Hall Gong",
+   "bullets": [
+    "Tankards of hot spiced cider wait on the Table of Fellowship. Take one up and raise it to a friend's to clink",
+    "Should the whole table clink together, 'tis a Great Toast, and the hearth will cheer it",
+    "A great gong now hangs by the south wall. Strike it if thou must: the Lamplighter likes it less than thou dost, and will tell thee so",
+    "A boss's health bar now sits at the top of the screen"
+   ]
+  },
+  {
    "version": "0.93.2",
    "date": "2026-12-12",
    "title": "The Lantern and the Goose",
@@ -81,16 +92,6 @@
     "He sets his foot in the stirrup, winds the string with four turns of the key, and looses",
     "His bolts weaken what thou canst not reach, but the killing blow is ever thine",
     "When foes close in, he takes up sword and shield again; bosses always get the sword"
-   ]
-  },
-  {
-   "version": "0.90.1",
-   "date": "2026-12-11",
-   "title": "Point and Click",
-   "bullets": [
-    "The Herald's Dial now works with a mouse: point at an emote and click it. The camera holds still while the dial is open",
-    "Let go of G without picking and the dial stays open until thou choosest",
-    "An ember pip on the Dial and on the Robing Board marks the emotes that move thy body"
    ]
   }
  ]

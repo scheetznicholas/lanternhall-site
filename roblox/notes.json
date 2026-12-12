@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.94.0": {
+      "title": "Tankards and the Hall Gong",
+      "bullets": [
+        "Tankards of hot spiced cider wait on the Table of Fellowship. Take one up and raise it to a friend's to clink",
+        "Should the whole table clink together, 'tis a Great Toast, and the hearth will cheer it",
+        "A great gong now hangs by the south wall. Strike it if thou must: the Lamplighter likes it less than thou dost, and will tell thee so",
+        "A boss's health bar now sits at the top of the screen"
+      ]
+    },
     "0.93.2": {
       "title": "The Lantern and the Goose",
       "bullets": [
