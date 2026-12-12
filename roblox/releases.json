@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.97.1",
+   "date": "2026-12-12",
+   "title": "A New Pup",
+   "bullets": [
+    "The Cinderwing Pup has been made anew: a baby ember bat with tall ears, amber eyes and stubby wings that flap as it follows thee",
+    "When thou standest still it perches on thy shoulder and folds its wings",
+    "The \"Yip yip!\" sticker is redrawn to match"
+   ]
+  },
+  {
    "version": "0.97.0",
    "date": "2026-12-12",
    "title": "The Warden Fetches",
@@ -90,14 +100,6 @@
     "Hold at a drift to pack a snowball, then throw it: a click, R2, or the Throw button. No harm in it, only snow down thy collar",
     "The Warden keeps the far fort. Strike him and he pays thee back in kind, and now and then he throws unbidden",
     "The snow lasts until February"
-   ]
-  },
-  {
-   "version": "0.91.4",
-   "date": "2026-12-12",
-   "title": "One Letter to a Line",
-   "bullets": [
-    "Fixed: the caption beneath thee at the Robing Board and on the Looks card no longer stands one letter to a line down the screen. On a phone it lies in one slim line"
    ]
   }
  ]
