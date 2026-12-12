@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.91.4",
+   "date": "2026-12-12",
+   "title": "One Letter to a Line",
+   "bullets": [
+    "Fixed: the caption beneath thee at the Robing Board and on the Looks card no longer stands one letter to a line down the screen. On a phone it lies in one slim line"
+   ]
+  },
+  {
    "version": "0.91.3",
    "date": "2026-12-12",
    "title": "A Blade for the Rite",
@@ -89,14 +97,6 @@
     "The music now dips whenever the Lamplighter or the Emberking speaks, so you can hear every word",
     "The Lamplighter is heard in full anywhere near him",
     "The music is a little softer all through the hall"
-   ]
-  },
-  {
-   "version": "0.88.1",
-   "date": "2026-12-11",
-   "title": "The Pit Master Cape, Remade",
-   "bullets": [
-    "The Supporter Pack's Pit Master Cape is remade in the same style as the Capes of Embers, Frost and Shadow: soot-dark cloth with an ember lining, gold edges and stitching, ember flames along the hem, and the gold lantern medallion on the back with a soft warm glow"
    ]
   }
  ]
