@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.92.0",
+   "date": "2026-12-12",
+   "title": "Snow in the Frost Garth",
+   "bullets": [
+    "A new door in the great hall's south wall opens on the Frost Garth, a walled yard deep in snow",
+    "Hold at a drift to pack a snowball, then throw it: a click, R2, or the Throw button. No harm in it, only snow down thy collar",
+    "The Warden keeps the far fort. Strike him and he pays thee back in kind, and now and then he throws unbidden",
+    "The snow lasts until February"
+   ]
+  },
+  {
    "version": "0.91.4",
    "date": "2026-12-12",
    "title": "One Letter to a Line",
@@ -87,16 +98,6 @@
     "Wear a cape over a tunic and the two now sit together cleanly",
     "Each tunic has its own icon on the Robing Board",
     "Lose to the Emberking and the Lamplighter no longer greets you as if you had won"
-   ]
-  },
-  {
-   "version": "0.88.2",
-   "date": "2026-12-11",
-   "title": "Voices Over the Music",
-   "bullets": [
-    "The music now dips whenever the Lamplighter or the Emberking speaks, so you can hear every word",
-    "The Lamplighter is heard in full anywhere near him",
-    "The music is a little softer all through the hall"
    ]
   }
  ]
