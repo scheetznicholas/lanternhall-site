@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.93.1",
+   "date": "2026-12-12",
+   "title": "A Whole Wall",
+   "bullets": [
+    "Fixed: in the Robing Room's far corner, a narrow gap above the panelling let a climber slip out into the dark. The wall is whole now, corner to corner"
+   ]
+  },
+  {
    "version": "0.93.0",
    "date": "2026-12-12",
    "title": "The Hall Goose",
@@ -86,17 +94,6 @@
     "Raise the Flame lifts thy blade high to the rafters",
     "New, and free to all: Knighting. Use it alone and thou kneelest to ask; use it before one who kneels and thou steppest in and dubbest them, the flat of thy blade on each shoulder. Set it on thy Herald's Dial at the Robing Board",
     "Fixed: looks picked just before setting out on a quest, like thy Warden's sword, no longer slip back to the old ones. Thy looks are now saved before every journey"
-   ]
-  },
-  {
-   "version": "0.89.0",
-   "date": "2026-12-11",
-   "title": "The Warden's Sword",
-   "bullets": [
-    "Thy Warden can now carry thy sword skins: a new Sword row on the Robing Board's Warden page, and each skin opens there when thou earnest it for thyself",
-    "The flame sets burn on his blade too",
-    "He holds his sword like a knight now, edge first, and swings, guards and blocks with new hand-made moves",
-    "Fixed: his shield arm no longer swings behind him when he raises his guard"
    ]
   }
  ]
