@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.95.0",
+   "date": "2026-12-12",
+   "title": "Bones and Arms",
+   "bullets": [
+    "A low table by the hearth now holds a board and five knucklebones. Take thy place, shake the cup and throw: best of three takes the game",
+    "It is played for the joy of it. Nothing is wagered, ever",
+    "An oak arm-wrestling table stands just north of it. Take hold opposite a friend and pull when the mark is in the gold",
+    "The hall keeps count of the Strongest Arm Tonight"
+   ]
+  },
+  {
    "version": "0.94.1",
    "date": "2026-12-12",
    "title": "The Garth Grows",
@@ -82,15 +93,6 @@
    "title": "An Easy Hand",
    "bullets": [
     "The Lamplighter's free hand now hangs easy at his side when he stands and walks, and no longer sticks out before him"
-   ]
-  },
-  {
-   "version": "0.91.1",
-   "date": "2026-12-11",
-   "title": "The Lamplighter Stirs",
-   "bullets": [
-    "The Lamplighter swings his free arm as he goes about the hall",
-    "While he speaks he now talks with his hands, and now and then scratches the back of his hood, as one who has kept the lamps a long while"
    ]
   }
  ]
