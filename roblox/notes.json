@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.98.2": {
+      "title": "The Hats Made Anew",
+      "bullets": [
+        "The old hats have been made anew: the Squire's Sallet, the Flower Circlet, the Lamplighter's Cap, the three crowns and the Ember Crest",
+        "The Lamplighter's Cap lantern swings as you walk, and the Ember Crest's plume stirs when you turn",
+        "Hats sit better on big heads and blocky heads"
+      ]
+    },
     "0.98.1": {
       "title": "The Ding Is Gone",
       "bullets": [

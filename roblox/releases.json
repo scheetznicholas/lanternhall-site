@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.98.2",
+   "date": "2026-12-12",
+   "title": "The Hats Made Anew",
+   "bullets": [
+    "The old hats have been made anew: the Squire's Sallet, the Flower Circlet, the Lamplighter's Cap, the three crowns and the Ember Crest",
+    "The Lamplighter's Cap lantern swings as you walk, and the Ember Crest's plume stirs when you turn",
+    "Hats sit better on big heads and blocky heads"
+   ]
+  },
+  {
    "version": "0.98.1",
    "date": "2026-12-12",
    "title": "The Ding Is Gone",
@@ -87,17 +97,6 @@
     "The Frost Garth has grown three times over, with a higher south wall",
     "Its east side now lies open on a snowy wood: young firs, an old stump, a great boulder and a fallen fir to hide behind",
     "The Warden has moved his snow fort to the far end. Bring a good arm"
-   ]
-  },
-  {
-   "version": "0.94.0",
-   "date": "2026-12-12",
-   "title": "Tankards and the Hall Gong",
-   "bullets": [
-    "Tankards of hot spiced cider wait on the Table of Fellowship. Take one up and raise it to a friend's to clink",
-    "Should the whole table clink together, 'tis a Great Toast, and the hearth will cheer it",
-    "A great gong now hangs by the south wall. Strike it if thou must: the Lamplighter likes it less than thou dost, and will tell thee so",
-    "A boss's health bar now sits at the top of the screen"
    ]
   }
  ]
