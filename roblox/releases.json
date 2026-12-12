@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.93.2",
+   "date": "2026-12-12",
+   "title": "The Lantern and the Goose",
+   "bullets": [
+    "Now and then, on his rounds, the Lamplighter sets his lantern down by the east benches to peer into the dark gallery. He should not. The goose has been watching him a long while"
+   ]
+  },
+  {
    "version": "0.93.1",
    "date": "2026-12-12",
    "title": "A Whole Wall",
@@ -83,17 +91,6 @@
     "The Herald's Dial now works with a mouse: point at an emote and click it. The camera holds still while the dial is open",
     "Let go of G without picking and the dial stays open until thou choosest",
     "An ember pip on the Dial and on the Robing Board marks the emotes that move thy body"
-   ]
-  },
-  {
-   "version": "0.90.0",
-   "date": "2026-12-11",
-   "title": "Kneel, and Rise a Knight",
-   "bullets": [
-    "Thine emotes now move thy whole body: wave, cheer, clap, laugh and thumbs up, and the Bow is a knight's bow, fist to heart",
-    "Raise the Flame lifts thy blade high to the rafters",
-    "New, and free to all: Knighting. Use it alone and thou kneelest to ask; use it before one who kneels and thou steppest in and dubbest them, the flat of thy blade on each shoulder. Set it on thy Herald's Dial at the Robing Board",
-    "Fixed: looks picked just before setting out on a quest, like thy Warden's sword, no longer slip back to the old ones. Thy looks are now saved before every journey"
    ]
   }
  ]
