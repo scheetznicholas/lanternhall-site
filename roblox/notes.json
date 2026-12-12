@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.98.0": {
+      "title": "The Wandering Bard",
+      "bullets": [
+        "Now and then, once in a long while, a wandering minstrel comes in from the dark roads beyond the walls: a big, weathered man with a lute on his back and a great sword beside it",
+        "He plays a tune or two by the hearth in time with the hall's music, bows, and goes his way",
+        "Cheer him, or toss him a coin if the tune pleases you. It is only for show and costs you nothing"
+      ]
+    },
     "0.97.3": {
       "title": "The Pets Take Their True Shapes",
       "bullets": [

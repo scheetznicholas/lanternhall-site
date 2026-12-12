@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.98.0",
+   "date": "2026-12-12",
+   "title": "The Wandering Bard",
+   "bullets": [
+    "Now and then, once in a long while, a wandering minstrel comes in from the dark roads beyond the walls: a big, weathered man with a lute on his back and a great sword beside it",
+    "He plays a tune or two by the hearth in time with the hall's music, bows, and goes his way",
+    "Cheer him, or toss him a coin if the tune pleases you. It is only for show and costs you nothing"
+   ]
+  },
+  {
    "version": "0.97.3",
    "date": "2026-12-12",
    "title": "The Pets Take Their True Shapes",
@@ -88,14 +98,6 @@
    "title": "The Lantern and the Goose",
    "bullets": [
     "Now and then, on his rounds, the Lamplighter sets his lantern down by the east benches to peer into the dark gallery. He should not. The goose has been watching him a long while"
-   ]
-  },
-  {
-   "version": "0.93.1",
-   "date": "2026-12-12",
-   "title": "A Whole Wall",
-   "bullets": [
-    "Fixed: in the Robing Room's far corner, a narrow gap above the panelling let a climber slip out into the dark. The wall is whole now, corner to corner"
    ]
   }
  ]
