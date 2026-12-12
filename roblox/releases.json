@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.91.2",
+   "date": "2026-12-12",
+   "title": "An Easy Hand",
+   "bullets": [
+    "The Lamplighter's free hand now hangs easy at his side when he stands and walks, and no longer sticks out before him"
+   ]
+  },
+  {
    "version": "0.91.1",
    "date": "2026-12-11",
    "title": "The Lamplighter Stirs",
@@ -91,16 +99,6 @@
     "The Lamplighter speaks! His welcome, his word on the Practice Yard and his greeting when you come home (victorious, bested or just back) are now spoken aloud in his own voice as well as shown in his bubble",
     "The Emberking has found his voice: he greets you as you enter, taunts the fallen, laughs between blows, groans when his crown is struck, and speaks his phases and his fall in full",
     "The First King of the Gallery groans as he wakes and roars in his own stone voice. The dwarves and the Thornshot elves have new cries when struck, and the dwarves have new laughs"
-   ]
-  },
-  {
-   "version": "0.87.2",
-   "date": "2026-12-11",
-   "title": "Room to See",
-   "bullets": [
-    "On phones the Wayglass now opens as a slimmer page in the middle of the screen, so your stick and buttons stay clear and nothing runs off the edge",
-    "The hearts board shrinks to fit small screens, with a little compass button to open the Wayglass",
-    "Your own name plate no longer hangs over your head on your screen. Want it back? Wayglass > Comfort > Thine Own Name Plate brings back a smaller one. Everyone else still sees your name as before"
    ]
   }
  ]
