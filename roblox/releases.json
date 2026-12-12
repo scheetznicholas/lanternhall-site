@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.91.3",
+   "date": "2026-12-12",
+   "title": "A Blade for the Rite",
+   "bullets": [
+    "Fixed: Knighting and Raise the Flame no longer play with an empty hand. Bearing no sword, thou art lent a ceremonial blade in thine own sword's look, and it passes in embers when the rite is done"
+   ]
+  },
+  {
    "version": "0.91.2",
    "date": "2026-12-12",
    "title": "An Easy Hand",
@@ -89,16 +97,6 @@
    "title": "The Pit Master Cape, Remade",
    "bullets": [
     "The Supporter Pack's Pit Master Cape is remade in the same style as the Capes of Embers, Frost and Shadow: soot-dark cloth with an ember lining, gold edges and stitching, ember flames along the hem, and the gold lantern medallion on the back with a soft warm glow"
-   ]
-  },
-  {
-   "version": "0.88.0",
-   "date": "2026-12-11",
-   "title": "Voices in the Hall",
-   "bullets": [
-    "The Lamplighter speaks! His welcome, his word on the Practice Yard and his greeting when you come home (victorious, bested or just back) are now spoken aloud in his own voice as well as shown in his bubble",
-    "The Emberking has found his voice: he greets you as you enter, taunts the fallen, laughs between blows, groans when his crown is struck, and speaks his phases and his fall in full",
-    "The First King of the Gallery groans as he wakes and roars in his own stone voice. The dwarves and the Thornshot elves have new cries when struck, and the dwarves have new laughs"
    ]
   }
  ]
