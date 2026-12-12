@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.94.1",
+   "date": "2026-12-12",
+   "title": "The Garth Grows",
+   "bullets": [
+    "The Frost Garth has grown three times over, with a higher south wall",
+    "Its east side now lies open on a snowy wood: young firs, an old stump, a great boulder and a fallen fir to hide behind",
+    "The Warden has moved his snow fort to the far end. Bring a good arm"
+   ]
+  },
+  {
    "version": "0.94.0",
    "date": "2026-12-12",
    "title": "Tankards and the Hall Gong",
@@ -81,17 +91,6 @@
    "bullets": [
     "The Lamplighter swings his free arm as he goes about the hall",
     "While he speaks he now talks with his hands, and now and then scratches the back of his hood, as one who has kept the lamps a long while"
-   ]
-  },
-  {
-   "version": "0.91.0",
-   "date": "2026-12-11",
-   "title": "The Warden's Crossbow",
-   "bullets": [
-    "Thy Warden now carries a crossbow on his back, for foes beyond his blade: an archer on a gallery, a bat aloft",
-    "He sets his foot in the stirrup, winds the string with four turns of the key, and looses",
-    "His bolts weaken what thou canst not reach, but the killing blow is ever thine",
-    "When foes close in, he takes up sword and shield again; bosses always get the sword"
    ]
   }
  ]
