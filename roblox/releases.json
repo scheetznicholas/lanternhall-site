@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.97.3",
+   "date": "2026-12-12",
+   "title": "The Pets Take Their True Shapes",
+   "bullets": [
+    "The Wisp, the Ember Moth and the Mossling have come into their true shapes, as the Cinderwing Pup did before them",
+    "Stand still a moment and each will settle on thy shoulder: the Wisp curled upon its tail, the Moth with its wings folded, and the Mossling sitting still for once while the toadstool on its back nods"
+   ]
+  },
+  {
    "version": "0.97.2",
    "date": "2026-12-12",
    "title": "The Lamplighter Stirs Again",
@@ -87,17 +96,6 @@
    "title": "A Whole Wall",
    "bullets": [
     "Fixed: in the Robing Room's far corner, a narrow gap above the panelling let a climber slip out into the dark. The wall is whole now, corner to corner"
-   ]
-  },
-  {
-   "version": "0.93.0",
-   "date": "2026-12-12",
-   "title": "The Hall Goose",
-   "bullets": [
-    "A goose has taken up residence in the great hall. It goes where it pleases, and comes to look thee over if thou standest still",
-    "Run at it and it will tell thee plainly what it thinks of thee",
-    "Catch it if thou canst: hold to take it up in thine arms, though it will not stay long. Thy hearts board counts thy catches this visit",
-    "Mind thy snowballs in the Frost Garth: the goose has an eye for them"
    ]
   }
  ]
