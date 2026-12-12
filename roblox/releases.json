@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.96.0",
+   "date": "2026-12-12",
+   "title": "The Fool's Cap and the Portrait Wall",
+   "bullets": [
+    "In an Ember Pit run of two or more, the last bearer to fall wears a jingling fool's cap for ten minutes, win or lose. Looks only",
+    "Knight a friend to pass the cap on: if they kneel, it is theirs for a fresh ten minutes",
+    "An easel now stands beneath the east gallery. Strike a pose before it and the hall paints thy likeness on canvas",
+    "Thy portrait hangs in a gilt frame on the east wall till the day is out, on that server. The Lamplighter and the goose keep two frames warm until the wall fills"
+   ]
+  },
+  {
    "version": "0.95.0",
    "date": "2026-12-12",
    "title": "Bones and Arms",
@@ -85,14 +96,6 @@
    "title": "A Blade for the Rite",
    "bullets": [
     "Fixed: Knighting and Raise the Flame no longer play with an empty hand. Bearing no sword, thou art lent a ceremonial blade in thine own sword's look, and it passes in embers when the rite is done"
-   ]
-  },
-  {
-   "version": "0.91.2",
-   "date": "2026-12-12",
-   "title": "An Easy Hand",
-   "bullets": [
-    "The Lamplighter's free hand now hangs easy at his side when he stands and walks, and no longer sticks out before him"
    ]
   }
  ]
