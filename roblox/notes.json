@@ -1,6 +1,13 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.97.2": {
+      "title": "The Lamplighter Stirs Again",
+      "bullets": [
+        "The Lamplighter walks his rounds again, and his voice comes from him once more, not from the lamp in the middle of the hall",
+        "His portrait on the east wall had been answering for him"
+      ]
+    },
     "0.97.1": {
       "title": "A New Pup",
       "bullets": [

@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.97.2",
+   "date": "2026-12-12",
+   "title": "The Lamplighter Stirs Again",
+   "bullets": [
+    "The Lamplighter walks his rounds again, and his voice comes from him once more, not from the lamp in the middle of the hall",
+    "His portrait on the east wall had been answering for him"
+   ]
+  },
+  {
    "version": "0.97.1",
    "date": "2026-12-12",
    "title": "A New Pup",
@@ -89,17 +98,6 @@
     "Run at it and it will tell thee plainly what it thinks of thee",
     "Catch it if thou canst: hold to take it up in thine arms, though it will not stay long. Thy hearts board counts thy catches this visit",
     "Mind thy snowballs in the Frost Garth: the goose has an eye for them"
-   ]
-  },
-  {
-   "version": "0.92.0",
-   "date": "2026-12-12",
-   "title": "Snow in the Frost Garth",
-   "bullets": [
-    "A new door in the great hall's south wall opens on the Frost Garth, a walled yard deep in snow",
-    "Hold at a drift to pack a snowball, then throw it: a click, R2, or the Throw button. No harm in it, only snow down thy collar",
-    "The Warden keeps the far fort. Strike him and he pays thee back in kind, and now and then he throws unbidden",
-    "The snow lasts until February"
    ]
   }
  ]
