@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.98.3",
+   "date": "2026-12-12",
+   "title": "The Minstrel's Heavier Blade",
+   "bullets": [
+    "The wandering minstrel has pulled his hat down snug on his head",
+    "The great sword on his back is a heavier blade now, as befits one who has walked the dark roads"
+   ]
+  },
+  {
    "version": "0.98.2",
    "date": "2026-12-12",
    "title": "The Hats Made Anew",
@@ -87,16 +96,6 @@
     "It is played for the joy of it. Nothing is wagered, ever",
     "An oak arm-wrestling table stands just north of it. Take hold opposite a friend and pull when the mark is in the gold",
     "The hall keeps count of the Strongest Arm Tonight"
-   ]
-  },
-  {
-   "version": "0.94.1",
-   "date": "2026-12-12",
-   "title": "The Garth Grows",
-   "bullets": [
-    "The Frost Garth has grown three times over, with a higher south wall",
-    "Its east side now lies open on a snowy wood: young firs, an old stump, a great boulder and a fallen fir to hide behind",
-    "The Warden has moved his snow fort to the far end. Bring a good arm"
    ]
   }
  ]
