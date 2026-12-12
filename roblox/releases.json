@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.98.5",
+   "date": "2026-12-12",
+   "title": "Lamplight in the Pass Book",
+   "bullets": [
+    "In the Pass Book, the darker weapons (the Ember and Moonlit blades, shields and bows) now stand before a lantern's glow, so their colours show plainly even on a phone",
+    "The Nightglass Frame at Level 47 has its proper sign at last: a starry night through the glass, where once stood an empty box"
+   ]
+  },
+  {
    "version": "0.98.4",
    "date": "2026-12-12",
    "title": "The Pass Book on a Phone",
@@ -83,17 +92,6 @@
     "A pile of sticks now leans by the Cinderkeep gate. Take one and throw it across the Hall of Doors",
     "The Warden slings his sword, marches out, bows like clockwork to pick it up, and presents it back with great dignity",
     "What he brings back is not always a stick"
-   ]
-  },
-  {
-   "version": "0.96.0",
-   "date": "2026-12-12",
-   "title": "The Fool's Cap and the Portrait Wall",
-   "bullets": [
-    "In an Ember Pit run of two or more, the last bearer to fall wears a jingling fool's cap for ten minutes, win or lose. Looks only",
-    "Knight a friend to pass the cap on: if they kneel, it is theirs for a fresh ten minutes",
-    "An easel now stands beneath the east gallery. Strike a pose before it and the hall paints thy likeness on canvas",
-    "Thy portrait hangs in a gilt frame on the east wall till the day is out, on that server. The Lamplighter and the goose keep two frames warm until the wall fills"
    ]
   }
  ]
