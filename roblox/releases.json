@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.98.4",
+   "date": "2026-12-12",
+   "title": "The Pass Book on a Phone",
+   "bullets": [
+    "On a phone held sideways, the Pass Book's picture of each prize now has its own side of the page, so the hat, pet or tunic you are working toward can be seen and not only guessed at",
+    "Pets turn on their own in the picture, and gloves show their colour whatever shirt you wear"
+   ]
+  },
+  {
    "version": "0.98.3",
    "date": "2026-12-12",
    "title": "The Minstrel's Heavier Blade",
@@ -85,17 +94,6 @@
     "Knight a friend to pass the cap on: if they kneel, it is theirs for a fresh ten minutes",
     "An easel now stands beneath the east gallery. Strike a pose before it and the hall paints thy likeness on canvas",
     "Thy portrait hangs in a gilt frame on the east wall till the day is out, on that server. The Lamplighter and the goose keep two frames warm until the wall fills"
-   ]
-  },
-  {
-   "version": "0.95.0",
-   "date": "2026-12-12",
-   "title": "Bones and Arms",
-   "bullets": [
-    "A low table by the hearth now holds a board and five knucklebones. Take thy place, shake the cup and throw: best of three takes the game",
-    "It is played for the joy of it. Nothing is wagered, ever",
-    "An oak arm-wrestling table stands just north of it. Take hold opposite a friend and pull when the mark is in the gold",
-    "The hall keeps count of the Strongest Arm Tonight"
    ]
   }
  ]
