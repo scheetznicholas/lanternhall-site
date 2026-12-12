@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.98.1",
+   "date": "2026-12-12",
+   "title": "The Ding Is Gone",
+   "bullets": [
+    "The little bell that rang in the hall's background every few seconds has been stilled. The hearth and the rafters keep their sounds"
+   ]
+  },
+  {
    "version": "0.98.0",
    "date": "2026-12-12",
    "title": "The Wandering Bard",
@@ -90,14 +98,6 @@
     "Should the whole table clink together, 'tis a Great Toast, and the hearth will cheer it",
     "A great gong now hangs by the south wall. Strike it if thou must: the Lamplighter likes it less than thou dost, and will tell thee so",
     "A boss's health bar now sits at the top of the screen"
-   ]
-  },
-  {
-   "version": "0.93.2",
-   "date": "2026-12-12",
-   "title": "The Lantern and the Goose",
-   "bullets": [
-    "Now and then, on his rounds, the Lamplighter sets his lantern down by the east benches to peer into the dark gallery. He should not. The goose has been watching him a long while"
    ]
   }
  ]
