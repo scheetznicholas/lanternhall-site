@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.97.0",
+   "date": "2026-12-12",
+   "title": "The Warden Fetches",
+   "bullets": [
+    "A pile of sticks now leans by the Cinderkeep gate. Take one and throw it across the Hall of Doors",
+    "The Warden slings his sword, marches out, bows like clockwork to pick it up, and presents it back with great dignity",
+    "What he brings back is not always a stick"
+   ]
+  },
+  {
    "version": "0.96.0",
    "date": "2026-12-12",
    "title": "The Fool's Cap and the Portrait Wall",
@@ -88,14 +98,6 @@
    "title": "One Letter to a Line",
    "bullets": [
     "Fixed: the caption beneath thee at the Robing Board and on the Looks card no longer stands one letter to a line down the screen. On a phone it lies in one slim line"
-   ]
-  },
-  {
-   "version": "0.91.3",
-   "date": "2026-12-12",
-   "title": "A Blade for the Rite",
-   "bullets": [
-    "Fixed: Knighting and Raise the Flame no longer play with an empty hand. Bearing no sword, thou art lent a ceremonial blade in thine own sword's look, and it passes in embers when the rite is done"
    ]
   }
  ]
