@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.99.0",
+   "date": "2026-12-12",
+   "title": "The First King, Carved Anew",
+   "bullets": [
+    "The First King in the Gallery has been carved anew: a bearded stone giant in a draped mantle, his crown cracked with ember-light",
+    "When he kneels he now goes down on one knee with his fists on the flagstones, and a king who has lost a leg stands on his stump with his other foot set flat"
+   ]
+  },
+  {
    "version": "0.98.5",
    "date": "2026-12-12",
    "title": "Lamplight in the Pass Book",
@@ -82,16 +91,6 @@
     "The Cinderwing Pup has been made anew: a baby ember bat with tall ears, amber eyes and stubby wings that flap as it follows thee",
     "When thou standest still it perches on thy shoulder and folds its wings",
     "The \"Yip yip!\" sticker is redrawn to match"
-   ]
-  },
-  {
-   "version": "0.97.0",
-   "date": "2026-12-12",
-   "title": "The Warden Fetches",
-   "bullets": [
-    "A pile of sticks now leans by the Cinderkeep gate. Take one and throw it across the Hall of Doors",
-    "The Warden slings his sword, marches out, bows like clockwork to pick it up, and presents it back with great dignity",
-    "What he brings back is not always a stick"
    ]
   }
  ]
