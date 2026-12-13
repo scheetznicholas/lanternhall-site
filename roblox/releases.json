@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.102.0",
+   "date": "2026-12-13",
+   "title": "Aim Help for Touch and Gamepad",
+   "bullets": [
+    "On phones, tablets and gamepads, Aim Help now gives a gentle pull toward a foe's body when your crosshair is close, and a sword swing turns you toward a foe in front of you (keyboard and mouse stay untouched)",
+    "Boss weak points stay pure skill: Aim Help never pulls toward heads, crowns, vents or boss cores, and turns off completely during the First King's and Emberking's weak-point windows",
+    "Toggle Aim Help on or off any time in the Wayglass under Comfort"
+   ]
+  },
+  {
    "version": "0.101.0",
    "date": "2026-12-13",
    "title": "The Belt Lantern",
@@ -83,15 +93,6 @@
     "Now and then, once in a long while, a wandering minstrel comes in from the dark roads beyond the walls: a big, weathered man with a lute on his back and a great sword beside it",
     "He plays a tune or two by the hearth in time with the hall's music, bows, and goes his way",
     "Cheer him, or toss him a coin if the tune pleases you. It is only for show and costs you nothing"
-   ]
-  },
-  {
-   "version": "0.97.3",
-   "date": "2026-12-12",
-   "title": "The Pets Take Their True Shapes",
-   "bullets": [
-    "The Wisp, the Ember Moth and the Mossling have come into their true shapes, as the Cinderwing Pup did before them",
-    "Stand still a moment and each will settle on thy shoulder: the Wisp curled upon its tail, the Moth with its wings folded, and the Mossling sitting still for once while the toadstool on its back nods"
    ]
   }
  ]

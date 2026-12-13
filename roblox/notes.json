@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.102.0": {
+      "title": "Aim Help for Touch and Gamepad",
+      "bullets": [
+        "On phones, tablets and gamepads, Aim Help now gives a gentle pull toward a foe's body when your crosshair is close, and a sword swing turns you toward a foe in front of you (keyboard and mouse stay untouched)",
+        "Boss weak points stay pure skill: Aim Help never pulls toward heads, crowns, vents or boss cores, and turns off completely during the First King's and Emberking's weak-point windows",
+        "Toggle Aim Help on or off any time in the Wayglass under Comfort"
+      ]
+    },
     "0.101.0": {
       "title": "The Belt Lantern",
       "bullets": [
