@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.100.0": {
+      "title": "The Lamplighter's Full Voice and Watchful Statues",
+      "bullets": [
+        "The Lamplighter now speaks aloud all the way through his first-time guide from his desk to the Cinderkeep stones, plus new spoken lines for the Looking Glass, the Crier's Board and the Robing Board",
+        "He rounds the great hall's corners smoothly, beckons if you linger behind on a tour, and keeps his desk counter clear",
+        "In the Gallery of Kings, the Watchers now heed which way your avatar faces rather than only where the camera looks: turn your back to walk away and they will come for you"
+      ]
+    },
     "0.99.0": {
       "title": "The First King, Carved Anew",
       "bullets": [

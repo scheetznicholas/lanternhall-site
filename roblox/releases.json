@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.100.0",
+   "date": "2026-12-13",
+   "title": "The Lamplighter's Full Voice and Watchful Statues",
+   "bullets": [
+    "The Lamplighter now speaks aloud all the way through his first-time guide from his desk to the Cinderkeep stones, plus new spoken lines for the Looking Glass, the Crier's Board and the Robing Board",
+    "He rounds the great hall's corners smoothly, beckons if you linger behind on a tour, and keeps his desk counter clear",
+    "In the Gallery of Kings, the Watchers now heed which way your avatar faces rather than only where the camera looks: turn your back to walk away and they will come for you"
+   ]
+  },
+  {
    "version": "0.99.0",
    "date": "2026-12-12",
    "title": "The First King, Carved Anew",
@@ -81,16 +91,6 @@
    "bullets": [
     "The Lamplighter walks his rounds again, and his voice comes from him once more, not from the lamp in the middle of the hall",
     "His portrait on the east wall had been answering for him"
-   ]
-  },
-  {
-   "version": "0.97.1",
-   "date": "2026-12-12",
-   "title": "A New Pup",
-   "bullets": [
-    "The Cinderwing Pup has been made anew: a baby ember bat with tall ears, amber eyes and stubby wings that flap as it follows thee",
-    "When thou standest still it perches on thy shoulder and folds its wings",
-    "The \"Yip yip!\" sticker is redrawn to match"
    ]
   }
  ]
