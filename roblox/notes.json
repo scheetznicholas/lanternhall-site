@@ -1,6 +1,28 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.104.1": {
+      "title": "Dawn over The Threshold and Guiding Outlines",
+      "bullets": [
+        "Early blue-gold dawn now breaks over The Threshold crossroads so the forest paths, cobblestones and landmarks read clearly while the Sanctuary Doors still glow warmly ahead",
+        "Dense violet shadow miasma now rolls across both branching wild roads, marking the corrupted side paths beyond the crossroads",
+        "New bearers now see a soft, non-intrusive golden outline on the Lamplighter and the weapons, doors or hall landmarks currently being introduced — fading away quietly as soon as you take the step or move on"
+      ]
+    },
+    "0.104.0": {
+      "title": "A New Beginning on The Threshold",
+      "bullets": [
+        "Brand-new bearers now begin their journey on The Threshold outside Lanternhall, take up arms beside the mossy corner wall, rally with a Clockwork Warden at the ruined stone arch, and open the Sanctuary Doors into a darkened Great Hall that wakes to greet them",
+        "Returning bearers still arrive straight inside Lanternhall and can step outside through the south Grand Doors whenever they wish"
+      ]
+    },
+    "0.103.0": {
+      "title": "The Threshold and Hearth-Only Hall Audio",
+      "bullets": [
+        "Step outside Lanternhall's south Grand Doors to explore The Threshold: a four-way forest crossroads with starter weapons, two waves of shadow crawlers, a rallying Clockwork Warden, the Lamplighter waiting by the porch steps, and swinging Sanctuary Doors back into the Great Hall",
+        "Inside Lanternhall itself, the low background drone has been hushed so the Great Hall keeps only the warm crackle of the hearth fire (Cinderkeep and quest areas keep their own sounds untouched)"
+      ]
+    },
     "0.102.0": {
       "title": "Aim Help for Touch and Gamepad",
       "bullets": [

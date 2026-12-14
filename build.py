@@ -103,7 +103,7 @@ FOOT = f"""<footer><div class="foot-in">
 INDEX = head("Lanternhall: co-op VR quests for Meta Quest",
              "Lanternhall is a four-player co-op VR quest game for Meta Quest 3 and 3S. Light your lantern and brave Cinderkeep.",
              "index.html") + f"""
-<div class="hero"><img src="assets/hero.jpg" alt="Four Lantern Folk adventurers face the Emberking in his throne dome"></div>
+<div class="hero"><img src="assets/hero.jpg" alt="The Threshold crossroads at dawn, leading to the glowing Sanctuary Doors of Lanternhall"></div>
 <div class="tagline">
 <h1>Light your lantern. Brave the keep.</h1>
 <h2 class="ways-h">Two ways to play</h2>
@@ -140,14 +140,17 @@ Play on Normal, or swear the Oath for one-hit Hard mode and Ironheart rewards.</
 </div>
 </section>
 <section>
-<h2>From Cinderkeep</h2>
+<h2>From Lanternhall &amp; Cinderkeep</h2>
 <div class="shots">
-<figure><img src="assets/shot-king.jpg" alt="The First King on his dais, the Gilded Hulker beside him" loading="lazy"><figcaption>The First King</figcaption></figure>
+<figure><img src="assets/shot-threshold.jpg" alt="The Threshold forest crossroads at dawn leading to the glowing Sanctuary Doors of Lanternhall" loading="lazy"><figcaption>The Threshold</figcaption></figure>
+<figure><img src="assets/shot-king.jpg" alt="The newly carved stone First King towering beside the Emberking and the Lamplighter" loading="lazy"><figcaption>The First King</figcaption></figure>
+<figure><img src="assets/shot-warden.jpg" alt="The Clockwork Warden aiming his repeating clockwork crossbow" loading="lazy"><figcaption>The Clockwork Warden</figcaption></figure>
+<figure><img src="assets/shot-pets.jpg" alt="The Mossling, Ember Moth, Wisp and Cinderwing Pup perched together" loading="lazy"><figcaption>Companions of the Hall</figcaption></figure>
+<figure><img src="assets/shot-hats.jpg" alt="Handcrafted hats and crowns of Lanternhall" loading="lazy"><figcaption>Hats &amp; Crowns</figcaption></figure>
+<figure><img src="assets/shot-lanterns.jpg" alt="Glowing paper sky lanterns drifting upward from the Lantern Hall" loading="lazy"><figcaption>The Lantern Release</figcaption></figure>
 <figure><img src="assets/shot-throne.jpg" alt="The Emberking's throne dome" loading="lazy"><figcaption>The Throne Dome</figcaption></figure>
 <figure><img src="assets/shot-belfry.jpg" alt="The Cinder Belfry lift climbing the shaft" loading="lazy"><figcaption>The Cinder Belfry lift</figcaption></figure>
 <figure><img src="assets/shot-boiler.jpg" alt="The great boiler in the Forge Boiler House" loading="lazy"><figcaption>The Forge Boiler House</figcaption></figure>
-<figure><img src="assets/shot-bell.jpg" alt="The great bell in the Bell Chamber" loading="lazy"><figcaption>The Bell Chamber</figcaption></figure>
-<figure><img src="assets/shot-robing.jpg" alt="Trying on a hat in the Looking Glass" loading="lazy"><figcaption>The Robing Room</figcaption></figure>
 </div>
 </section>
 <section>
