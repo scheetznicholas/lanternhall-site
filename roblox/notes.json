@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.105.0": {
+      "title": "The Valley Beyond The Threshold",
+      "bullets": [
+        "Past the trees of The Threshold, the valley now stretches all the way to the horizon with rolling forested hills, winding dawn streams, mossy banks, a crumbling stone footbridge, a hilltop watchtower ruin, and ruined aqueduct arches",
+        "Silenced the stray indoor hall hum outside on The Threshold so the dawn forest stays quiet and clear",
+        "Fixed the Lamplighter's new-user tour when arriving from The Threshold so he reliably rises, greets you, and leads you through the Great Hall"
+      ]
+    },
     "0.104.1": {
       "title": "Dawn over The Threshold and Guiding Outlines",
       "bullets": [

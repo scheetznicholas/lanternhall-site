@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.105.0",
+   "date": "2026-12-14",
+   "title": "The Valley Beyond The Threshold",
+   "bullets": [
+    "Past the trees of The Threshold, the valley now stretches all the way to the horizon with rolling forested hills, winding dawn streams, mossy banks, a crumbling stone footbridge, a hilltop watchtower ruin, and ruined aqueduct arches",
+    "Silenced the stray indoor hall hum outside on The Threshold so the dawn forest stays quiet and clear",
+    "Fixed the Lamplighter's new-user tour when arriving from The Threshold so he reliably rises, greets you, and leads you through the Great Hall"
+   ]
+  },
+  {
    "version": "0.104.1",
    "date": "2026-12-14",
    "title": "Dawn over The Threshold and Guiding Outlines",
@@ -84,15 +94,6 @@
    "bullets": [
     "On a phone held sideways, the Pass Book's picture of each prize now has its own side of the page, so the hat, pet or tunic you are working toward can be seen and not only guessed at",
     "Pets turn on their own in the picture, and gloves show their colour whatever shirt you wear"
-   ]
-  },
-  {
-   "version": "0.98.3",
-   "date": "2026-12-12",
-   "title": "The Minstrel's Heavier Blade",
-   "bullets": [
-    "The wandering minstrel has pulled his hat down snug on his head",
-    "The great sword on his back is a heavier blade now, as befits one who has walked the dark roads"
    ]
   }
  ]
