@@ -41,7 +41,7 @@ def load_releases():
             body = text
         for line in body.splitlines():
             if line.startswith("- "):
-                bullets.append(line[2:].strip())
+                bullets.append(line[2:].replace("**", "").strip())
         meta.setdefault("version", os.path.basename(path)[:-3])
         meta["bullets"] = bullets
         out.append(meta)

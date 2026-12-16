@@ -1,6 +1,34 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.106.0": {
+      "title": "Steel That Answers",
+      "bullets": [
+        "The sword hits like a sword: three big swings with a blazing slash, steel that clangs and throws sparks, and foes that reel. A finishing blow sends them flying",
+        "Strike an arrow or fireball back and it burns home as a comet, in your flame blade's own colours if you carry one. Blows on your shield ring out and stagger the one who dealt them",
+        "The bow has a true draw, a click at full pull, a snap on the loose and arrows that quiver where they land",
+        "Arrows struck back now reach archers up on their ledges, Swords Only weeks turn relics away without charging you, and the Pit's wave flute is quieter"
+      ]
+    },
+    "0.105.3": {
+      "title": "The First Live Flute",
+      "bullets": [
+        "The first tin-flute recordings are in: the boss sting, the victory fanfare, the wave call and the trill as you arrive at a quest"
+      ]
+    },
+    "0.105.2": {
+      "title": "Quieter Quests",
+      "bullets": [
+        "The low background drone is gone from every quest area, leaving footsteps, blades, voices and the crackle of the fires"
+      ]
+    },
+    "0.105.1": {
+      "title": "A Better Meadow at The Threshold",
+      "bullets": [
+        "The oak doors at The Threshold now sit flush in their frame",
+        "The glossy ground is now forest meadow with swaying grass, and the stone, wood and pines have lost their shine"
+      ]
+    },
     "0.105.0": {
       "title": "The Valley Beyond The Threshold",
       "bullets": [

@@ -2,6 +2,42 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.106.0",
+   "date": "2026-12-16",
+   "title": "Steel That Answers",
+   "bullets": [
+    "The sword hits like a sword: three big swings with a blazing slash, steel that clangs and throws sparks, and foes that reel. A finishing blow sends them flying",
+    "Strike an arrow or fireball back and it burns home as a comet, in your flame blade's own colours if you carry one. Blows on your shield ring out and stagger the one who dealt them",
+    "The bow has a true draw, a click at full pull, a snap on the loose and arrows that quiver where they land",
+    "Arrows struck back now reach archers up on their ledges, Swords Only weeks turn relics away without charging you, and the Pit's wave flute is quieter"
+   ]
+  },
+  {
+   "version": "0.105.3",
+   "date": "2026-12-14",
+   "title": "The First Live Flute",
+   "bullets": [
+    "The first tin-flute recordings are in: the boss sting, the victory fanfare, the wave call and the trill as you arrive at a quest"
+   ]
+  },
+  {
+   "version": "0.105.2",
+   "date": "2026-12-14",
+   "title": "Quieter Quests",
+   "bullets": [
+    "The low background drone is gone from every quest area, leaving footsteps, blades, voices and the crackle of the fires"
+   ]
+  },
+  {
+   "version": "0.105.1",
+   "date": "2026-12-14",
+   "title": "A Better Meadow at The Threshold",
+   "bullets": [
+    "The oak doors at The Threshold now sit flush in their frame",
+    "The glossy ground is now forest meadow with swaying grass, and the stone, wood and pines have lost their shine"
+   ]
+  },
+  {
    "version": "0.105.0",
    "date": "2026-12-14",
    "title": "The Valley Beyond The Threshold",
@@ -57,43 +93,6 @@
     "Every bearer now carries a small lantern on their belt: it sways as you walk and casts a warm pool of light in dark areas like the Undercroft and the Cinder Belfry, helping you see without changing enemies or puzzles",
     "Customize its Frame, Metal, Glass and Flame colour independently at the Robing Board's new Lantern tab — from the free Bearer's Lantern to the earned Keeper's Cage and Sunforged Censer, or the Frostglass Beacon at the Lantern Shop",
     "Hides automatically while you hold a torch or quest lantern, and can be toggled on or off in the Wayglass under Comfort"
-   ]
-  },
-  {
-   "version": "0.100.0",
-   "date": "2026-12-13",
-   "title": "The Lamplighter's Full Voice and Watchful Statues",
-   "bullets": [
-    "The Lamplighter now speaks aloud all the way through his first-time guide from his desk to the Cinderkeep stones, plus new spoken lines for the Looking Glass, the Crier's Board and the Robing Board",
-    "He rounds the great hall's corners smoothly, beckons if you linger behind on a tour, and keeps his desk counter clear",
-    "In the Gallery of Kings, the Watchers now heed which way your avatar faces rather than only where the camera looks: turn your back to walk away and they will come for you"
-   ]
-  },
-  {
-   "version": "0.99.0",
-   "date": "2026-12-12",
-   "title": "The First King, Carved Anew",
-   "bullets": [
-    "The First King in the Gallery has been carved anew: a bearded stone giant in a draped mantle, his crown cracked with ember-light",
-    "When he kneels he now goes down on one knee with his fists on the flagstones, and a king who has lost a leg stands on his stump with his other foot set flat"
-   ]
-  },
-  {
-   "version": "0.98.5",
-   "date": "2026-12-12",
-   "title": "Lamplight in the Pass Book",
-   "bullets": [
-    "In the Pass Book, the darker weapons (the Ember and Moonlit blades, shields and bows) now stand before a lantern's glow, so their colours show plainly even on a phone",
-    "The Nightglass Frame at Level 47 has its proper sign at last: a starry night through the glass, where once stood an empty box"
-   ]
-  },
-  {
-   "version": "0.98.4",
-   "date": "2026-12-12",
-   "title": "The Pass Book on a Phone",
-   "bullets": [
-    "On a phone held sideways, the Pass Book's picture of each prize now has its own side of the page, so the hat, pet or tunic you are working toward can be seen and not only guessed at",
-    "Pets turn on their own in the picture, and gloves show their colour whatever shirt you wear"
    ]
   }
  ]
