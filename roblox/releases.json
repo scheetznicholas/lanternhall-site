@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.110.0",
+   "date": "2026-12-17",
+   "title": "The Warden Speaks",
+   "bullets": [
+    "The Clockwork Warden has found his voice. When you play alone he calls out the levers, the crown and the rising Cindershanks, and shouts for help when he falls",
+    "A storyteller now walks the opening road with every new player",
+    "The First King has a voice of his own, and the creatures of Cinderkeep have new growls",
+    "Listen for the hearth, the candles and the sky lanterns in the great hall"
+   ]
+  },
+  {
    "version": "0.109.1",
    "date": "2026-12-17",
    "title": "Bring a Friend",
@@ -87,15 +98,6 @@
     "Early blue-gold dawn now breaks over The Threshold crossroads so the forest paths, cobblestones and landmarks read clearly while the Sanctuary Doors still glow warmly ahead",
     "Dense violet shadow miasma now rolls across both branching wild roads, marking the corrupted side paths beyond the crossroads",
     "New bearers now see a soft, non-intrusive golden outline on the Lamplighter and the weapons, doors or hall landmarks currently being introduced — fading away quietly as soon as you take the step or move on"
-   ]
-  },
-  {
-   "version": "0.104.0",
-   "date": "2026-12-14",
-   "title": "A New Beginning on The Threshold",
-   "bullets": [
-    "Brand-new bearers now begin their journey on The Threshold outside Lanternhall, take up arms beside the mossy corner wall, rally with a Clockwork Warden at the ruined stone arch, and open the Sanctuary Doors into a darkened Great Hall that wakes to greet them",
-    "Returning bearers still arrive straight inside Lanternhall and can step outside through the south Grand Doors whenever they wish"
    ]
   }
  ]

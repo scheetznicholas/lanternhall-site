@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.110.0": {
+      "title": "The Warden Speaks",
+      "bullets": [
+        "The Clockwork Warden has found his voice. When you play alone he calls out the levers, the crown and the rising Cindershanks, and shouts for help when he falls",
+        "A storyteller now walks the opening road with every new player",
+        "The First King has a voice of his own, and the creatures of Cinderkeep have new growls",
+        "Listen for the hearth, the candles and the sky lanterns in the great hall"
+      ]
+    },
     "0.109.1": {
       "title": "Bring a Friend",
       "bullets": [
