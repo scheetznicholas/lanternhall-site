@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.107.0",
+   "date": "2026-12-17",
+   "title": "The Road to the Hall",
+   "bullets": [
+    "A new opening: you start outside the hall, sword in hand, with a foe already coming up the road. If you have played before, you walk it once too, and all your progress is safe",
+    "The first fireball hangs in the air while the whole world holds its breath. Strike it home",
+    "The Clockwork Warden now hits as hard as you do: great blazing swings, a ringing shield, and a crossbow whose bolts burn a trail",
+    "A short line at the top tells new players what to do next, all the way to their first hall in Cinderkeep"
+   ]
+  },
+  {
    "version": "0.106.0",
    "date": "2026-12-16",
    "title": "Steel That Answers",
@@ -83,16 +94,6 @@
     "On phones, tablets and gamepads, Aim Help now gives a gentle pull toward a foe's body when your crosshair is close, and a sword swing turns you toward a foe in front of you (keyboard and mouse stay untouched)",
     "Boss weak points stay pure skill: Aim Help never pulls toward heads, crowns, vents or boss cores, and turns off completely during the First King's and Emberking's weak-point windows",
     "Toggle Aim Help on or off any time in the Wayglass under Comfort"
-   ]
-  },
-  {
-   "version": "0.101.0",
-   "date": "2026-12-13",
-   "title": "The Belt Lantern",
-   "bullets": [
-    "Every bearer now carries a small lantern on their belt: it sways as you walk and casts a warm pool of light in dark areas like the Undercroft and the Cinder Belfry, helping you see without changing enemies or puzzles",
-    "Customize its Frame, Metal, Glass and Flame colour independently at the Robing Board's new Lantern tab — from the free Bearer's Lantern to the earned Keeper's Cage and Sunforged Censer, or the Frostglass Beacon at the Lantern Shop",
-    "Hides automatically while you hold a torch or quest lantern, and can be toggled on or off in the Wayglass under Comfort"
    ]
   }
  ]

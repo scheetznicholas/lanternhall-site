@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.107.0": {
+      "title": "The Road to the Hall",
+      "bullets": [
+        "A new opening: you start outside the hall, sword in hand, with a foe already coming up the road. If you have played before, you walk it once too, and all your progress is safe",
+        "The first fireball hangs in the air while the whole world holds its breath. Strike it home",
+        "The Clockwork Warden now hits as hard as you do: great blazing swings, a ringing shield, and a crossbow whose bolts burn a trail",
+        "A short line at the top tells new players what to do next, all the way to their first hall in Cinderkeep"
+      ]
+    },
     "0.106.0": {
       "title": "Steel That Answers",
       "bullets": [
