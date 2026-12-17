@@ -1,6 +1,16 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.109.0": { "hide": true, "why": "Held for a last check; its note follows" },
+    "0.108.0": {
+      "title": "The First Hall",
+      "bullets": [
+        "Your first hall in Cinderkeep now goes easier on you: fewer foes, levers that stay down once pulled, and no blow that can take your last heart",
+        "The last foe is a bat with a single slow fireball. Send it back where it came from and the hall is yours",
+        "Win it and the Ember Sword is yours on the spot, burning in your hand",
+        "Already cleared a hall? Cinderkeep is as hard as you left it"
+      ]
+    },
     "0.107.0": {
       "title": "The Road to the Hall",
       "bullets": [

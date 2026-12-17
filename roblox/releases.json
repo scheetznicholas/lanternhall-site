@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.108.0",
+   "date": "2026-12-17",
+   "title": "The First Hall",
+   "bullets": [
+    "Your first hall in Cinderkeep now goes easier on you: fewer foes, levers that stay down once pulled, and no blow that can take your last heart",
+    "The last foe is a bat with a single slow fireball. Send it back where it came from and the hall is yours",
+    "Win it and the Ember Sword is yours on the spot, burning in your hand",
+    "Already cleared a hall? Cinderkeep is as hard as you left it"
+   ]
+  },
+  {
    "version": "0.107.0",
    "date": "2026-12-17",
    "title": "The Road to the Hall",
@@ -84,16 +95,6 @@
    "bullets": [
     "Step outside Lanternhall's south Grand Doors to explore The Threshold: a four-way forest crossroads with starter weapons, two waves of shadow crawlers, a rallying Clockwork Warden, the Lamplighter waiting by the porch steps, and swinging Sanctuary Doors back into the Great Hall",
     "Inside Lanternhall itself, the low background drone has been hushed so the Great Hall keeps only the warm crackle of the hearth fire (Cinderkeep and quest areas keep their own sounds untouched)"
-   ]
-  },
-  {
-   "version": "0.102.0",
-   "date": "2026-12-13",
-   "title": "Aim Help for Touch and Gamepad",
-   "bullets": [
-    "On phones, tablets and gamepads, Aim Help now gives a gentle pull toward a foe's body when your crosshair is close, and a sword swing turns you toward a foe in front of you (keyboard and mouse stay untouched)",
-    "Boss weak points stay pure skill: Aim Help never pulls toward heads, crowns, vents or boss cores, and turns off completely during the First King's and Emberking's weak-point windows",
-    "Toggle Aim Help on or off any time in the Wayglass under Comfort"
    ]
   }
  ]
