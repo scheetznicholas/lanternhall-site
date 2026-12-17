@@ -1,7 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
-    "0.109.0": { "hide": true, "why": "Held for a last check; its note follows" },
+    "0.109.1": {
+      "title": "Bring a Friend",
+      "bullets": [
+        "Invite a friend and they land right beside you: in your hall, or in the very room of Cinderkeep where you are fighting",
+        "They arrive sword in hand, with a moment's grace before anything can hurt them. If it is their first visit, they can join your fight straight away",
+        "Win your first hall and the game asks once if you want a friend along. After that, open the Wayglass and look under Fellowship"
+      ]
+    },
+    "0.109.0": { "hide": true, "why": "Told together with 0.109.1" },
     "0.108.0": {
       "title": "The First Hall",
       "bullets": [

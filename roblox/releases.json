@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.109.1",
+   "date": "2026-12-17",
+   "title": "Bring a Friend",
+   "bullets": [
+    "Invite a friend and they land right beside you: in your hall, or in the very room of Cinderkeep where you are fighting",
+    "They arrive sword in hand, with a moment's grace before anything can hurt them. If it is their first visit, they can join your fight straight away",
+    "Win your first hall and the game asks once if you want a friend along. After that, open the Wayglass and look under Fellowship"
+   ]
+  },
+  {
    "version": "0.108.0",
    "date": "2026-12-17",
    "title": "The First Hall",
@@ -86,15 +96,6 @@
    "bullets": [
     "Brand-new bearers now begin their journey on The Threshold outside Lanternhall, take up arms beside the mossy corner wall, rally with a Clockwork Warden at the ruined stone arch, and open the Sanctuary Doors into a darkened Great Hall that wakes to greet them",
     "Returning bearers still arrive straight inside Lanternhall and can step outside through the south Grand Doors whenever they wish"
-   ]
-  },
-  {
-   "version": "0.103.0",
-   "date": "2026-12-14",
-   "title": "The Threshold and Hearth-Only Hall Audio",
-   "bullets": [
-    "Step outside Lanternhall's south Grand Doors to explore The Threshold: a four-way forest crossroads with starter weapons, two waves of shadow crawlers, a rallying Clockwork Warden, the Lamplighter waiting by the porch steps, and swinging Sanctuary Doors back into the Great Hall",
-    "Inside Lanternhall itself, the low background drone has been hushed so the Great Hall keeps only the warm crackle of the hearth fire (Cinderkeep and quest areas keep their own sounds untouched)"
    ]
   }
  ]
