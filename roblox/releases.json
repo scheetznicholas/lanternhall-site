@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.110.2",
+   "date": "2026-12-18",
+   "title": "A Clearer Voice",
+   "bullets": [
+    "The storyteller on the opening road has a new voice, with every line recorded fresh and timed to the moment",
+    "The storyteller now speaks up, as clear as the Warden and the Lamplighter"
+   ]
+  },
+  {
    "version": "0.110.0",
    "date": "2026-12-17",
    "title": "The Warden Speaks",
@@ -88,16 +97,6 @@
     "Past the trees of The Threshold, the valley now stretches all the way to the horizon with rolling forested hills, winding dawn streams, mossy banks, a crumbling stone footbridge, a hilltop watchtower ruin, and ruined aqueduct arches",
     "Silenced the stray indoor hall hum outside on The Threshold so the dawn forest stays quiet and clear",
     "Fixed the Lamplighter's new-user tour when arriving from The Threshold so he reliably rises, greets you, and leads you through the Great Hall"
-   ]
-  },
-  {
-   "version": "0.104.1",
-   "date": "2026-12-14",
-   "title": "Dawn over The Threshold and Guiding Outlines",
-   "bullets": [
-    "Early blue-gold dawn now breaks over The Threshold crossroads so the forest paths, cobblestones and landmarks read clearly while the Sanctuary Doors still glow warmly ahead",
-    "Dense violet shadow miasma now rolls across both branching wild roads, marking the corrupted side paths beyond the crossroads",
-    "New bearers now see a soft, non-intrusive golden outline on the Lamplighter and the weapons, doors or hall landmarks currently being introduced — fading away quietly as soon as you take the step or move on"
    ]
   }
  ]
