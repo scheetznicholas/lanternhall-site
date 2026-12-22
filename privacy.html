@@ -20,7 +20,7 @@
 
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective December 21, 2026</p>
+<p class="meta">Lanternhall &middot; Effective December 22, 2026</p>
 
 <p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
@@ -102,6 +102,11 @@ the relay when you post, that letter waits on your headset and is sent the next 
 <li><b>Hall news.</b> The game reads a small public notice file (<code>notice.json</code>) from this website when it starts and
 every few minutes while you play. Nothing about you is sent with it beyond what any web request carries (such as your IP
 address, seen by GitHub Pages, which hosts this site). Offline, it is skipped.</li>
+<li><b>Ban list.</b> To keep players safe, the game also reads a small public list (<code>bans.txt</code>) from this website, in the
+same way as the hall news. It holds only scrambled codes made from the player IDs or Meta user IDs of banned accounts, and when
+each ban ends: no names and no reasons. The game compares the list with your own IDs on your headset, and the host's game compares
+it with the player IDs in the hall. If you are banned, we keep your player ID, your Meta user ID if we have it, your in-game name,
+the reason and the evidence privately, so that we can answer an appeal.</li>
 <li><b>Engine data.</b> Unity Analytics and Unity's cloud crash reporting are turned off in the game. The Unity engine itself
 may still send Unity basic anonymous technical data, such as your device's hardware details.</li>
 <li><b>Meta.</b> The game is distributed through the Meta Horizon Store, so Meta's terms and privacy policy cover your Meta account,
