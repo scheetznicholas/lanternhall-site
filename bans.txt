@@ -1,0 +1,2 @@
+lanternhall-bans 1
+end 0
