@@ -20,7 +20,7 @@
 
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective December 20, 2026</p>
+<p class="meta">Lanternhall &middot; Effective December 21, 2026</p>
 
 <p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
@@ -45,19 +45,30 @@ service (Anthropic's Claude).</li>
 <ul>
 <li><b>Player name.</b> The name you choose in the game is shown to other players in the same hall or quest.
 Names are filtered for offensive words.</li>
-<li><b>Anonymous player ID.</b> To play online, the game signs in anonymously to Unity Gaming Services, which gives your
-copy of the game a random player ID. We don't link it to your name or your Meta account.</li>
+<li><b>Player ID and signing in.</b> To play online, the game signs in to Unity Gaming Services, which gives you a random
+player ID. The game links that ID to your Meta account, so that your progress can follow you to another headset. To do this it
+uses your Meta user ID (a number) and a one-time proof from Meta. We don't receive your email, real name or password.</li>
+<li><b>Your progress (account save).</b> When you play online, a copy of your progress is kept with Unity Gaming Services (Cloud
+Save) under your player ID: your Gold, the looks and relics you own, your Lantern Pass level, your unlocks and trophies, how many
+runs you have played and won, any Supporter Pack you own, and your Meta user ID. When a run ends, the game sends a short summary
+of it: which quest or Pit, when, how long each part took, how far you got, how many were in your party, the coins, XP and unlocks
+you earned, your in-game name and the game's build number. We are testing this now, so for the moment it is only a copy, and the
+save on your headset stays in charge. Later it will also keep your look and comfort settings, your personal bests and your
+blocked list. Your height, stick and volume settings stay on your headset.</li>
+<li><b>Checks for fair play.</b> Our code on Unity's servers (Cloud Code) checks each run before it counts Gold or XP, and signs
+what it grants. Once the server's copy is in charge, a save that has been edited is reset to that copy. We may keep a player off
+the leaderboards if their results can't be real.</li>
 <li><b>Multiplayer connection data.</b> When you join a hall or quest, Unity's multiplayer services (Lobby, Relay and
 Distributed Authority) process connection details such as your IP address, hall codes and session details, and the in-game
 state (positions, actions) needed to keep players in sync.</li>
 <li><b>Voice chat.</b> If you allow microphone access, your voice is sent live to the other players in your hall or party
 through Unity's Vivox service. We don't record it. You can deny the microphone and still play.</li>
-<li><b>On your headset.</b> Your progress, unlocks, avatar look, settings and records are stored on your headset. Only your
-best board results also go online (see "Leaderboards" below). The game also keeps a small technical log on your headset to help
+<li><b>On your headset.</b> Your progress, unlocks, avatar look, settings and records are stored on your headset. What
+also goes online is described under "Your progress" above and "Leaderboards" below. The game also keeps a small technical log on your headset to help
 diagnose connection problems. It is not uploaded.</li>
 <li><b>Leaderboards.</b> When you play online and finish a run that counts for a board (a Weekly Pit Trial, a Weekly Challenge,
 an Endless Pit run, a free Pit run that clears wave 15, or a Cinderkeep victory), the game posts your result to Unity Gaming
-Services Leaderboards. Each entry holds your anonymous player ID, your in-game name as other players see it, the result (the
+Services Leaderboards. Each entry holds your player ID, your in-game name as other players see it, the result (the
 wave reached, the time, or both), how many players were in your party, the game's build number, and the week (on the weekly
 boards) or the date (on the all-time boards). A Cinderkeep entry also says whether you took the Ironheart oath. Each player posts
 only their own entry: the game never sends the names of the rest of your party. Other players see your name, your result and
@@ -65,9 +76,9 @@ your party size (and, for Cinderkeep, the date and the oath). The player ID is n
 and to hide the names of players you have blocked. If you finish offline, your best result waits on your headset and is posted
 the next time you're online (a weekly result only until that week's board resets). Test runs are never posted.</li>
 <li><b>Player reports.</b> A report holds the reason you chose, the time, the game version, where it happened (hub, quest or
-Pit, the hall code and session), how many players were there, and the in-game name and anonymous player ID of you and of the
+Pit, the hall code and session), how many players were there, and the in-game name and player ID of you and of the
 player you reported. It never holds voice recordings. The full report is kept on your headset. Where available, the game also
-files it with Unity's Moderation service, which receives only your anonymous player ID, the reported player's anonymous player
+files it with Unity's Moderation service, which receives only your player ID, the reported player's player
 ID and the reason. The full report reaches us only if you send it yourself, by email or as a direct message to a moderator
 (the report page on this website reads it in your browser and does not send it anywhere).</li>
 <li><b>The letterbox on Meta Quest.</b> If you write to us from the Makers' Post in the hall or the letterbox page of your Wayglass,
@@ -79,7 +90,7 @@ game's frame rate over the last few seconds; your four comfort settings; and, if
 error and where in our code it happened (never its message). Quest has no Roblox-style text filter, so please don't write names,
 places or numbers of your own.</li>
 <li>To stop spam, the game sends a short-lived sign-in token from Unity with each letter. Our relay checks it with Unity and turns
-your anonymous Unity player ID into a pseudonymous tag (a keyed hash, as on Roblox). The letter keeps only the tag, never the player
+your Unity player ID into a pseudonymous tag (a keyed hash, as on Roblox). The letter keeps only the tag, never the player
 ID, your name, your hall code, your voice or anything about other players. Your IP address is used, in scrambled form, only to
 limit how many letters can be sent, and is not kept with the letter. Your Wayglass's Safety page shows your tag, so you can quote it
 to us if you want your letters deleted.</li>
@@ -94,12 +105,14 @@ address, seen by GitHub Pages, which hosts this site). Offline, it is skipped.</
 <li><b>Engine data.</b> Unity Analytics and Unity's cloud crash reporting are turned off in the game. The Unity engine itself
 may still send Unity basic anonymous technical data, such as your device's hardware details.</li>
 <li><b>Meta.</b> The game is distributed through the Meta Horizon Store, so Meta's terms and privacy policy cover your Meta account,
-anything you get from the store and the store itself. The game uses Meta's platform features for two things: to check that your account
-owns the game, and to run the in-game shop (item prices, buying an add-on, and which add-ons you own). Meta answers with a yes or no, the
-prices and a list of the add-ons you own with their purchase details. We use these only to unlock what you own. They stay on your headset, and the game doesn't send them
-to us or to anyone else. When the Supporter Pack is available, there will be one exception: a yes or no, whether you own the Supporter
-Pack, which other players will see as your gilded relics and your Supporter mark. It doesn't ask Meta for your name, your Meta user ID,
-your age or your friends. Meta handles the checkout and payment: we never see your card or billing details.</li>
+anything you get from the store and the store itself. The game uses Meta's platform features for three things: to check that your account
+owns the game, to link your progress to your Meta account (see "Player ID and signing in"), and to run the in-game shop (item prices, buying an add-on, and which add-ons you own). Meta answers with a yes or no, the
+prices and a list of the add-ons you own with their purchase details. We use these only to unlock what you own. The purchase details stay on your headset. When the Supporter
+Pack is available, the name of a Pack you own is kept with your account save, and our code on Unity's servers uses your Meta user ID to ask Meta
+whether you own it. Other players will see your gilded relics and your Supporter mark. For the Friends page, the game asks Meta for your
+friends list (their names, whether they are online and which hall they are in) and the people you have blocked, and tells Meta which hall
+you are in so that friends can join you. Your friends list is used only on your headset: we don't receive or keep it. The game doesn't
+ask Meta for your age. Meta handles the checkout and payment: we never see your card or billing details.</li>
 </ul>
 
 <h2>Lanternhall on Roblox</h2>
@@ -194,7 +207,7 @@ in safety, fixing bugs and improving the game, and your consent for the micropho
 <li><b>Meta</b>: the Quest headset and the Meta Horizon Store (<a href="https://www.meta.com/legal/privacy-policy/">privacy policy</a>).</li>
 <li><b>Roblox</b>: the Roblox platform, saves, leaderboards, chat, badges, purchases and analytics
 (<a href="https://www.roblox.com/info/privacy">privacy policy</a>).</li>
-<li><b>Unity</b>: the Quest version's sign-in, multiplayer, Vivox voice chat, Moderation and Leaderboards, and the game engine
+<li><b>Unity</b>: the Quest version's sign-in, account saves (Cloud Save), run checks (Cloud Code), multiplayer, Vivox voice chat, Moderation and Leaderboards, and the game engine
 (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a>).</li>
 <li><b>Cloudflare</b>: the letterbox relay, our domain's DNS and incoming email (<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>).</li>
 <li><b>GitHub</b>: hosts this website and keeps letterbox letters in a private repository
@@ -226,8 +239,10 @@ the Sunforged roll keeps only the latest three names. Other board data is kept w
 <li><b>Roblox's version history:</b> Roblox keeps earlier versions of stored data for 30 days, so something we delete or
 change can remain in Roblox's version history for up to 30 days before Roblox removes it.</li>
 <li><b>Hall listings on Roblox:</b> gone within an hour of the hall closing.</li>
-<li><b>Quest data on your headset:</b> until you uninstall the game or clear its data. Your anonymous player ID and any report
+<li><b>Quest data on your headset:</b> until you uninstall the game or clear its data. Your player ID and any report
 filed with Unity are kept by Unity under its own policy; ask us and we will request their deletion.</li>
+<li><b>Quest account save:</b> while the game runs, or until you ask us to delete it. We may also keep encrypted backup copies, for
+up to 12 months each. When you ask, we delete your save from Unity and from our backups within 30 days.</li>
 <li><b>Quest leaderboards:</b> the Weekly Pit Trial and Weekly Challenge boards start fresh every Monday at midnight (UTC). Unity
 keeps each finished week as an archive, which the game reads to show where you placed in past weeks. The all-time boards keep
 each player's best result. Board entries are kept while the game runs, unless you ask us to remove them.</li>
@@ -258,7 +273,7 @@ name from every board, from other players' rows and from other players' saves (w
 victories). Older rows saved without user IDs are matched by name and checked by hand. Roblox's version history may hold
 earlier copies for up to 30 days (see "How long we keep it").</li>
 <li><b>Deleting your data on Quest:</b> uninstall the game or clear its data to remove everything on your headset, and email us
-to have data tied to your anonymous player ID deleted. To have your leaderboard entries removed, email us the name you played
+to have data tied to your player ID, including your account save, deleted. To have your leaderboard entries removed, email us the name you played
 under and roughly when, and we will remove your rows from the boards.</li>
 <li><b>EU and UK:</b> under the GDPR you also have the right to restrict or object to our use of your information, to data
 portability, and to withdraw consent at any time. You can complain to your local data protection authority (in the UK, the
