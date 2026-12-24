@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.114.0",
+   "date": "2026-12-24",
+   "title": "The Rooftop Gate",
+   "bullets": [
+    "A small castle gate now stands beside the Little Door in the great hall. Peek inside to visit Last Lantern Lit, our rooftop battle game",
+    "The three rows of spikes in the Undercroft's Long Cellar now roll forward in a wave. Set off as the first row drops and you can walk straight through"
+   ]
+  },
+  {
    "version": "0.113.0",
    "date": "2026-12-24",
    "title": "New Music for the Castle",
@@ -94,14 +103,6 @@
     "Strike an arrow or fireball back and it burns home as a comet, in your flame blade's own colours if you carry one. Blows on your shield ring out and stagger the one who dealt them",
     "The bow has a true draw, a click at full pull, a snap on the loose and arrows that quiver where they land",
     "Arrows struck back now reach archers up on their ledges, Swords Only weeks turn relics away without charging you, and the Pit's wave flute is quieter"
-   ]
-  },
-  {
-   "version": "0.105.3",
-   "date": "2026-12-14",
-   "title": "The First Live Flute",
-   "bullets": [
-    "The first tin-flute recordings are in: the boss sting, the victory fanfare, the wave call and the trill as you arrive at a quest"
    ]
   }
  ]
