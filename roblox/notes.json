@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.111.0": {
+      "title": "Rockets, a Little Door and Three New Lanterns",
+      "bullets": [
+        "New Year's rockets stand ready in the Frost Garth from December 29 to January 3. Light one yourself, or light all five together for the Great Volley",
+        "Three new belt lanterns: the Apple-Blossom Bough and the Dragon's Maw for Gold at the shop stand, and the Star Orrery for reaching Pass level 30",
+        "A little door has appeared under the gallery. Peek inside to find Lantern Simulator, our cozy new game"
+      ]
+    },
+    "0.110.3": { "hide": true, "why": "A small fix with nothing new for players" },
     "0.110.2": {
       "title": "A Clearer Voice",
       "bullets": [
