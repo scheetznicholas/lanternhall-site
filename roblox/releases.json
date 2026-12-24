@@ -2,6 +2,14 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.119.1",
+   "date": "2026-12-24",
+   "title": "The Arrow Knows the Corner",
+   "bullets": [
+    "The golden arrow for new players no longer disappears when you stand at a corner. It points on to the next turn"
+   ]
+  },
+  {
    "version": "0.119.0",
    "date": "2026-12-24",
    "title": "The Lift Waits for You",
@@ -99,15 +107,6 @@
     "New Year's rockets stand ready in the Frost Garth from December 29 to January 3. Light one yourself, or light all five together for the Great Volley",
     "Three new belt lanterns: the Apple-Blossom Bough and the Dragon's Maw for Gold at the shop stand, and the Star Orrery for reaching Pass level 30",
     "A little door has appeared under the gallery. Peek inside to find Lantern Simulator, our cozy new game"
-   ]
-  },
-  {
-   "version": "0.110.2",
-   "date": "2026-12-18",
-   "title": "A Clearer Voice",
-   "bullets": [
-    "The storyteller on the opening road has a new voice, with every line recorded fresh and timed to the moment",
-    "The storyteller now speaks up, as clear as the Warden and the Lamplighter"
    ]
   }
  ]
