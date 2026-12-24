@@ -1,6 +1,14 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.115.0": {
+      "title": "A Guide for First-Timers",
+      "bullets": [
+        "Your first time through the Cinder Belfry and the Forge of Ash, a golden arrow, an outline and one short line now show you what to do next",
+        "New players are now pointed to the bow rack in the Cinder Belfry, so you can burn the bat nests",
+        "The walls beside the lava in the Forge of Ash now reach all the way down"
+      ]
+    },
     "0.114.0": {
       "title": "The Rooftop Gate",
       "bullets": [

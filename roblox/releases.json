@@ -2,6 +2,16 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.115.0",
+   "date": "2026-12-24",
+   "title": "A Guide for First-Timers",
+   "bullets": [
+    "Your first time through the Cinder Belfry and the Forge of Ash, a golden arrow, an outline and one short line now show you what to do next",
+    "New players are now pointed to the bow rack in the Cinder Belfry, so you can burn the bat nests",
+    "The walls beside the lava in the Forge of Ash now reach all the way down"
+   ]
+  },
+  {
    "version": "0.114.0",
    "date": "2026-12-24",
    "title": "The Rooftop Gate",
@@ -92,17 +102,6 @@
     "The first fireball hangs in the air while the whole world holds its breath. Strike it home",
     "The Clockwork Warden now hits as hard as you do: great blazing swings, a ringing shield, and a crossbow whose bolts burn a trail",
     "A short line at the top tells new players what to do next, all the way to their first hall in Cinderkeep"
-   ]
-  },
-  {
-   "version": "0.106.0",
-   "date": "2026-12-16",
-   "title": "Steel That Answers",
-   "bullets": [
-    "The sword hits like a sword: three big swings with a blazing slash, steel that clangs and throws sparks, and foes that reel. A finishing blow sends them flying",
-    "Strike an arrow or fireball back and it burns home as a comet, in your flame blade's own colours if you carry one. Blows on your shield ring out and stagger the one who dealt them",
-    "The bow has a true draw, a click at full pull, a snap on the loose and arrows that quiver where they land",
-    "Arrows struck back now reach archers up on their ledges, Swords Only weeks turn relics away without charging you, and the Pit's wave flute is quieter"
    ]
   }
  ]
