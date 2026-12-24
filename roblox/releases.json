@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.113.0",
+   "date": "2026-12-24",
+   "title": "New Music for the Castle",
+   "bullets": [
+    "New whistle music plays all through the castle: soft in the great hall, bolder in a fight, with a tune of its own for the Ember Pit",
+    "In the Ashen Hall, a golden outline and arrow now show the next brazier to light and its banner. Light the wrong one and the game tells you which goes first",
+    "When you cannot pick a key, seal or bell-weight back up, the game now says why: let a friend carry it, or wait a little",
+    "Holding a lit torch beside a brazier now always offers to light it"
+   ]
+  },
+  {
    "version": "0.112.0",
    "date": "2026-12-24",
    "title": "The Moonlit Sill",
@@ -91,14 +102,6 @@
    "title": "The First Live Flute",
    "bullets": [
     "The first tin-flute recordings are in: the boss sting, the victory fanfare, the wave call and the trill as you arrive at a quest"
-   ]
-  },
-  {
-   "version": "0.105.2",
-   "date": "2026-12-14",
-   "title": "Quieter Quests",
-   "bullets": [
-    "The low background drone is gone from every quest area, leaving footsteps, blades, voices and the crackle of the fires"
    ]
   }
  ]

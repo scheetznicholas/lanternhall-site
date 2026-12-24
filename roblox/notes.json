@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.113.0": {
+      "title": "New Music for the Castle",
+      "bullets": [
+        "New whistle music plays all through the castle: soft in the great hall, bolder in a fight, with a tune of its own for the Ember Pit",
+        "In the Ashen Hall, a golden outline and arrow now show the next brazier to light and its banner. Light the wrong one and the game tells you which goes first",
+        "When you cannot pick a key, seal or bell-weight back up, the game now says why: let a friend carry it, or wait a little",
+        "Holding a lit torch beside a brazier now always offers to light it"
+      ]
+    },
     "0.112.0": {
       "title": "The Moonlit Sill",
       "bullets": [
