@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.117.0",
+   "date": "2026-12-24",
+   "title": "A Way Back Up",
+   "bullets": [
+    "If your whole party falls in the Undercroft after the Keyhole Door is open, you now get back up at that door, and it stays open",
+    "Fallen and nobody is coming? After ten seconds you can choose Give up and go back. You get up with one heart, and your friends play on",
+    "The message that a friend has fallen now shows the right way to raise them on every device",
+    "If your whole party falls, that no longer counts as beating the hall"
+   ]
+  },
+  {
    "version": "0.116.0",
    "date": "2026-12-24",
    "title": "Three Hearts and Fairer Fights",
@@ -95,17 +106,6 @@
     "Invite a friend and they land right beside you: in your hall, or in the very room of Cinderkeep where you are fighting",
     "They arrive sword in hand, with a moment's grace before anything can hurt them. If it is their first visit, they can join your fight straight away",
     "Win your first hall and the game asks once if you want a friend along. After that, open the Wayglass and look under Fellowship"
-   ]
-  },
-  {
-   "version": "0.108.0",
-   "date": "2026-12-17",
-   "title": "The First Hall",
-   "bullets": [
-    "Your first hall in Cinderkeep now goes easier on you: fewer foes, levers that stay down once pulled, and no blow that can take your last heart",
-    "The last foe is a bat with a single slow fireball. Send it back where it came from and the hall is yours",
-    "Win it and the Ember Sword is yours on the spot, burning in your hand",
-    "Already cleared a hall? Cinderkeep is as hard as you left it"
    ]
   }
  ]

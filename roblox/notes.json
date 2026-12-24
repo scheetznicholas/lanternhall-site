@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.117.0": {
+      "title": "A Way Back Up",
+      "bullets": [
+        "If your whole party falls in the Undercroft after the Keyhole Door is open, you now get back up at that door, and it stays open",
+        "Fallen and nobody is coming? After ten seconds you can choose Give up and go back. You get up with one heart, and your friends play on",
+        "The message that a friend has fallen now shows the right way to raise them on every device",
+        "If your whole party falls, that no longer counts as beating the hall"
+      ]
+    },
     "0.116.0": {
       "title": "Three Hearts and Fairer Fights",
       "bullets": [
