@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.118.0",
+   "date": "2026-12-24",
+   "title": "Lock Your Camera",
+   "bullets": [
+    "You can now lock the camera behind you, like shift lock. Press Ctrl on PC and the mouse turns your view with no button held. Press Ctrl again to let go",
+    "On a phone or tablet, tap the new Lock button beside Run",
+    "The lock lets go by itself when you open a book, a shop or the Wayglass, and comes back when you close it",
+    "Sprint is still on Left Shift"
+   ]
+  },
+  {
    "version": "0.117.0",
    "date": "2026-12-24",
    "title": "A Way Back Up",
@@ -96,16 +107,6 @@
     "A storyteller now walks the opening road with every new player",
     "The First King has a voice of his own, and the creatures of Cinderkeep have new growls",
     "Listen for the hearth, the candles and the sky lanterns in the great hall"
-   ]
-  },
-  {
-   "version": "0.109.1",
-   "date": "2026-12-17",
-   "title": "Bring a Friend",
-   "bullets": [
-    "Invite a friend and they land right beside you: in your hall, or in the very room of Cinderkeep where you are fighting",
-    "They arrive sword in hand, with a moment's grace before anything can hurt them. If it is their first visit, they can join your fight straight away",
-    "Win your first hall and the game asks once if you want a friend along. After that, open the Wayglass and look under Fellowship"
    ]
   }
  ]
