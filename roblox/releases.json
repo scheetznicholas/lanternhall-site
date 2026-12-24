@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.119.0",
+   "date": "2026-12-24",
+   "title": "The Lift Waits for You",
+   "bullets": [
+    "The lift in the Cinder Belfry now waits until you step in. It holds its gates while someone is in the doorway, and comes back down if you are left below",
+    "Playing the Belfry alone is easier: one of the three weights is already in the basket, fewer bats come, and the nests are easier to hit",
+    "In the Gatehouse, a lever stays down when you play alone. With friends, the levers stay down after one missed try",
+    "Step on the first stone without a weapon and you get a sword and shield",
+    "New players now see why a hit did nothing: a shield in the way, an enemy too far away, or a bat too high"
+   ]
+  },
+  {
    "version": "0.118.0",
    "date": "2026-12-24",
    "title": "Lock Your Camera",
@@ -96,17 +108,6 @@
    "bullets": [
     "The storyteller on the opening road has a new voice, with every line recorded fresh and timed to the moment",
     "The storyteller now speaks up, as clear as the Warden and the Lamplighter"
-   ]
-  },
-  {
-   "version": "0.110.0",
-   "date": "2026-12-17",
-   "title": "The Warden Speaks",
-   "bullets": [
-    "The Clockwork Warden has found his voice. When you play alone he calls out the levers, the crown and the rising Cindershanks, and shouts for help when he falls",
-    "A storyteller now walks the opening road with every new player",
-    "The First King has a voice of his own, and the creatures of Cinderkeep have new growls",
-    "Listen for the hearth, the candles and the sky lanterns in the great hall"
    ]
   }
  ]

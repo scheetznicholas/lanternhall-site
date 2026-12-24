@@ -1,6 +1,16 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.119.0": {
+      "title": "The Lift Waits for You",
+      "bullets": [
+        "The lift in the Cinder Belfry now waits until you step in. It holds its gates while someone is in the doorway, and comes back down if you are left below",
+        "Playing the Belfry alone is easier: one of the three weights is already in the basket, fewer bats come, and the nests are easier to hit",
+        "In the Gatehouse, a lever stays down when you play alone. With friends, the levers stay down after one missed try",
+        "Step on the first stone without a weapon and you get a sword and shield",
+        "New players now see why a hit did nothing: a shield in the way, an enemy too far away, or a bat too high"
+      ]
+    },
     "0.118.0": {
       "title": "Lock Your Camera",
       "bullets": [
