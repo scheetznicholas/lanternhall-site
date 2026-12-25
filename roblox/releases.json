@@ -2,6 +2,18 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.120.0",
+   "date": "2026-12-25",
+   "title": "Veilmoor Is Open",
+   "bullets": [
+    "A whole new quest: Veilmoor, The Waking Night. Go through the second door in the Hall of Doors and stand on a moon stone",
+    "Seven new places to fight through, from a foggy moor road to moonlit gardens, a kennel yard, a manor and a tower, with the Sleepless Lord at the top",
+    "Win it for the Sleepless Nightcap and a silver moon in your trophy case. Your best times are saved",
+    "It is longer and harder than Cinderkeep, so try that one first. If your party falls, you start again from the last place you reached",
+    "New players get hints and a golden arrow in every room of it"
+   ]
+  },
+  {
    "version": "0.119.1",
    "date": "2026-12-24",
    "title": "The Arrow Knows the Corner",
@@ -97,16 +109,6 @@
     "Turn the Moonglass to look in on another player's flowers, and shine your light on them to help them open sooner",
     "Press all six flowers into your new Flower Book to earn the Gardener's Hat. Now and then a flower opens in silver",
     "The notice for a new sticker now waits its turn, so you will not miss it"
-   ]
-  },
-  {
-   "version": "0.111.0",
-   "date": "2026-12-24",
-   "title": "Rockets, a Little Door and Three New Lanterns",
-   "bullets": [
-    "New Year's rockets stand ready in the Frost Garth from December 29 to January 3. Light one yourself, or light all five together for the Great Volley",
-    "Three new belt lanterns: the Apple-Blossom Bough and the Dragon's Maw for Gold at the shop stand, and the Star Orrery for reaching Pass level 30",
-    "A little door has appeared under the gallery. Peek inside to find Lantern Simulator, our cozy new game"
    ]
   }
  ]

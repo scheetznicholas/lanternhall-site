@@ -1,6 +1,16 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.120.0": {
+      "title": "Veilmoor Is Open",
+      "bullets": [
+        "A whole new quest: Veilmoor, The Waking Night. Go through the second door in the Hall of Doors and stand on a moon stone",
+        "Seven new places to fight through, from a foggy moor road to moonlit gardens, a kennel yard, a manor and a tower, with the Sleepless Lord at the top",
+        "Win it for the Sleepless Nightcap and a silver moon in your trophy case. Your best times are saved",
+        "It is longer and harder than Cinderkeep, so try that one first. If your party falls, you start again from the last place you reached",
+        "New players get hints and a golden arrow in every room of it"
+      ]
+    },
     "0.119.1": {
       "title": "The Arrow Knows the Corner",
       "bullets": [
