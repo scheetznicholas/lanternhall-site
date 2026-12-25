@@ -1,6 +1,13 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.120.1": {
+      "title": "Hear Them Howl",
+      "bullets": [
+        "Veilmoor's creatures have their own recorded voices now: the wolves, Old Gloaming, the bats and the walking armour",
+        "Listen for the howl. Hit a wolf or Old Gloaming while they howl and you can cut it short"
+      ]
+    },
     "0.120.0": {
       "title": "Veilmoor Is Open",
       "bullets": [

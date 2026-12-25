@@ -2,6 +2,15 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.120.1",
+   "date": "2026-12-25",
+   "title": "Hear Them Howl",
+   "bullets": [
+    "Veilmoor's creatures have their own recorded voices now: the wolves, Old Gloaming, the bats and the walking armour",
+    "Listen for the howl. Hit a wolf or Old Gloaming while they howl and you can cut it short"
+   ]
+  },
+  {
    "version": "0.120.0",
    "date": "2026-12-25",
    "title": "Veilmoor Is Open",
@@ -98,17 +107,6 @@
     "In the Ashen Hall, a golden outline and arrow now show the next brazier to light and its banner. Light the wrong one and the game tells you which goes first",
     "When you cannot pick a key, seal or bell-weight back up, the game now says why: let a friend carry it, or wait a little",
     "Holding a lit torch beside a brazier now always offers to light it"
-   ]
-  },
-  {
-   "version": "0.112.0",
-   "date": "2026-12-24",
-   "title": "The Moonlit Sill",
-   "bullets": [
-    "A window garden now grows on the great hall's west gallery. Win seeds from quests, bosses and the Ember Pit, plant them, and they keep growing while you are away",
-    "Turn the Moonglass to look in on another player's flowers, and shine your light on them to help them open sooner",
-    "Press all six flowers into your new Flower Book to earn the Gardener's Hat. Now and then a flower opens in silver",
-    "The notice for a new sticker now waits its turn, so you will not miss it"
    ]
   }
  ]
