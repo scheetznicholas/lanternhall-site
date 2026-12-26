@@ -133,24 +133,31 @@ and win the Emberking's Crown for your avatar.</p></div>
 <div class="card"><h3>The First King</h3><p>In the Gallery of Kings a giant stone king wakes, crushes his own statues and
 turns on you. Break his glowing joints, climb his back when he kneels and strike the rune.</p></div>
 <div class="card"><h3>&#x1F525; The Ember Pit</h3><p>Step through the iron gate in the Main Hall and survive wave after wave of the keep's
-fiercest: Cindershanks, archers, bats, knights, gold turrets and a boss every fifth wave. Clear 15 waves free; the Pit Masters board
-remembers the bravest.</p></div>
+fiercest: Cindershanks, archers, bats, knights, gold turrets and a boss every fifth wave. Clear 15 waves free. Each week
+brings a Weekly Trial, where the Pit breaks open and grows as the waves climb, and a Weekly Challenge with its own rule.</p></div>
 <div class="card"><h3>Your Lantern Folk</h3><p>Dress your avatar in the Robing Room: hair, hats, tunics, colours and frames.
 Play on Normal, or swear the Oath for one-hit Hard mode and Ironheart rewards.</p></div>
+<div class="card"><h3>&#x1F319; Veilmoor</h3><p>Behind a door the hall kept sealed lies a moor where the moon will not set and a lord who cannot sleep. Your party
+carries the hall's flame to the top of his tower, and bats hunt whoever holds it. Open now on Roblox, coming to Quest.</p></div>
+<div class="card"><h3>Fair money</h3><p>On Quest, Lanternhall is free to play. Gold comes from play, and every look in the Lantern Shop can be bought
+with it. No premium currency, no subscription, and money never buys power.</p></div>
 </div>
 </section>
 <section>
-<h2>From Lanternhall &amp; Cinderkeep</h2>
+<h2>From the hall and beyond its gates</h2>
 <div class="shots">
+<figure><img src="assets/shot-great-hall.jpg" alt="Four Lantern Folk wave around the great lantern in the main hall of Lanternhall" loading="lazy"><figcaption>The Great Hall</figcaption></figure>
+<figure><img src="assets/shot-ashen-hall.jpg" alt="Three Lantern Folk with swords and shields meet a Hulker and Cindershanks in the Ashen Hall" loading="lazy"><figcaption>The Ashen Hall</figcaption></figure>
+<figure><img src="assets/shot-emberking-fight.jpg" alt="A party of four faces the crowned Emberking in his throne dome" loading="lazy"><figcaption>The Emberking</figcaption></figure>
+<figure><img src="assets/shot-ember-pit.jpg" alt="A lightning arrow bursts on a Hulker beside the wave brazier in the Ember Pit" loading="lazy"><figcaption>The Ember Pit</figcaption></figure>
+<figure><img src="assets/shot-weekly-trial.jpg" alt="A party holds the grown Ember Pit, its far wall broken open, in the Weekly Trial" loading="lazy"><figcaption>The Weekly Trial</figcaption></figure>
+<figure><img src="assets/shot-veilmoor.jpg" alt="Three Lantern Folk carry a lantern up a moonlit moor road as wolves and bats close in" loading="lazy"><figcaption>Veilmoor, coming to Quest</figcaption></figure>
 <figure><img src="assets/shot-threshold.jpg" alt="The Threshold forest crossroads at dawn leading to the glowing Sanctuary Doors of Lanternhall" loading="lazy"><figcaption>The Threshold</figcaption></figure>
 <figure><img src="assets/shot-king.jpg" alt="The newly carved stone First King towering beside the Emberking and the Lamplighter" loading="lazy"><figcaption>The First King</figcaption></figure>
 <figure><img src="assets/shot-warden.jpg" alt="The Clockwork Warden aiming his repeating clockwork crossbow" loading="lazy"><figcaption>The Clockwork Warden</figcaption></figure>
 <figure><img src="assets/shot-pets.jpg" alt="The Mossling, Ember Moth, Wisp and Cinderwing Pup perched together" loading="lazy"><figcaption>Companions of the Hall</figcaption></figure>
 <figure><img src="assets/shot-hats.jpg" alt="Handcrafted hats and crowns of Lanternhall" loading="lazy"><figcaption>Hats &amp; Crowns</figcaption></figure>
 <figure><img src="assets/shot-lanterns.jpg" alt="Glowing paper sky lanterns drifting upward from the Lantern Hall" loading="lazy"><figcaption>The Lantern Release</figcaption></figure>
-<figure><img src="assets/shot-throne.jpg" alt="The Emberking's throne dome" loading="lazy"><figcaption>The Throne Dome</figcaption></figure>
-<figure><img src="assets/shot-belfry.jpg" alt="The Cinder Belfry lift climbing the shaft" loading="lazy"><figcaption>The Cinder Belfry lift</figcaption></figure>
-<figure><img src="assets/shot-boiler.jpg" alt="The great boiler in the Forge Boiler House" loading="lazy"><figcaption>The Forge Boiler House</figcaption></figure>
 </div>
 </section>
 <section>
@@ -627,25 +634,25 @@ UPDATES = head("Updates: Lanternhall", "Release notes for Lanternhall, the co-op
 # Every fact here is on the home page or in the game bible. Roblox is out now (Nick 12-05): the fact sheet links ROBLOX_URL.
 # There is no Meta store URL yet.
 PRESS_DIR = "assets/press/"
-PRESS_SHOTS = [   # (file in assets/press/, caption, alt)
-    ("lanternhall-01-emberking.jpg", "A party of four faces the Emberking in his throne dome",
-     "Four Lantern Folk adventurers face the armoured Emberking before his throne"),
-    ("lanternhall-02-hall.jpg", "Lanternhall, the hall where every party gathers",
-     "The main hall of Lanternhall with its great lantern, notice boards and the Hall of Glories"),
-    ("lanternhall-03-fellowship-board.jpg", "The Fellowship Board and the gate to the Ember Pit",
-     "The Fellowship Board for Quick Play and private halls, beside the Ember Pit gate"),
+PRESS_SHOTS = [   # (file in assets/press/, caption, alt); the VR shots are in-game pictures of 2026-12-25
+    ("lanternhall-vr-emberking-fight.jpg", "A party of four faces the Emberking in his throne dome",
+     "Four Lantern Folk with swords and shields face the crowned Emberking"),
+    ("lanternhall-vr-great-hall.jpg", "Lanternhall, the hall where every party gathers",
+     "Four Lantern Folk wave around the great lantern in the main hall"),
+    ("lanternhall-vr-ashen-hall.jpg", "A Hulker leads the charge in the Ashen Hall",
+     "Three Lantern Folk meet a Hulker and Cindershanks among the pillars of the Ashen Hall"),
     ("lanternhall-04-first-king.jpg", "The First King wakes in the Gallery of Kings",
      "The giant stone First King on his dais, the Gilded Hulker beside him"),
-    ("lanternhall-05-throne-dome.jpg", "The Emberking's throne dome",
-     "The Emberking's throne dome, banners hung on its great pillars"),
-    ("lanternhall-06-belfry-lift.jpg", "Riding the Cinder Belfry lift",
-     "The Cinder Belfry lift climbing its shaft"),
-    ("lanternhall-07-boiler-house.jpg", "Turn the valves in the Forge Boiler House",
-     "The great boiler in the Forge Boiler House"),
-    ("lanternhall-08-bell-chamber.jpg", "Ring the great bell in the Bell Chamber",
-     "The great bell hanging in the Bell Chamber"),
-    ("lanternhall-09-robing-room.jpg", "Dress your avatar in the Robing Room",
-     "Trying on a hat at the Robing Board in the Robing Room"),
+    ("lanternhall-vr-ember-pit.jpg", "The Laser Bow strikes in the Ember Pit",
+     "A lightning arrow bursts on a Hulker beside the wave brazier"),
+    ("lanternhall-vr-pit-wave-ten.jpg", "Holding the Ember Pit at wave ten",
+     "Three Lantern Folk face an Ironback, a Hulker and Cindershanks at the wave brazier"),
+    ("lanternhall-vr-weekly-trial.jpg", "In the Weekly Trial the Pit breaks open and grows",
+     "A party fights in the grown Ember Pit, its far wall broken open to the halls behind"),
+    ("lanternhall-vr-weekly-challenge.jpg", "The Weekly Challenge has a rule of its own: here, twice the bats",
+     "Three bats dive on a party of Lantern Folk beside the brazier"),
+    ("lanternhall-vr-veilmoor.jpg", "Veilmoor, coming to Quest",
+     "Three Lantern Folk carry a lantern up a moonlit moor road as wolves and bats close in"),
 ]
 # Roblox shots (Studio Play captures, 2026-12-05; raw takes in the Roblox repo's docs/qa/captures/press-0512/).
 # (file, caption, alt, img class): "phone" shows the whole phone screen instead of a 16:9 crop.
@@ -684,7 +691,7 @@ def press_shot(f, cap, alt, cls=""):
 
 
 PRESS = head("Press kit: Lanternhall", "Facts, art and screenshots for Lanternhall, the co-op lantern quest game for Meta Quest and Roblox.",
-             "press.html", og_image=PRESS_DIR + "lanternhall-01-emberking.jpg") + f"""
+             "press.html", og_image=PRESS_DIR + "lanternhall-vr-emberking-fight.jpg") + f"""
 <main class="press">
 <div class="press-top">
 <h1>Press kit</h1>
