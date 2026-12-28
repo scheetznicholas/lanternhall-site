@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.121.1",
+   "date": "2026-12-28",
+   "title": "The Lamplighter's Parcels",
+   "bullets": [
+    "The Lamplighter ties up five parcels for you each day. They become ready one by one as you play, in the hall, on quests and in the Pit, with Gold, XP and flower seeds inside",
+    "Open all five in one day and the Parcel Lantern is yours to wear",
+    "If your sword keeps vanishing, or you get stuck in the hall while your party is on a quest, the game now notices and gives you a fresh start on the spot",
+    "A quick click with the bow fires a light shot. Before, it did nothing with a mouse"
+   ]
+  },
+  {
    "version": "0.120.1",
    "date": "2026-12-25",
    "title": "Hear Them Howl",
@@ -96,17 +107,6 @@
    "bullets": [
     "A small castle gate now stands beside the Little Door in the great hall. Peek inside to visit Last Lantern Lit, our rooftop battle game",
     "The three rows of spikes in the Undercroft's Long Cellar now roll forward in a wave. Set off as the first row drops and you can walk straight through"
-   ]
-  },
-  {
-   "version": "0.113.0",
-   "date": "2026-12-24",
-   "title": "New Music for the Castle",
-   "bullets": [
-    "New whistle music plays all through the castle: soft in the great hall, bolder in a fight, with a tune of its own for the Ember Pit",
-    "In the Ashen Hall, a golden outline and arrow now show the next brazier to light and its banner. Light the wrong one and the game tells you which goes first",
-    "When you cannot pick a key, seal or bell-weight back up, the game now says why: let a friend carry it, or wait a little",
-    "Holding a lit torch beside a brazier now always offers to light it"
    ]
   }
  ]

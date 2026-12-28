@@ -1,6 +1,16 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.121.1": {
+      "title": "The Lamplighter's Parcels",
+      "bullets": [
+        "The Lamplighter ties up five parcels for you each day. They become ready one by one as you play, in the hall, on quests and in the Pit, with Gold, XP and flower seeds inside",
+        "Open all five in one day and the Parcel Lantern is yours to wear",
+        "If your sword keeps vanishing, or you get stuck in the hall while your party is on a quest, the game now notices and gives you a fresh start on the spot",
+        "A quick click with the bow fires a light shot. Before, it did nothing with a mouse"
+      ]
+    },
+    "0.121.0": { "hide": true, "why": "Told together with 0.121.1" },
     "0.120.1": {
       "title": "Hear Them Howl",
       "bullets": [
