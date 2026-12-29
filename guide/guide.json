@@ -1,7 +1,7 @@
 {
   "schema": "lanternhall.guide/1",
   "source": "docs/specs/G-game-guide-pages.md",
-  "generated": "2026-12-28T12:12:14Z",
+  "generated": "2026-12-28T14:09:11Z",
   "gameVersion": "0.36.0",
   "intro": "🏮 Welcome, traveler. Here lie the three books that stand beside the Hall of Glories in Lanternhall: the foes of each world, the great foes who rule them, and all a bearer ought to know. Read before thou ridest out, or after a hard fall. A great foe's ways lie folded, for those who would meet him first.",
   "sealText": "🔏 Meet him first, or break the seal.",
@@ -992,10 +992,10 @@
             "where": "The Moonward Crown, above the manor"
           },
           "sealed": true,
-          "plate": "pl_sealed",
+          "plate": "pl_sleeplesslord",
           "vignette": "",
-          "image": "pl_sealed",
-          "alt": "A folded leaf bound with a red ribbon and a wax seal that beareth a little lantern.",
+          "image": "pl_sleeplesslord",
+          "alt": "A tall, thin lord in a violet dressing gown and a long nightcap, leaning on a staff beneath a great moon.",
           "sections": [
             {
               "heading": "Lore",
@@ -1695,6 +1695,12 @@
       "file": ""
     },
     {
+      "id": "pl_sleeplesslord",
+      "kind": "plate",
+      "art": false,
+      "file": ""
+    },
+    {
       "id": "pl_spitebolt",
       "kind": "plate",
       "art": false,
@@ -1833,7 +1839,5 @@
       "file": ""
     }
   ],
-  "warnings": [
-    "foes/clattermail Alt: 27 words (budget 25)"
-  ]
+  "warnings": []
 }
