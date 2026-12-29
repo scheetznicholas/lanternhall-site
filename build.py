@@ -113,7 +113,7 @@ INDEX = head("Lanternhall: co-op VR quests for Meta Quest",
 <p>A four-player co-op VR quest game for Meta Quest. Gather your party in Lanternhall, step onto the gate stone,
 and fight your way through Cinderkeep to the throne of the Emberking.</p>
 <div class="cta"><a class="btn" href="{QUEST_BETA_URL}">Join the beta</a><a class="btn ghost" href="{TRAILER}">Watch the trailer</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
-<span class="badge">Open beta now &middot; full release January</span></div>
+<span class="badge">Open beta now &middot; full release February 1</span></div>
 <div class="card way"><h3>🎮 Roblox</h3><p class="way-for">PC, phone and tablet</p>
 <p>The same hall and the same quests, built for Roblox. Gather your party in Lanternhall and fight through Cinderkeep
 with mouse or touch.</p>
@@ -143,7 +143,7 @@ brings a Weekly Trial, where the Pit breaks open and grows as the waves climb, a
 <div class="card"><h3>Your Lantern Folk</h3><p>Dress your avatar in the Robing Room: hair, hats, tunics, colours and frames.
 Play on Normal, or swear the Oath for one-hit Hard mode and Ironheart rewards.</p></div>
 <div class="card"><h3>&#x1F319; Veilmoor</h3><p>Behind a door the hall kept sealed lies a moor where the moon will not set and a lord who cannot sleep. Your party
-carries the hall's flame to the top of his tower, and bats hunt whoever holds it. Open now on Roblox, coming to Quest.</p></div>
+carries the hall's flame to the top of his tower, and bats hunt whoever holds it. Open now on Roblox and in the Quest Beta.</p></div>
 <div class="card"><h3>Fair money</h3><p>On Quest, Lanternhall is free to play. Gold comes from play, and every look in the Lantern Shop can be bought
 with it. No premium currency, no subscription, and money never buys power.</p></div>
 </div>
@@ -156,7 +156,7 @@ with it. No premium currency, no subscription, and money never buys power.</p></
 <figure><img src="assets/shot-emberking-fight.jpg" alt="A party of four faces the crowned Emberking in his throne dome" loading="lazy"><figcaption>The Emberking</figcaption></figure>
 <figure><img src="assets/shot-ember-pit.jpg" alt="A lightning arrow bursts on a Hulker beside the wave brazier in the Ember Pit" loading="lazy"><figcaption>The Ember Pit</figcaption></figure>
 <figure><img src="assets/shot-weekly-trial.jpg" alt="A party holds the grown Ember Pit, its far wall broken open, in the Weekly Trial" loading="lazy"><figcaption>The Weekly Trial</figcaption></figure>
-<figure><img src="assets/shot-veilmoor.jpg" alt="Three Lantern Folk carry a lantern up a moonlit moor road as wolves and bats close in" loading="lazy"><figcaption>Veilmoor, coming to Quest</figcaption></figure>
+<figure><img src="assets/shot-veilmoor.jpg" alt="Three Lantern Folk carry a lantern up a moonlit moor road as wolves and bats close in" loading="lazy"><figcaption>Veilmoor, now in the Quest Beta</figcaption></figure>
 <figure><img src="assets/shot-threshold.jpg" alt="The Threshold forest crossroads at dawn leading to the glowing Sanctuary Doors of Lanternhall" loading="lazy"><figcaption>The Threshold</figcaption></figure>
 <figure><img src="assets/shot-king.jpg" alt="The newly carved stone First King towering beside the Emberking and the Lamplighter" loading="lazy"><figcaption>The First King</figcaption></figure>
 <figure><img src="assets/shot-warden.jpg" alt="The Clockwork Warden aiming his repeating clockwork crossbow" loading="lazy"><figcaption>The Clockwork Warden</figcaption></figure>
@@ -223,7 +223,7 @@ PRIVACY = head("Privacy Policy: Lanternhall", "How Lanternhall handles your info
                "privacy.html", note=DRAFT_NOTE) + f"""
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective December 22, 2026</p>
+<p class="meta">Lanternhall &middot; Effective December 28, 2026</p>
 
 <p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
@@ -284,6 +284,9 @@ player you reported. It never holds voice recordings. The full report is kept on
 files it with Unity's Moderation service, which receives only your player ID, the reported player's player
 ID and the reason. The full report reaches us only if you send it yourself, by email or as a direct message to a moderator
 (the report page on this website reads it in your browser and does not send it anywhere).</li>
+<li><b>Meta's Report button.</b> On Quest you can also report a player from Meta's own menu. That report goes through Meta's
+reporting service to an encrypted inbox that only we can open. It holds the reason you pick and anything else you fill in on
+Meta's form.</li>
 <li><b>The letterbox on Meta Quest.</b> If you write to us from the Makers' Post in the hall or the letterbox page of your Wayglass,
 we receive: the kind of letter (bug, idea or other) and any quick choices you tapped; your words, up to 300 characters, after the
 game's own word filter has blanked out rude words and replaced anything that looks like an email address, a web link or a long
@@ -656,7 +659,7 @@ PRESS_SHOTS = [   # (file in assets/press/, caption, alt); the VR shots are in-g
      "A party fights in the grown Ember Pit, its far wall broken open to the halls behind"),
     ("lanternhall-vr-weekly-challenge.jpg", "The Weekly Challenge has a rule of its own: here, twice the bats",
      "Three bats dive on a party of Lantern Folk beside the brazier"),
-    ("lanternhall-vr-veilmoor.jpg", "Veilmoor, coming to Quest",
+    ("lanternhall-vr-veilmoor.jpg", "Veilmoor, now in the Quest Beta",
      "Three Lantern Folk carry a lantern up a moonlit moor road as wolves and bats close in"),
 ]
 # Roblox shots (Studio Play captures, 2026-12-05; raw takes in the Roblox repo's docs/qa/captures/press-0512/).
@@ -680,7 +683,7 @@ PRESS_FACTS = [
     ("Genre", "Co-op quest adventure: sword, shield and bow combat, castle puzzles, boss fights and a wave arena"),
     ("Players", "1&ndash;4 player co-op parties; on Quest, halls hold up to 8"),
     ("Price", "Free to play"),
-    ("Release", "Roblox: out now &middot; Meta Quest: open beta now, full release January"),
+    ("Release", "Roblox: out now &middot; Meta Quest: open beta now, full release February 1"),
     *([("Play", f'<a href="{ROBLOX_URL}">Play on Roblox</a> &middot; <a href="{QUEST_BETA_URL}">Join the Quest beta</a>')] if ROBLOX_URL else []),
     ("Website", '<a href="https://lanternhallvr.com/">lanternhallvr.com</a>'),
     ("Contact", f'<a href="mailto:{MAIL}">{MAIL}</a>'),
