@@ -5,6 +5,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&'
          'family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">')
 YT = "https://www.youtube.com/@LanternhallGames"
+TRAILER = "https://www.youtube.com/watch?v=gIshD-eHbyM"   # a link, not an embed: the page itself asks nothing of YouTube (privacy.html)
 TWITCH = "https://www.twitch.tv/lanternhall"
 X_URL = "https://x.com/lanternhallvr"
 INSTAGRAM = "https://www.instagram.com/lanternhallvr/"
@@ -111,7 +112,7 @@ INDEX = head("Lanternhall: co-op VR quests for Meta Quest",
 <div class="card way"><h3>🥽 Meta Quest (VR)</h3><p class="way-for">Quest 3 and 3S</p>
 <p>A four-player co-op VR quest game for Meta Quest. Gather your party in Lanternhall, step onto the gate stone,
 and fight your way through Cinderkeep to the throne of the Emberking.</p>
-<div class="cta"><a class="btn" href="{QUEST_BETA_URL}">Join the beta</a><a class="btn ghost" href="{YT}">Watch on YouTube</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
+<div class="cta"><a class="btn" href="{QUEST_BETA_URL}">Join the beta</a><a class="btn ghost" href="{TRAILER}">Watch the trailer</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
 <span class="badge">Open beta now &middot; full release January</span></div>
 <div class="card way"><h3>🎮 Roblox</h3><p class="way-for">PC, phone and tablet</p>
 <p>The same hall and the same quests, built for Roblox. Gather your party in Lanternhall and fight through Cinderkeep
@@ -121,6 +122,10 @@ with mouse or touch.</p>
 <div class="cta"><a class="btn" href="{DISCORD}">💬 Join the Discord</a><a class="btn ghost" href="guide.html">📖 Read the Bearer's Guide</a></div>
 </div>
 <main>
+<section>
+<h2>Watch the trailer</h2>
+<a class="trailer" href="{TRAILER}" aria-label="Watch the Lanternhall trailer on YouTube, 90 seconds"><img src="assets/trailer.jpg" alt="A hooded lantern bearer faces the crowned Emberking in his throne room, under the Lanternhall wordmark" width="1600" height="900"><span class="play" aria-hidden="true"></span><span class="len">1:30 &middot; opens YouTube</span></a>
+</section>
 <section>
 <h2>The quest</h2>
 <div class="grid">
@@ -720,6 +725,10 @@ the Emberking. Once the keep is beaten, the Ember Pit's waves keep you coming ba
 <div class="shots">{"".join(press_shot(*s) for s in PRESS_SHOTS)}</div>
 <h3>On Roblox</h3>
 <div class="shots">{"".join(press_shot(*s) for s in PRESS_ROBLOX_SHOTS)}</div>
+</section>
+<section>
+<h2>Trailer</h2>
+<p><a href="{TRAILER}">Watch the Lanternhall trailer on YouTube</a> (90 seconds).</p>
 </section>
 <section>
 <h2>GIFs and clips</h2>

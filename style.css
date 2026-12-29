@@ -42,6 +42,14 @@ img { max-width: 100%; display: block; }
 .nav-links a { color: var(--dim); text-decoration: none; font-weight: 600; font-size: 15px; }
 .nav-links a:hover, .nav-links a[aria-current] { color: var(--ink); }
 
+/* trailer */
+.trailer { display: block; position: relative; max-width: 860px; margin: 0 auto; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.trailer img { display: block; width: 100%; height: auto; }
+.trailer .play { position: absolute; left: 50%; top: 58%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: rgba(23, 17, 12, .78); border: 3px solid var(--gold); transition: background .15s; }
+.trailer .play::after { content: ""; position: absolute; left: 32px; top: 21px; border-left: 27px solid var(--gold); border-top: 18px solid transparent; border-bottom: 18px solid transparent; }
+.trailer:hover .play, .trailer:focus-visible .play { background: var(--ember); }
+.trailer .len { position: absolute; right: 12px; bottom: 12px; padding: 4px 10px; border-radius: 6px; background: rgba(23, 17, 12, .85); color: var(--ink); font-size: 14px; }
+
 /* hero */
 .hero { position: relative; }
 .hero img { width: 100%; aspect-ratio: 10 / 3; object-fit: cover; }
