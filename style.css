@@ -156,7 +156,7 @@ footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; 
 .g-vig img { width: 100%; height: auto; }
 .g-vig figcaption { font-style: italic; font-size: 15px; margin-top: 6px; }
 .g-topic h3 { margin-top: 10px; }
-.g-tail { width: fit-content; margin: 18px auto 0; background: var(--paper); border-radius: 10px; padding: 8px 18px; }
+.g-tail { width: fit-content; margin: 18px auto; background: var(--paper); border-radius: 10px; padding: 8px 18px; }
 .g-tail img { width: 160px; height: auto; }
 .g-up { text-align: center; margin: 18px 0 0; font-size: 15px; }
 .g-credits { max-width: 720px; margin: 56px auto 0; background: var(--paper); color: var(--pink); border-radius: 10px; padding: 10px 16px;

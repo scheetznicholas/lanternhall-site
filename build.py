@@ -819,6 +819,10 @@ def g_boss(it, lazy):
     if it.get("inset"):
         inset = (f'<figure class="g-inset">{g_img(it["inset"], it["name"] + ", the way through his armour", "(min-width: 600px) 480px, calc(100vw - 104px)")}'
                  f'</figure>')
+    if it.get("hintOnly"):
+        return (f'<article class="g-card g-boss" id="{it["id"]}"><div class="g-plate">{g_img(it["image"], it["alt"], PLATE_SIZES, lazy)}</div>'
+                f'<div class="g-text">{g_head(it)}{g_facts(facts, ("where",))}{open_sides}'
+                f'<p class="g-l">🔏 His ways lie sealed in the hall\'s own book. Meet him first.</p></div></article>')
     # the inset sits at the top of the side it heads in the book (His Armour, underImage): every inset shows the way in
     at = next((i for i, s in enumerate(sealed) if s.get("underImage")), 0)
     fold = g_facts(facts, ("fellsIn", "tip")) + "".join((inset if i == at else "") + g_side(s) for i, s in enumerate(sealed))

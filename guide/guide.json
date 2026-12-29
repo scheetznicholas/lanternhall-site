@@ -1,8 +1,8 @@
 {
   "schema": "lanternhall.guide/1",
   "source": "docs/specs/G-game-guide-pages.md",
-  "generated": "2026-11-27T10:08:35Z",
-  "gameVersion": "0.20.0",
+  "generated": "2026-12-28T12:12:14Z",
+  "gameVersion": "0.36.0",
   "intro": "🏮 Welcome, traveler. Here lie the three books that stand beside the Hall of Glories in Lanternhall: the foes of each world, the great foes who rule them, and all a bearer ought to know. Read before thou ridest out, or after a hard fall. A great foe's ways lie folded, for those who would meet him first.",
   "sealText": "🔏 Meet him first, or break the seal.",
   "books": [
@@ -185,10 +185,10 @@
             },
             {
               "heading": "How to Fell It",
-              "body": "🏹 One arrow to the body felleth it.\n⚔️ Swat its fireball back with a brisk swing: the bat falleth.\n🛡️ Shields and arrows stop fireballs.\n⚔️ Strike when it swoopeth low.\n🔔 In the Belfry, ring the bell: every bat is stunned.",
+              "body": "🏹 One arrow felleth it.\n⚔️ Swat its fireball back with a brisk swing: the bat falleth.\n🛡️ Shields and arrows stop fireballs.\n⚔️ Strike when it swoopeth low.\n🔔 In the Belfry, ring the bell when they swarm: stunned bats fall to one blow.",
               "sealed": false,
               "underImage": false,
-              "words": 43,
+              "words": 45,
               "budget": 45
             },
             {
@@ -440,6 +440,160 @@
               "budget": 45
             }
           ]
+        },
+        {
+          "kind": "world",
+          "id": "veilmoor",
+          "order": 10,
+          "emoji": "🌙",
+          "name": "Veilmoor",
+          "colour": "#7A5CC8",
+          "line": "The moor where the moon hath not set in a hundred years. Nothing there sleepeth well.",
+          "tailpiece": "tp_veilmoor"
+        },
+        {
+          "kind": "foe",
+          "id": "flitterbat",
+          "order": 11,
+          "emoji": "⚔️",
+          "name": "Flitterbat",
+          "world": "veilmoor",
+          "epithet": "the Moor Bat",
+          "danger": 1,
+          "seal": "open",
+          "facts": {
+            "fellsIn": "1 sword blow or 1 arrow",
+            "where": "The rafters of all Veilmoor; at times the Pit",
+            "tip": "Guard the lantern-bearer; bats love a light."
+          },
+          "sealed": false,
+          "plate": "pl_flitterbat",
+          "inset": "",
+          "vignette": "",
+          "image": "pl_flitterbat",
+          "alt": "A small round moor bat hanging in the air, wings thrown up in a V, its eyes white in the moonlight.",
+          "sections": [
+            {
+              "heading": "How It Fighteth",
+              "body": "Flitterbats fly by threes. Each hangeth in the air a few strides off, then stoppeth dead: wings up, eyes white, a thin chitter. A breath later it diveth straight at thee. They like the lantern-bearer best.",
+              "sealed": false,
+              "underImage": false,
+              "words": 36,
+              "budget": 45
+            },
+            {
+              "heading": "How to Fell It",
+              "body": "🛡️ Shield the dive, and it droppeth stunned at thy feet.\n⚔️ Or cut it as it cometh. One blow doth it.\n🏹 Under the eaves they sleep. An arrow felleth one unwoken.\n🦶 Walk softly: come too near and the whole flutter waketh.",
+              "sealed": false,
+              "underImage": false,
+              "words": 44,
+              "budget": 45
+            },
+            {
+              "heading": "Lore",
+              "body": "The lord of the manor tried counting bats to fall asleep. The bats found this flattering, and stayed. They have lost count themselves by now, and begin again each night, which in Veilmoor is always.",
+              "sealed": false,
+              "underImage": false,
+              "words": 35,
+              "budget": 45
+            }
+          ]
+        },
+        {
+          "kind": "foe",
+          "id": "howler",
+          "order": 12,
+          "emoji": "⚔️",
+          "name": "Moon-howler",
+          "world": "veilmoor",
+          "epithet": "the Moor Hound",
+          "danger": 3,
+          "seal": "open",
+          "facts": {
+            "fellsIn": "4-5 blows · 2-3 arrows to the head",
+            "where": "Walls, gardens and kennels; at times the Pit",
+            "tip": "One shieldeth the leap; the other striketh."
+          },
+          "sealed": false,
+          "plate": "pl_howler",
+          "inset": "",
+          "vignette": "",
+          "image": "pl_howler",
+          "alt": "A shaggy moor hound on its hind legs, lunging past a garden wall with one paw drawn back, heather on the hill behind.",
+          "sections": [
+            {
+              "heading": "How It Fighteth",
+              "body": "It circleth thee, then sinketh low, hackles up, growling. Then it leapeth, farther than thou thinkest. Close by, it draweth back one paw and swipeth. A pack taketh turns, but the turns come quickly.",
+              "sealed": false,
+              "underImage": false,
+              "words": 34,
+              "budget": 45
+            },
+            {
+              "heading": "How to Fell It",
+              "body": "🛡️ Face the leap with thy shield up. It bounceth off, and sitteth dazed.\n🏃 Or step aside, and strike when it landeth.\n🌙 On a perch it howleth: any hit breaketh the howl. Let it finish, and every foe about thee quickeneth.",
+              "sealed": false,
+              "underImage": false,
+              "words": 43,
+              "budget": 45
+            },
+            {
+              "heading": "Lore",
+              "body": "They sing to the thing in the sky. It hath never once answered, and they have never once minded. The kennel-master left a bowl for each of them, with a name on it. They still eat in the right order.",
+              "sealed": false,
+              "underImage": false,
+              "words": 40,
+              "budget": 45
+            }
+          ]
+        },
+        {
+          "kind": "foe",
+          "id": "clattermail",
+          "order": 13,
+          "emoji": "⚔️",
+          "name": "Clattermail",
+          "world": "veilmoor",
+          "epithet": "the Restless Armour",
+          "danger": 3,
+          "seal": "open",
+          "facts": {
+            "fellsIn": "halberd suit 6-9 blows · crossbow suit 3-5",
+            "where": "The manor's halls, and the Moonward Stair",
+            "tip": "One felleth it; one layeth the heap to rest."
+          },
+          "sealed": false,
+          "plate": "pl_clattermail",
+          "inset": "",
+          "vignette": "",
+          "image": "pl_clattermail",
+          "alt": "An empty suit of armour with a halberd across its chest, violet light in its visor; beside it a second suit rises from its heap.",
+          "sections": [
+            {
+              "heading": "How It Fighteth",
+              "body": "The halberd sweepeth wide after a slow draw, or thrusteth straight. The crossbow keepeth back and looseth bolts. Fell either, and it falleth in a heap. Eight breaths later it standeth up again, once, half as strong.",
+              "sealed": false,
+              "underImage": false,
+              "words": 37,
+              "budget": 45
+            },
+            {
+              "heading": "How to Fell It",
+              "body": "🏃 Step aside from the thrust: the blade sticketh fast.\n🛡️ Shield the bolt. The helm taketh double.\n🏮 When it falleth, strike the heap once, or bring the lantern close. Then it riseth no more.",
+              "sealed": false,
+              "underImage": false,
+              "words": 36,
+              "budget": 45
+            },
+            {
+              "heading": "Lore",
+              "body": "There is nobody inside. There never was. The suits stood in the long gallery so many dark years that they wearied of standing, and one night the first went for a walk. The others did not like to be left behind.",
+              "sealed": false,
+              "underImage": false,
+              "words": 41,
+              "budget": 45
+            }
+          ]
         }
       ]
     },
@@ -449,7 +603,7 @@
       "emoji": "👑",
       "plaque": "II · Great Foes",
       "title": "The Book of Great Foes",
-      "line": "Three great foes rule Cinderkeep. Read, if thou darest.",
+      "line": "Five great foes bar the way. Read, if thou darest.",
       "items": [
         {
           "kind": "page",
@@ -733,6 +887,126 @@
               "budget": 45
             }
           ]
+        },
+        {
+          "kind": "world",
+          "id": "veilmoor",
+          "order": 5,
+          "emoji": "🌙",
+          "name": "Veilmoor",
+          "colour": "#7A5CC8",
+          "line": "They that keep the long night.",
+          "tailpiece": "tp_veilmoor"
+        },
+        {
+          "kind": "boss",
+          "id": "gloaming",
+          "order": 6,
+          "emoji": "👑",
+          "name": "Old Gloaming",
+          "world": "veilmoor",
+          "epithet": "the Pack-Mother",
+          "danger": 4,
+          "seal": "met",
+          "facts": {
+            "fellsIn": "26 open blows alone · 44 for four",
+            "where": "The Kennel Court of Veilmoor",
+            "tip": "Keep one bow on her rock."
+          },
+          "sealed": true,
+          "plate": "pl_gloaming",
+          "inset": "ins_gloaming_howl",
+          "vignette": "",
+          "image": "pl_gloaming",
+          "alt": "A huge grey moor hound in a green plaid, sitting on a flat rock and howling at a full moon.",
+          "sections": [
+            {
+              "heading": "Lore",
+              "body": "Old Gloaming is the eldest hound of Veilmoor. She was asleep on her straw the night the moon stopped, and she hath been waked early ever since. She hath raised every howler on the moor. The Kennel Court is her nursery.",
+              "sealed": false,
+              "underImage": false,
+              "words": 41,
+              "budget": 45
+            },
+            {
+              "heading": "Her Guard",
+              "body": "🛡️ On her guard, thy blows bite but half.\n🌙 Three hits break her howl: she tumbleth down, wide open.",
+              "sealed": true,
+              "underImage": true,
+              "words": 20,
+              "budget": 25
+            },
+            {
+              "heading": "Blows and Tells",
+              "body": "⭕ She croucheth, and a ring lieth on the floor: the great pounce. Leave the ring!\n⚠️ Close by, she draweth back: two swipes, one after the other. Step out, or shield both.\n👀 Then she lopeth off round the court. She cometh again.",
+              "sealed": true,
+              "underImage": false,
+              "words": 44,
+              "budget": 45
+            },
+            {
+              "heading": "Later Phases",
+              "body": "🌙 At two thirds and at one third she lopeth to her rock and howleth.\n🚪 If the howl soundeth, two kennel doors burst and her howlers come, all of them quickened.\n🔊 Broken in time, it bringeth but one.",
+              "sealed": true,
+              "underImage": false,
+              "words": 40,
+              "budget": 45
+            },
+            {
+              "heading": "How to Fell Her",
+              "body": "1️⃣ Bait the pounce, then step out of the ring. She landeth dazed.\n2️⃣ Strike! Her head taketh double from the blade, treble from the bow.\n3️⃣ Hit her thrice as she runneth to her rock.\n💡 A charged mirror maketh her flinch.",
+              "sealed": true,
+              "underImage": false,
+              "words": 43,
+              "budget": 45
+            },
+            {
+              "heading": "In Fellowship",
+              "body": "🏹 One bow watcheth the rock and nothing else.\n⭕ She leapeth where thou stoodest: spread out, that one ring catch but one bearer.\n🌙 Let one guard hold the howlers off the rest.",
+              "sealed": true,
+              "underImage": false,
+              "words": 34,
+              "budget": 45
+            },
+            {
+              "heading": "Hard and Alone",
+              "body": "🔥 On the Hard oath one blow felleth thee. Strike only while she sitteth dazed.\n🤖 Alone, let the Warden have her eye. Keep thy bow in hand from the second third on: the howl waiteth for nobody.",
+              "sealed": true,
+              "underImage": false,
+              "words": 38,
+              "budget": 45
+            }
+          ]
+        },
+        {
+          "kind": "boss",
+          "id": "sleeplesslord",
+          "order": 7,
+          "emoji": "👑",
+          "name": "The Sleepless Lord",
+          "world": "veilmoor",
+          "epithet": "Keeper of the Long Night",
+          "danger": 5,
+          "seal": "met",
+          "facts": {
+            "where": "The Moonward Crown, above the manor"
+          },
+          "sealed": true,
+          "plate": "pl_sealed",
+          "vignette": "",
+          "image": "pl_sealed",
+          "alt": "A folded leaf bound with a red ribbon and a wax seal that beareth a little lantern.",
+          "sections": [
+            {
+              "heading": "Lore",
+              "body": "The lore of Veilmoor telleth how he asked the moon to stay. This only: he hath kept the same bedside candle for a hundred years, trimmed and ready, in case he should ever need to blow it out.",
+              "sealed": false,
+              "underImage": false,
+              "words": 38,
+              "budget": 45
+            }
+          ],
+          "hintOnly": true
         }
       ]
     },
@@ -1016,7 +1290,7 @@
           "sections": [
             {
               "heading": "Caption",
-              "body": "⭐ Every deed earneth XP. Each level up to 30 bringeth a boon from the free Lantern Pass.",
+              "body": "⭐ Every deed earneth XP. Each level up to 50 bringeth a boon from the free Lantern Pass.",
               "sealed": false,
               "underImage": true,
               "words": 18,
@@ -1024,7 +1298,7 @@
             },
             {
               "heading": "The Lantern Pass",
-              "body": "🏮 Claim boons at the atrium's Pass Board.\n🎁 Frames, skins, hats, pets, stickers: looks only, never power.\n✨ Quests, chests, puzzles and revives pay XP. The first win of each day payeth most.\n👑 Past 30, every 6,000 XP is a Lanternlord star.",
+              "body": "🏮 Claim boons at the atrium's Pass Board.\n🎁 Frames, skins, hats, pets, stickers: looks only, never power.\n✨ Quests, chests, puzzles and revives pay XP. The first win of each day payeth most.\n👑 Past 50, every 6,000 XP is a Lanternlord star.",
               "sealed": false,
               "underImage": false,
               "words": 44,
@@ -1056,10 +1330,10 @@
             },
             {
               "heading": "In Fellowship",
-              "body": "🗣️ Call out the tells: \"Ring!\", \"Bat!\", \"Charge!\"\n❤️ Raise the fallen first. A living friend is worth many blows.\n⚖️ Some foes grow tougher with more bearers, but so doth the fellowship.\n📋 The Fellowship Board findeth halls and friends.",
+              "body": "🗣️ Call the tells: \"Ring!\", \"Bat!\", \"Charge!\"\n❤️ Raise the fallen first.\n⚖️ Some foes grow tougher with more bearers; so doth the fellowship.\n📋 The Fellowship Board findeth halls and friends.\n⚔️ Look at a friend, palm up, Fellowship: ask them to thy party.",
               "sealed": false,
               "underImage": false,
-              "words": 41,
+              "words": 45,
               "budget": 45
             }
           ]
@@ -1152,10 +1426,10 @@
             },
             {
               "heading": "Keep the Hall Kind",
-              "body": "🔇 Mute husheth them for thee this journey.\n🚫 Block hideth their voice, plate and emotes for good.\n🚩 Report telleth the keepers. Thy reports wait on the Settings Book's Safety tab.\n🚪 A hall's host may Show the Door: fifteen minutes barred.",
+              "body": "🔇 Mute husheth them for thee this journey.\n🚫 Block hideth voice, plate, emotes for good.\n🚩 Report telleth the keepers. See thy Settings Book: Safety.\n🚪 No hand shutteth a door alone: ask the hall.\n🎙 Heard but not seen? Thy Wayglass lists all.",
               "sealed": false,
               "underImage": false,
-              "words": 43,
+              "words": 45,
               "budget": 45
             }
           ]
@@ -1280,7 +1554,7 @@
             },
             {
               "heading": "Name Plates",
-              "body": "⭐ The star showeth their level; past 30, Lanternlord stars.\n👋 It tucketh away while their emote is up.\n🔇 A mark showeth whom thou hast hushed.\n✨ Thine own showeth only in the Looking Glass.\n⚙️ Names over Heads off leaveth only the level.",
+              "body": "⭐ The star showeth their level; past 50, Lanternlord stars.\n👋 It tucketh away while their emote is up.\n🔇 A mark showeth whom thou hast hushed.\n✨ Thine own showeth only in the Looking Glass.\n⚙️ Names over Heads off leaveth only the level.",
               "sealed": false,
               "underImage": false,
               "words": 45,
@@ -1327,201 +1601,239 @@
     {
       "id": "ins_anvil_steam",
       "kind": "inset",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/ins_anvil_steam.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "ins_ember_gutter",
       "kind": "inset",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/ins_ember_gutter.png"
+      "art": false,
+      "file": ""
+    },
+    {
+      "id": "ins_gloaming_howl",
+      "kind": "inset",
+      "art": false,
+      "file": ""
     },
     {
       "id": "ins_king_kneel",
       "kind": "inset",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/ins_king_kneel.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_anvilgrim",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_anvilgrim.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_cindershank",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_cindershank.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_cinderwing",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_cinderwing.png"
+      "art": false,
+      "file": ""
+    },
+    {
+      "id": "pl_clattermail",
+      "kind": "plate",
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_emberking",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_emberking.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_firstking",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_firstking.png"
+      "art": false,
+      "file": ""
+    },
+    {
+      "id": "pl_flitterbat",
+      "kind": "plate",
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_gilded",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_gilded.png"
+      "art": false,
+      "file": ""
+    },
+    {
+      "id": "pl_gloaming",
+      "kind": "plate",
+      "art": false,
+      "file": ""
+    },
+    {
+      "id": "pl_howler",
+      "kind": "plate",
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_hulker",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_hulker.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_ironback",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_ironback.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_spitebolt",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_spitebolt.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_thornshot",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_thornshot.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "pl_watchers",
       "kind": "plate",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/pl_watchers.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "tp_cinderkeep",
       "kind": "tailpiece",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/tp_cinderkeep.png"
+      "art": false,
+      "file": ""
+    },
+    {
+      "id": "tp_veilmoor",
+      "kind": "tailpiece",
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_arms",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_arms.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_ballot",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_ballot.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_controls",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_controls.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_crier",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_crier.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_dial",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_dial.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_fellowship",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_fellowship.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_hearts",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_hearts.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_nameplate",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_nameplate.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_oath",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_oath.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_pass",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_pass.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_pit",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_pit.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_relics",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_relics.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_revive",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_revive.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_safety",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_safety.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_stone",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_stone.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_vent",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_vent.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_warden",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_warden.png"
+      "art": false,
+      "file": ""
     },
     {
       "id": "vg_wayglass",
       "kind": "vignette",
-      "art": true,
-      "file": "Lanternhall/Assets/Lanternhall/Art/Textures/Guide/vg_wayglass.png"
+      "art": false,
+      "file": ""
     }
   ],
-  "warnings": []
+  "warnings": [
+    "foes/clattermail Alt: 27 words (budget 25)"
+  ]
 }
