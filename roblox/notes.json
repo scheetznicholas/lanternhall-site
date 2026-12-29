@@ -1,6 +1,15 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
+    "0.121.2": {
+      "title": "Thy Gold, Safe Home",
+      "bullets": [
+        "Win a quest and your coins become Gold whichever way you go home. Before, they were lost if you went straight from Veilmoor's tower to the hall",
+        "Raise your shield at Old Gloaming's big pounce and she lands dazed",
+        "Wolves take turns now, and give you a moment to breathe after you are hit",
+        "Veilmoor's foes are in the books by the hall's east wall, each with a picture. The two bosses stay sealed until you meet them, or break the seal"
+      ]
+    },
     "0.121.1": {
       "title": "The Lamplighter's Parcels",
       "bullets": [
@@ -10,7 +19,10 @@
         "A quick click with the bow fires a light shot. Before, it did nothing with a mouse"
       ]
     },
-    "0.121.0": { "hide": true, "why": "Told together with 0.121.1" },
+    "0.121.0": {
+      "hide": true,
+      "why": "Told together with 0.121.1"
+    },
     "0.120.1": {
       "title": "Hear Them Howl",
       "bullets": [
@@ -116,7 +128,10 @@
         "A little door has appeared under the gallery. Peek inside to find Lantern Simulator, our cozy new game"
       ]
     },
-    "0.110.3": { "hide": true, "why": "A small fix with nothing new for players" },
+    "0.110.3": {
+      "hide": true,
+      "why": "A small fix with nothing new for players"
+    },
     "0.110.2": {
       "title": "A Clearer Voice",
       "bullets": [
@@ -124,7 +139,10 @@
         "The storyteller now speaks up, as clear as the Warden and the Lamplighter"
       ]
     },
-    "0.110.1": { "hide": true, "why": "Told together with 0.110.2" },
+    "0.110.1": {
+      "hide": true,
+      "why": "Told together with 0.110.2"
+    },
     "0.110.0": {
       "title": "The Warden Speaks",
       "bullets": [
@@ -142,7 +160,10 @@
         "Win your first hall and the game asks once if you want a friend along. After that, open the Wayglass and look under Fellowship"
       ]
     },
-    "0.109.0": { "hide": true, "why": "Told together with 0.109.1" },
+    "0.109.0": {
+      "hide": true,
+      "why": "Told together with 0.109.1"
+    },
     "0.108.0": {
       "title": "The First Hall",
       "bullets": [

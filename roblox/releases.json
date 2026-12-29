@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.121.2",
+   "date": "2026-12-29",
+   "title": "Thy Gold, Safe Home",
+   "bullets": [
+    "Win a quest and your coins become Gold whichever way you go home. Before, they were lost if you went straight from Veilmoor's tower to the hall",
+    "Raise your shield at Old Gloaming's big pounce and she lands dazed",
+    "Wolves take turns now, and give you a moment to breathe after you are hit",
+    "Veilmoor's foes are in the books by the hall's east wall, each with a picture. The two bosses stay sealed until you meet them, or break the seal"
+   ]
+  },
+  {
    "version": "0.121.1",
    "date": "2026-12-28",
    "title": "The Lamplighter's Parcels",
@@ -98,15 +109,6 @@
     "Your first time through the Cinder Belfry and the Forge of Ash, a golden arrow, an outline and one short line now show you what to do next",
     "New players are now pointed to the bow rack in the Cinder Belfry, so you can burn the bat nests",
     "The walls beside the lava in the Forge of Ash now reach all the way down"
-   ]
-  },
-  {
-   "version": "0.114.0",
-   "date": "2026-12-24",
-   "title": "The Rooftop Gate",
-   "bullets": [
-    "A small castle gate now stands beside the Little Door in the great hall. Peek inside to visit Last Lantern Lit, our rooftop battle game",
-    "The three rows of spikes in the Undercroft's Long Cellar now roll forward in a wave. Set off as the first row drops and you can walk straight through"
    ]
   }
  ]
