@@ -1,7 +1,20 @@
 {
   "_about": "Player-facing notes for the Roblox version, one entry per version, written for the site (not copied from the dev changelog). roblox_import.py joins them with the Roblox repo's docs/releases.json into roblox/releases.json. Keep them short: no file names, ids, place versions, tests or tools.",
   "notes": {
-    "0.121.2": {
+    "0.123.0": {
+   "title": "The Lord Finds His Voice",
+   "bullets": [
+    "The Sleepless Lord speaks now. He counts, yawns, grumbles about his sleep, and calls down the stairs before you reach him",
+    "The Warden has new things to say in Veilmoor when you go there alone",
+    "The Lamplighter has a word for you when you come home from the moor",
+    "All three are voiced by Cameron Clanton"
+   ]
+  },
+  "0.122.0": {
+   "hide": true,
+   "why": "No news for players"
+  },
+  "0.121.2": {
       "title": "Thy Gold, Safe Home",
       "bullets": [
         "Win a quest and your coins become Gold whichever way you go home. Before, they were lost if you went straight from Veilmoor's tower to the hall",

@@ -2,6 +2,17 @@
  "schema": 1,
  "releases": [
   {
+   "version": "0.123.0",
+   "date": "2026-12-30",
+   "title": "The Lord Finds His Voice",
+   "bullets": [
+    "The Sleepless Lord speaks now. He counts, yawns, grumbles about his sleep, and calls down the stairs before you reach him",
+    "The Warden has new things to say in Veilmoor when you go there alone",
+    "The Lamplighter has a word for you when you come home from the moor",
+    "All three are voiced by Cameron Clanton"
+   ]
+  },
+  {
    "version": "0.121.2",
    "date": "2026-12-29",
    "title": "Thy Gold, Safe Home",
@@ -99,16 +110,6 @@
     "If your sword ever goes missing on a quest, it comes back by itself. A foe stuck out of reach comes back down to the floor",
     "The stone home now takes only the players standing on it",
     "Raise your shield with Q or F. The right mouse button now only turns your view"
-   ]
-  },
-  {
-   "version": "0.115.0",
-   "date": "2026-12-24",
-   "title": "A Guide for First-Timers",
-   "bullets": [
-    "Your first time through the Cinder Belfry and the Forge of Ash, a golden arrow, an outline and one short line now show you what to do next",
-    "New players are now pointed to the bow rack in the Cinder Belfry, so you can burn the bat nests",
-    "The walls beside the lava in the Forge of Ash now reach all the way down"
    ]
   }
  ]
