@@ -19,6 +19,7 @@ DRAFT_NOTE = "Draft reviewed by Claude, pending attorney review."
 # The Roblox place's public link. None until the place is public: the home page's Roblox card then shows only its badge.
 # Set it to the place URL and the card gains a "Play on Roblox" button.
 ROBLOX_URL = "https://www.roblox.com/games/106954155577501/Lanternhall"
+DEMO_URL = "https://play.lanternhallvr.com/"   # the browser demo, live 2026-12-30 (Nick: "put a link on the main website to try the demo")
 QUEST_BETA_URL = "https://www.meta.com/s/kMQs0cgFV"
 ROBLOX_CTA = (f'<div class="cta"><a class="btn" href="{ROBLOX_URL}">Play on Roblox</a></div>' if ROBLOX_URL else "")
 
@@ -107,6 +108,9 @@ INDEX = head("Lanternhall: co-op VR quests for Meta Quest",
 <div class="hero"><img src="assets/hero.jpg" alt="The Threshold crossroads at dawn, leading to the glowing Sanctuary Doors of Lanternhall"></div>
 <div class="tagline">
 <h1>Light your lantern. Brave the keep.</h1>
+<a class="demo" href="{DEMO_URL}"><img src="assets/demo-road.jpg" alt="A lit lantern beside a dark forest road, under the Lanternhall wordmark" width="1200" height="630">
+<span class="demo-t"><b>Before the hall was lit</b><span>One lantern, one dark road, and a stone king at the end of it. A short tale you play right here in your browser.
+Free, with nothing to install.</span><span class="btn">Play the demo</span><small>Best on a computer, with sound on</small></span></a>
 <h2 class="ways-h">Two ways to play</h2>
 <div class="ways">
 <div class="card way"><h3>🥽 Meta Quest (VR)</h3><p class="way-for">Quest 3 and 3S</p>
