@@ -247,9 +247,10 @@ PRIVACY = head("Privacy Policy: Lanternhall", "How Lanternhall handles your info
                "privacy.html", note=DRAFT_NOTE) + f"""
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="meta">Lanternhall &middot; Effective December 28, 2026</p>
+<p class="meta">Lanternhall &middot; Effective December 30, 2026</p>
 
-<p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com) and our support
+<p>This policy covers Lanternhall on Meta Quest (VR), Lanternhall on Roblox, this website (lanternhallvr.com), our browser demo
+(play.lanternhallvr.com) and our support
 email. It explains what information we handle, why, who else handles it, how long we keep it and what you can do about it.
 We keep it short because we collect very little.</p>
 
@@ -420,6 +421,19 @@ YouTube (Google) receives your IP address and browser details, and its own priva
 <li>Links to YouTube, Discord, Roblox and Meta take you to their sites, where their own privacy policies apply.</li>
 </ul>
 
+<h2>The browser demo</h2>
+<p>"The Last Lit Door" at play.lanternhallvr.com needs no account and sets no cookies.</p>
+<ul>
+<li><b>How far players get.</b> When a player first reaches a place in the demo, such as the gate or the First King, the page
+tells our server the name of that place. We keep the place and the time, and nothing that says who it was: no IP address, no
+browser details and no ID. We can count how many players reached the gate, but we can't tell which of them went on. We keep
+these counts while the demo is online.</li>
+<li><b>Your settings and your name in the ledger</b> are kept in your own browser and never sent to us. Clearing the site's data
+in your browser removes them.</li>
+<li><b>Hosting.</b> The demo runs on our own server behind Cloudflare. Cloudflare receives your IP address and browser details, as
+any web host does. Our server uses them to answer your browser, but keeps no log of who visits.</li>
+</ul>
+
 <h2>Support email</h2>
 <p>Mail to <a href="mailto:{MAIL}">{MAIL}</a> is received by Cloudflare Email Routing and delivered to our inbox, which Google
 (Gmail) hosts. Our replies are sent through Resend. We keep what you send us (your address, your message and anything attached)
@@ -446,7 +460,7 @@ in safety, fixing bugs and improving the game, and your consent for the micropho
 (<a href="https://www.roblox.com/info/privacy">privacy policy</a>).</li>
 <li><b>Unity</b>: the Quest version's sign-in, account saves (Cloud Save), run checks (Cloud Code), multiplayer, Vivox voice chat, Moderation and Leaderboards, and the game engine
 (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a>).</li>
-<li><b>Cloudflare</b>: the letterbox relay, our domain's DNS and incoming email (<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>).</li>
+<li><b>Cloudflare</b>: the letterbox relay, the browser demo's connection to our server, our domain's DNS and incoming email (<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>).</li>
 <li><b>GitHub</b>: hosts this website and keeps letterbox letters in a private repository
 (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>).</li>
 <li><b>Discord</b>: letterbox alerts in our private channel (and a whole letter if GitHub is unavailable), and any message you send us there (<a href="https://discord.com/privacy">privacy policy</a>).</li>
