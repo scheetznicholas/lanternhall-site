@@ -5,7 +5,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&'
          'family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">')
 YT = "https://www.youtube.com/@LanternhallGames"
-TRAILER = "https://www.youtube.com/watch?v=gIshD-eHbyM"   # a link, not an embed: the page itself asks nothing of YouTube (privacy.html)
+TRAILER = "https://www.youtube.com/watch?v=gIshD-eHbyM"   # opens in the frame below; YouTube is only asked once somebody presses play (privacy.html)
 TWITCH = "https://www.twitch.tv/lanternhall"
 X_URL = "https://x.com/lanternhallvr"
 INSTAGRAM = "https://www.instagram.com/lanternhallvr/"
@@ -93,6 +93,26 @@ def head(title, desc, page, og_image="assets/hero.jpg", bar="", note=""):
 """
 
 
+TRAILER_ID = TRAILER.split("v=")[1]
+# the trailer in a carved frame. Without JavaScript, or with ctrl/middle click, the links still go to YouTube.
+_CORNER = '<path d="M4 60V22Q4 4 22 4H60M12 52V26Q12 12 26 12H52"/><path class="f" d="M24 24c9 0 15 5 17 13-8-1-13-6-17-13zm0 0c0 9 5 15 13 17-1-8-6-13-13-17z"/><circle class="f" cx="22" cy="22" r="4.5"/>'
+TRAILER_BOX = f"""<dialog class="tv" id="tv" aria-label="The Lanternhall trailer"><div class="tv-frame">
+<svg class="tv-lamp" viewBox="0 0 64 84" aria-hidden="true"><circle cx="32" cy="7" r="5"/><path d="M32 12v6M20 30h24l-6-12H26zM18 30h28M21 30v34M43 30v34M32 30v7M17 64h30l-4 9H21z"/><path class="fl" d="M32 40c6 7 7 11 7 14a7 7 0 0 1-14 0c0-4 3-6 7-14z"/></svg>
+{"".join(f'<svg class="tv-c c{i}" viewBox="0 0 64 64" aria-hidden="true">{_CORNER}</svg>' for i in range(4))}
+<div class="tv-v" id="tv-v"></div>
+<div class="tv-foot"><span>Light your lantern. Brave the keep.</span><a href="{TRAILER}" target="_blank" rel="noopener">Open on YouTube</a><button type="button" id="tv-x">Close</button></div>
+</div></dialog>
+<script>
+(function(){{var d=document.getElementById('tv'),v=document.getElementById('tv-v');if(!d||!d.showModal)return;
+function shut(){{v.replaceChildren();d.close()}}
+document.querySelectorAll('a[data-tv]').forEach(function(a){{a.addEventListener('click',function(e){{if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/{TRAILER_ID}?autoplay=1&rel=0&playsinline=1';f.title='Lanternhall trailer';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+v.replaceChildren(f);d.showModal();document.documentElement.style.overflow='hidden'}})}});
+d.addEventListener('close',function(){{v.replaceChildren();document.documentElement.style.overflow=''}});
+d.addEventListener('click',function(e){{if(e.target===d)shut()}});document.getElementById('tv-x').addEventListener('click',shut)}})();
+</script>
+"""
+
 VERSION = (f'<a class="ver" href="updates.html">v{LATEST["version"]} {LATEST.get("channel", "")} &middot; Release notes</a>' if LATEST else "")
 
 FOOT = f"""<footer><div class="foot-in">
@@ -116,7 +136,7 @@ Free, with nothing to install.</span><span class="btn">Play the demo</span><smal
 <div class="card way"><h3>🥽 Meta Quest (VR)</h3><p class="way-for">Quest 3 and 3S</p>
 <p>A four-player co-op VR quest game for Meta Quest. Gather your party in Lanternhall, step onto the gate stone,
 and fight your way through Cinderkeep to the throne of the Emberking.</p>
-<div class="cta"><a class="btn" href="{QUEST_BETA_URL}">Join the beta</a><a class="btn ghost" href="{TRAILER}">Watch the trailer</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
+<div class="cta"><a class="btn" href="{QUEST_BETA_URL}">Join the beta</a><a class="btn ghost" href="{TRAILER}" data-tv>Watch the trailer</a><a class="btn ghost" href="support.html">Support &amp; FAQ</a></div>
 <span class="badge">Open beta now &middot; full release February 1</span></div>
 <div class="card way"><h3>🎮 Roblox</h3><p class="way-for">PC, phone and tablet</p>
 <p>The same hall and the same quests, built for Roblox. Gather your party in Lanternhall and fight through Cinderkeep
@@ -128,7 +148,7 @@ with mouse or touch.</p>
 <main>
 <section>
 <h2>Watch the trailer</h2>
-<a class="trailer" href="{TRAILER}" aria-label="Watch the Lanternhall trailer on YouTube, 90 seconds"><img src="assets/trailer.jpg" alt="A hooded lantern bearer faces the crowned Emberking in his throne room, under the Lanternhall wordmark" width="1600" height="900"><span class="play" aria-hidden="true"></span><span class="len">1:30 &middot; opens YouTube</span></a>
+<a class="trailer" href="{TRAILER}" data-tv aria-label="Watch the Lanternhall trailer, 90 seconds"><img src="assets/trailer.jpg" alt="A hooded lantern bearer faces the crowned Emberking in his throne room, under the Lanternhall wordmark" width="1600" height="900"><span class="play" aria-hidden="true"></span><span class="len">1:30</span></a>
 </section>
 <section>
 <h2>The quest</h2>
@@ -187,7 +207,7 @@ with it. No premium currency, no subscription, and money never buys power.</p></
 </ul>
 </section>
 </main>
-""" + FOOT
+""" + TRAILER_BOX + FOOT
 
 SUPPORT = head("Support: Lanternhall", "Help, FAQ and contact for Lanternhall.", "support.html") + f"""
 <main class="doc">
@@ -395,6 +415,8 @@ visit, and may keep them in its logs.</li>
 address and browser details.</li>
 <li>Our domain's DNS is provided by Cloudflare.</li>
 <li>We use no cookies, no analytics and no trackers of our own on this site.</li>
+<li>The trailer is shown by YouTube's player in its privacy-enhanced mode. It is only loaded when you press play; from then on
+YouTube (Google) receives your IP address and browser details, and its own privacy policy applies.</li>
 <li>Links to YouTube, Discord, Roblox and Meta take you to their sites, where their own privacy policies apply.</li>
 </ul>
 

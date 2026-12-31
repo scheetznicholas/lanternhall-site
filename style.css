@@ -245,3 +245,27 @@ footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; 
 .demo-t b { font-family: "Cinzel Decorative", serif; color: var(--gold); font-size: 23px; line-height: 1.2; }
 .demo-t small { font-size: 14px; }
 @media (max-width: 700px) { .demo { grid-template-columns: 1fr; } }
+
+/* the trailer in its frame */
+.tv { border: 0; padding: 0; margin: auto; background: none; color: var(--ink); max-width: none; max-height: none; overflow: visible; width: min(94vw, 1080px, calc((100vh - 170px) * 16 / 9)); width: min(94vw, 1080px, calc((100dvh - 170px) * 16 / 9)); }
+.tv::backdrop { background: radial-gradient(700px 480px at 50% 46%, rgba(120, 62, 20, .55), rgba(10, 7, 5, .93) 75%); }
+.tv[open] { animation: tv-in .28s ease-out; }
+@keyframes tv-in { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+.tv-frame { position: relative; padding: 20px 20px 0; border-radius: 10px; border: 1px solid #0d0906;
+  background: repeating-linear-gradient(91deg, rgba(0, 0, 0, .16) 0 2px, transparent 2px 7px), linear-gradient(180deg, #4b3220, #2b1c11 55%, #20150d);
+  box-shadow: inset 0 0 0 2px #b27a30, inset 0 0 0 5px #1a110a, inset 0 0 0 6px rgba(224, 166, 74, .45), 0 0 90px rgba(232, 105, 44, .28), 0 30px 80px #000; }
+.tv-v { aspect-ratio: 16 / 9; background: #000; box-shadow: 0 0 0 2px #d79a45, 0 0 0 5px #140d08; }
+.tv-v iframe { display: block; width: 100%; height: 100%; border: 0; }
+.tv-c { position: absolute; width: 58px; height: 58px; fill: none; stroke: #e6b058; stroke-width: 2.6; filter: drop-shadow(0 1px 1px #000); pointer-events: none; z-index: 1; }
+.tv-c .f { fill: #e6b058; stroke: none; }
+.tv-c.c0 { left: -7px; top: -7px; } .tv-c.c1 { right: -7px; top: -7px; transform: scaleX(-1); }
+.tv-c.c2 { left: -7px; bottom: -7px; transform: scaleY(-1); } .tv-c.c3 { right: -7px; bottom: -7px; transform: scale(-1); }
+.tv-lamp { position: absolute; left: 50%; top: -58px; width: 54px; margin-left: -27px; fill: #1a110a; stroke: #e6b058; stroke-width: 2.6; stroke-linejoin: round; filter: drop-shadow(0 0 16px rgba(255, 150, 50, .75)); pointer-events: none; }
+.tv-lamp .fl { fill: #ffb64f; stroke: none; animation: tv-fl 1.7s ease-in-out infinite alternate; transform-origin: 32px 60px; }
+@keyframes tv-fl { 0% { transform: scale(1, .92); } 45% { transform: scale(.93, 1.08); } 100% { transform: scale(1.04, 1); } }
+.tv-foot { display: flex; align-items: center; gap: 16px; padding: 12px 34px 14px; font-size: 15px; }
+.tv-foot span { flex: 1; font-family: "Cinzel Decorative", serif; color: var(--gold); }
+.tv-foot button { font: inherit; font-weight: 700; padding: 7px 18px; border-radius: 8px; border: 1px solid #f6c873; background: linear-gradient(180deg, #f0b458, #d68a2c); color: #23160b; cursor: pointer; }
+@media (max-height: 480px) { .tv-lamp, .tv-foot span { display: none; } .tv-foot a { flex: 1; } .tv { width: min(94vw, calc((100dvh - 110px) * 16 / 9)); } }
+@media (max-width: 640px) { .tv-frame { padding: 12px 12px 0; } .tv-c { width: 40px; height: 40px; } .tv-foot { padding: 10px 20px 12px; } .tv-foot span { display: none; } .tv-foot a { flex: 1; } }
+@media (prefers-reduced-motion: reduce) { .tv[open], .tv-lamp .fl { animation: none; } }
